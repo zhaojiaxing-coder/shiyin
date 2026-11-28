@@ -103,13 +103,14 @@
 
 | 层 | 手段 | 覆盖对象 |
 | --- | --- | --- |
-| 纯逻辑 | JUnit4 + Truth | LRC 解析、格式化、匹配键、搜索排序、建队、循环模式映射 |
-| DAO | Robolectric + 内存 Room | 歌单顺序/去重/级联、历史 upsert |
-| ViewModel | 协程测试 + Turbine | 状态序列（计划中，见 `specs/tasks.md`） |
-| UI | Compose UI Test | 空态/权限态文案、收藏点击（计划中） |
+| 纯逻辑 | JUnit4 + Truth | LRC 解析、格式化、匹配键、搜索排序、建队、循环模式映射、歌词选优 |
+| DAO | Robolectric + 内存 Room | 歌单顺序/去重/级联、历史 upsert、收藏原子切换 |
+| ViewModel | 协程测试（TestDispatcher）+ 假仓储 | 曲库空态/权限态/排序、搜索防抖与无结果 |
+| 配置 | Robolectric `@Config(sdk=...)` | 不同 API 级别下的权限选择、DataStore 往返 |
+| UI | Compose UI Test | 曲库页列表项文案、收藏回调、权限态文案 |
 | 规格 | `tools/spec_check.py` | 规格↔测试双向引用是否完整 |
 
-测试只写「会失败的行为」：不为 getter、不为框架本身写测试。
+测试只写「会失败的行为」：不为 getter、不为框架本身写测试。当前 30 条规格中 25 条有自动化守护，其余 5 条（后台播放、通知、手势、永久拒绝、封面缓存）依赖 `docs/verification.md` 的手工矩阵——不把「无法自动化的部分」伪装成已覆盖。
 
 ## 7. 已知限制
 
@@ -119,3 +120,5 @@
 | 无 UI 测试落地 | 文案与交互回归靠人工 | 规格里已写好 Gherkin，后续可直接转 Compose 测试 |
 | 曲库全量加载 | > 2000 首时首屏可能变慢 | 后续引入 Paging 3（tasks.md 已登记） |
 | 无迁移测试 | schema 变更风险 | 已导出 schema，首次迁移时补 MigrationTestHelper |
+| UI 测试仅覆盖曲库页 | 其余页面文案/交互回归靠人工 | 播放页与「我的」页按 `docs/verification.md` §3 走查 |
+| 「新建并加入」非事务 | 中途失败会留下空歌单 | 用户可见并可删除；已作为已知降级写入 `specs/040-collection.md` |

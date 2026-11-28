@@ -2,6 +2,7 @@ package com.shiyin.feature.search
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -15,7 +16,11 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.MoreVert
+import androidx.compose.material.icons.rounded.PlaylistAdd
 import androidx.compose.material.icons.rounded.Search
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -24,6 +29,9 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
@@ -41,6 +49,7 @@ import com.shiyin.core.model.Song
 @Composable
 fun SearchRoute(
     onOpenPlayer: () -> Unit,
+    onAddToPlaylist: (Song) -> Unit,
     viewModel: SearchViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
@@ -59,6 +68,7 @@ fun SearchRoute(
             viewModel.onResultClick(song)
             onOpenPlayer()
         },
+        onAddToPlaylist = onAddToPlaylist,
     )
 }
 
@@ -70,6 +80,7 @@ fun SearchScreen(
     onSubmit: () -> Unit,
     onRecentClick: (String) -> Unit,
     onResultClick: (Song) -> Unit,
+    onAddToPlaylist: (Song) -> Unit,
 ) {
     val keyboard = LocalSoftwareKeyboardController.current
 
@@ -115,7 +126,11 @@ fun SearchScreen(
                     SectionHeader(title = "找到 ${state.songs.size} 首")
                 }
                 items(items = state.songs, key = { it.id }) { song ->
-                    SearchResultRow(song = song, onClick = { onResultClick(song) })
+                    SearchResultRow(
+                        song = song,
+                        onClick = { onResultClick(song) },
+                        onAddToPlaylist = { onAddToPlaylist(song) },
+                    )
                     ShiyinDivider(modifier = Modifier.padding(start = 16.dp))
                 }
             }
@@ -149,12 +164,18 @@ private fun IdleContent(recentQueries: List<String>, onRecentClick: (String) -> 
 }
 
 @Composable
-private fun SearchResultRow(song: Song, onClick: () -> Unit) {
+private fun SearchResultRow(
+    song: Song,
+    onClick: () -> Unit,
+    onAddToPlaylist: () -> Unit,
+) {
+    var menuExpanded by remember { mutableStateOf(false) }
+
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick)
-            .padding(horizontal = 16.dp, vertical = 12.dp),
+            .padding(start = 16.dp, end = 4.dp, top = 12.dp, bottom = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(modifier = Modifier.weight(1f)) {
@@ -178,5 +199,25 @@ private fun SearchResultRow(song: Song, onClick: () -> Unit) {
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
+
+        Box {
+            IconButton(onClick = { menuExpanded = true }) {
+                Icon(
+                    imageVector = Icons.Rounded.MoreVert,
+                    contentDescription = "更多操作",
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            DropdownMenu(expanded = menuExpanded, onDismissRequest = { menuExpanded = false }) {
+                DropdownMenuItem(
+                    text = { Text("加入歌单") },
+                    leadingIcon = { Icon(Icons.Rounded.PlaylistAdd, contentDescription = null) },
+                    onClick = {
+                        menuExpanded = false
+                        onAddToPlaylist()
+                    },
+                )
+            }
+        }
     }
 }

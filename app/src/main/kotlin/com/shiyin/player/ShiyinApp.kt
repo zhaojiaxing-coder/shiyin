@@ -30,6 +30,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.shiyin.core.datastore.ThemeMode
 import com.shiyin.core.designsystem.theme.ShiyinTheme
+import com.shiyin.core.model.Song
 import com.shiyin.feature.library.LibraryRoute
 import com.shiyin.feature.player.MiniPlayer
 import com.shiyin.feature.player.PlayerRoute
@@ -43,6 +44,7 @@ import com.shiyin.player.navigation.ProfileDestination
 import com.shiyin.player.navigation.SearchDestination
 import com.shiyin.player.navigation.TopLevelDestination
 import com.shiyin.player.permission.MediaPermissions
+import com.shiyin.player.playlist.AddToPlaylistSheet
 
 @Composable
 fun ShiyinApp(viewModel: AppViewModel = hiltViewModel()) {
@@ -67,6 +69,7 @@ private fun ShiyinNavHost() {
     val navController = rememberNavController()
 
     var hasAudioPermission by remember { mutableStateOf(MediaPermissions.hasAudio(context)) }
+    var songForPlaylist by remember { mutableStateOf<Song?>(null) }
 
     val permissionLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.RequestMultiplePermissions(),
@@ -128,11 +131,15 @@ private fun ShiyinNavHost() {
                 LibraryRoute(
                     onRequestPermission = requestPermission,
                     onOpenPlayer = { navController.navigate(PlayerDestination) },
+                    onAddToPlaylist = { song -> songForPlaylist = song },
                 )
             }
 
             composable<SearchDestination> {
-                SearchRoute(onOpenPlayer = { navController.navigate(PlayerDestination) })
+                SearchRoute(
+                    onOpenPlayer = { navController.navigate(PlayerDestination) },
+                    onAddToPlaylist = { song -> songForPlaylist = song },
+                )
             }
 
             composable<ProfileDestination> {
@@ -157,6 +164,14 @@ private fun ShiyinNavHost() {
                 PlayerRoute(onBack = { navController.popBackStack() })
             }
         }
+    }
+
+    // 「加入歌单」是跨页面能力：入口在曲库/搜索，装配在 app 层，弹层也只在这里出现一次。
+    songForPlaylist?.let { song ->
+        AddToPlaylistSheet(
+            song = song,
+            onDismiss = { songForPlaylist = null },
+        )
     }
 }
 

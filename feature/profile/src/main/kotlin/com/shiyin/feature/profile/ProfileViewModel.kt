@@ -3,6 +3,7 @@ package com.shiyin.feature.profile
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.shiyin.core.data.collection.CollectionRepository
+import com.shiyin.core.data.history.HistoryRepository
 import com.shiyin.core.data.settings.SettingsRepository
 import com.shiyin.core.data.song.SongRepository
 import com.shiyin.core.data.usecase.BuildQueueUseCase
@@ -22,6 +23,7 @@ import javax.inject.Inject
 
 data class ProfileUiState(
     val favoriteSongs: List<Song> = emptyList(),
+    val recentSongs: List<Song> = emptyList(),
     val playlists: List<Playlist> = emptyList(),
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val dynamicColor: Boolean = true,
@@ -30,7 +32,7 @@ data class ProfileUiState(
 )
 
 /**
- * 「我的」页：收藏、歌单、设置三块共用一次 combine。
+ * 「我的」页：收藏、最近播放、歌单、设置共用一次 combine。
  *
  * 注意这里对 songs 做了 catch→emptyList：收藏页在未授权时不应整页报错，
  * 它只是暂时无法解析收藏歌曲的元数据，设置与歌单仍然可用。
@@ -39,6 +41,7 @@ data class ProfileUiState(
 class ProfileViewModel @Inject constructor(
     songRepository: SongRepository,
     private val collectionRepository: CollectionRepository,
+    historyRepository: HistoryRepository,
     private val settingsRepository: SettingsRepository,
     private val playbackConnection: PlaybackConnection,
     private val buildQueue: BuildQueueUseCase,
@@ -51,11 +54,14 @@ class ProfileViewModel @Inject constructor(
         songRepository.observeSongs().catch { emit(emptyList()) },
         collectionRepository.observeFavoriteIds(),
         collectionRepository.observePlaylists(),
+        historyRepository.observeRecentSongIds(),
         settingsRepository.settings,
-    ) { songs, favoriteIds, playlists, settings ->
+    ) { songs, favoriteIds, playlists, recentIds, settings ->
         val songsById = songs.associateBy { it.id }
         ProfileUiState(
             favoriteSongs = favoriteIds.mapNotNull { songsById[it] },
+            // 历史存的是 id，歌曲被删除后解析不到就自然消失，与收藏页的处理保持一致。
+            recentSongs = recentIds.mapNotNull { songsById[it] },
             playlists = playlists,
             themeMode = settings.themeMode,
             dynamicColor = settings.dynamicColor,
@@ -68,9 +74,18 @@ class ProfileViewModel @Inject constructor(
         initialValue = ProfileUiState(),
     )
 
-    fun playSong(song: Song) {
-        val songs = uiState.value.favoriteSongs
-        playbackConnection.playQueue(buildQueue(songs, song.id))
+    fun playFavorite(song: Song) {
+        play(song, uiState.value.favoriteSongs)
+    }
+
+    fun playRecent(song: Song) {
+        play(song, uiState.value.recentSongs)
+    }
+
+    /** 队列跟随「用户点击时所在的那份列表」，而不是全局曲库。 */
+    private fun play(song: Song, queue: List<Song>) {
+        if (queue.isEmpty()) return
+        playbackConnection.playQueue(buildQueue(queue, song.id))
     }
 
     fun createPlaylist(name: String) {

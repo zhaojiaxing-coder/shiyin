@@ -14,6 +14,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.DeleteOutline
+import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.QueueMusic
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.FilterChip
@@ -52,8 +53,12 @@ fun ProfileRoute(
 
     ProfileScreen(
         state = state,
-        onPlaySong = { song ->
-            viewModel.playSong(song)
+        onPlayFavorite = { song ->
+            viewModel.playFavorite(song)
+            onOpenPlayer()
+        },
+        onPlayRecent = { song ->
+            viewModel.playRecent(song)
             onOpenPlayer()
         },
         onOpenPlaylist = onOpenPlaylist,
@@ -68,7 +73,8 @@ fun ProfileRoute(
 @Composable
 fun ProfileScreen(
     state: ProfileUiState,
-    onPlaySong: (Song) -> Unit,
+    onPlayFavorite: (Song) -> Unit,
+    onPlayRecent: (Song) -> Unit,
     onOpenPlaylist: (Long) -> Unit,
     onCreatePlaylist: (String) -> Unit,
     onDeletePlaylist: (Long) -> Unit,
@@ -101,8 +107,24 @@ fun ProfileScreen(
                 )
             }
         } else {
-            items(items = state.favoriteSongs.take(FAVORITE_PREVIEW), key = { "fav-${it.id}" }) { song ->
-                CompactSongRow(song = song, onClick = { onPlaySong(song) })
+            items(items = state.favoriteSongs.take(SECTION_PREVIEW), key = { "fav-${it.id}" }) { song ->
+                CompactSongRow(song = song, onClick = { onPlayFavorite(song) })
+            }
+        }
+
+        item { SectionHeader(title = "最近播放") }
+        if (state.recentSongs.isEmpty()) {
+            item {
+                Text(
+                    text = "还没有播放记录。播放过的歌会按时间倒序出现在这里。",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+                )
+            }
+        } else {
+            items(items = state.recentSongs.take(SECTION_PREVIEW), key = { "recent-${it.id}" }) { song ->
+                RecentSongRow(song = song, onClick = { onPlayRecent(song) })
             }
         }
 
@@ -197,6 +219,44 @@ private fun CompactSongRow(song: Song, onClick: () -> Unit) {
             .padding(horizontal = 16.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = song.title,
+                style = MaterialTheme.typography.bodyLarge,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Text(
+                text = song.artist,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 1,
+            )
+        }
+        Text(
+            text = formatDuration(song.durationMs),
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+}
+
+/** 最近播放比收藏多一个「历史」图标，用来解释这一栏为什么存在。 */
+@Composable
+private fun RecentSongRow(song: Song, onClick: () -> Unit) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            imageVector = Icons.Rounded.History,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(modifier = Modifier.width(12.dp))
         Column(modifier = Modifier.weight(1f)) {
             Text(
                 text = song.title,
@@ -318,5 +378,5 @@ private fun ThemeMode.label(): String = when (this) {
     ThemeMode.DARK -> "深色"
 }
 
-private const val FAVORITE_PREVIEW = 5
+private const val SECTION_PREVIEW = 5
 private const val MAX_NAME_LENGTH = 40

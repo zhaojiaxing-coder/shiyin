@@ -8,7 +8,6 @@ import android.net.Uri
 import android.os.Build
 import android.provider.Settings
 import androidx.core.content.ContextCompat
-import com.shiyin.core.common.ErrorKind
 
 /**
  * 权限相关的平台判断集中在这里。
@@ -48,12 +47,11 @@ object MediaPermissions {
 
     /** 用户勾选「不再询问」后，只能引导到系统设置，再次 launch 不会有任何弹窗。 */
     fun openAppSettings(context: Context) {
+        // 永久拒绝后系统不再展示对话框，只能跳设置。
         val intent = Intent(
             Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
             Uri.fromParts("package", context.packageName, null),
         ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         context.startActivity(intent)
     }
-
-    fun audioDeniedError(): ErrorKind = ErrorKind.PERMISSION
 }

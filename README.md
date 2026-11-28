@@ -13,7 +13,8 @@
 | 曲库 | MediaStore 自动发现，媒体库变化 5 秒内自刷新；支持标题/歌手/最近添加排序 |
 | 播放 | Media3 ExoPlayer + MediaSessionService；后台播放、通知与锁屏控制、耳机拔出自动暂停 |
 | 队列 | 点击即从该曲开始，顺序沿用当前列表；循环三态 + 随机 |
-| 收藏 / 歌单 | Room 持久化，歌单去重、顺序稳定、级联删除 |
+| 收藏 / 歌单 | Room 持久化，歌单去重、顺序稳定、级联删除；曲库与搜索可一键「加入歌单」 |
+| 最近播放 | 按最近播放时间倒序，同一首只留一行并累计次数 |
 | 搜索 | 本地即时搜索，300ms 防抖，标题前缀 > 标题 > 歌手 > 专辑的相关度排序 |
 | 歌词 | LRC 解析 + 当前行高亮；来自 lrclib，命中缓存后离线可用 |
 | 封面 | iTunes 公开检索，600×600，内存缓存 |
@@ -81,8 +82,8 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
      └──────────────── tools/spec_check.py 双向校验 ◄──────────────────────────┘
 ```
 
-- 29 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM}-nn`；
-- 13 条已有测试守护，其余为 UI/系统级，列在 `docs/verification.md` 的手工矩阵；
+- 30 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM}-nn`；
+- 25 条已有测试守护（53 个 JVM 用例 + 3 个 Compose UI 用例），其余 5 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 
@@ -119,7 +120,7 @@ Kotlin 2.0.21 · Compose BOM 2024.12.01 · Material 3 · AGP 8.7.3 / Gradle 8.11
 - 本次交付**未执行编译与运行**，首次构建结果以 `docs/verification.md` §2 的实际输出为准。
 - 曲库为全量加载，> 2000 首时需引入 Paging 3。
 - 权限首启集中申请，通知权限的时机化申请待改进（ADR-0005 已登记缺陷）。
-- 无 UI 自动化测试；规格中的 Gherkin 可直接转成 Compose 测试。
+- UI 自动化仅覆盖曲库页（`LibraryScreenTest`）；播放页与「我的」页依赖手工矩阵。
 
 ## License
 

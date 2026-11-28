@@ -4,21 +4,22 @@
 
 | 需求 ID | 规格文件 | 需求 | 覆盖测试 |
 | --- | --- | --- | --- |
-| SPEC-COLLECT-01 | `040-collection.md` | 收藏可一键切换，重复点击不会产生脏数据 | — |
+| SPEC-COLLECT-01 | `040-collection.md` | 收藏可一键切换，重复点击不会产生脏数据 | `core/database/src/test/kotlin/com/shiyin/core/database/FavoriteDaoTest.kt` |
 | SPEC-COLLECT-02 | `040-collection.md` | 歌单追加歌曲按插入顺序递增 position，同一首不重复入表 | `core/database/src/test/kotlin/com/shiyin/core/database/PlaylistDaoTest.kt` |
 | SPEC-COLLECT-03 | `040-collection.md` | 歌单列表展示歌曲数；删除歌单级联删除关联 | `core/database/src/test/kotlin/com/shiyin/core/database/PlaylistDaoTest.kt` |
 | SPEC-COLLECT-04 | `040-collection.md` | 播放历史按最近播放倒序，同一首只保留一行并累计次数 | `core/database/src/test/kotlin/com/shiyin/core/database/HistoryDaoTest.kt` |
+| SPEC-COLLECT-05 | `040-collection.md` | 可从曲库/搜索把歌曲加入已有歌单，或新建歌单并加入 | — |
 | SPEC-ENRICH-01 | `050-enrichment.md` | 用「歌手+标题+秒级时长」生成稳定匹配键 | `core/model/src/test/kotlin/com/shiyin/core/model/SongTest.kt` |
-| SPEC-ENRICH-02 | `050-enrichment.md` | 歌词优先取有时间轴的版本，按时长容差选优 | — |
+| SPEC-ENRICH-02 | `050-enrichment.md` | 歌词优先取有时间轴的版本，按时长容差选优 | `core/data/src/test/kotlin/com/shiyin/core/data/lyric/LyricRepositoryTest.kt` |
 | SPEC-ENRICH-03 | `050-enrichment.md` | 封面按时长/标题校验后取 600x600，并做内存缓存 | — |
 | SPEC-ENRICH-04 | `050-enrichment.md` | LRC 解析支持多时间戳、1~3 位小数、乱序、元信息标签 | `core/common/src/test/kotlin/com/shiyin/core/common/LrcParserTest.kt` |
-| SPEC-LIB-01 | `010-library.md` | 通过 MediaStore 读取本机音频，过滤掉时长 < 30s 的提示音/录音 | — |
-| SPEC-LIB-02 | `010-library.md` | 媒体库变化时自动刷新，不要求用户手动下拉 | — |
+| SPEC-LIB-01 | `010-library.md` | 通过 MediaStore 读取本机音频，过滤掉时长 < 30s 的提示音/录音 | `feature/library/src/test/kotlin/com/shiyin/feature/library/LibraryViewModelTest.kt` |
+| SPEC-LIB-02 | `010-library.md` | 媒体库变化时自动刷新，不要求用户手动下拉 | `feature/library/src/androidTest/kotlin/com/shiyin/feature/library/LibraryScreenTest.kt`<br>`feature/library/src/test/kotlin/com/shiyin/feature/library/LibraryViewModelTest.kt` |
 | SPEC-LIB-03 | `010-library.md` | 列表头部展示歌曲数与总时长 | `core/common/src/test/kotlin/com/shiyin/core/common/FormattersTest.kt` |
-| SPEC-LIB-04 | `010-library.md` | 支持按标题 / 歌手 / 最近添加排序 | — |
-| SPEC-LIB-05 | `010-library.md` | 列表项展示标题、歌手·专辑、时长，并提供收藏入口 | — |
-| SPEC-PERM-01 | `070-permissions.md` | Android 13+ 使用 `READ_MEDIA_AUDIO`，12 及以下使用 `READ_EXTERNAL_STORAGE` | — |
-| SPEC-PERM-02 | `070-permissions.md` | 播放通知需要 `POST_NOTIFICATIONS`（13+），未授权时播放仍可用 | — |
+| SPEC-LIB-04 | `010-library.md` | 支持按标题 / 歌手 / 最近添加排序 | `feature/library/src/test/kotlin/com/shiyin/feature/library/LibraryViewModelTest.kt` |
+| SPEC-LIB-05 | `010-library.md` | 列表项展示标题、歌手·专辑、时长，并提供收藏入口 | `feature/library/src/androidTest/kotlin/com/shiyin/feature/library/LibraryScreenTest.kt` |
+| SPEC-PERM-01 | `070-permissions.md` | Android 13+ 使用 `READ_MEDIA_AUDIO`，12 及以下使用 `READ_EXTERNAL_STORAGE` | `app/src/test/kotlin/com/shiyin/player/permission/MediaPermissionsTest.kt` |
+| SPEC-PERM-02 | `070-permissions.md` | 播放通知需要 `POST_NOTIFICATIONS`（13+），未授权时播放仍可用 | `app/src/test/kotlin/com/shiyin/player/permission/MediaPermissionsTest.kt` |
 | SPEC-PERM-03 | `070-permissions.md` | 永久拒绝后引导至系统设置，而不是反复弹窗 | — |
 | SPEC-PLAYER-01 | `020-player.md` | 队列以点击项为起点，顺序沿用当前列表顺序 | `core/data/src/test/kotlin/com/shiyin/core/data/usecase/BuildQueueUseCaseTest.kt` |
 | SPEC-PLAYER-02 | `020-player.md` | 时长展示为 `m:ss`，超过 1 小时为 `h:mm:ss` | `core/common/src/test/kotlin/com/shiyin/core/common/FormattersTest.kt` |
@@ -27,9 +28,9 @@
 | SPEC-PLAYER-05 | `020-player.md` | 循环三态（关/列表/单曲）与随机播放 | `core/media/src/test/kotlin/com/shiyin/core/media/PlaybackSnapshotTest.kt` |
 | SPEC-PLAYER-06 | `020-player.md` | 迷你播放条在所有主页面常驻 | `core/media/src/test/kotlin/com/shiyin/core/media/PlaybackSnapshotTest.kt` |
 | SPEC-PLAYER-07 | `020-player.md` | 播放页展示同步歌词并高亮当前行 | `core/common/src/test/kotlin/com/shiyin/core/common/LrcParserTest.kt` |
-| SPEC-SEARCH-01 | `030-search.md` | 输入即搜，300ms 防抖 | — |
+| SPEC-SEARCH-01 | `030-search.md` | 输入即搜，300ms 防抖 | `feature/search/src/test/kotlin/com/shiyin/feature/search/SearchViewModelTest.kt` |
 | SPEC-SEARCH-02 | `030-search.md` | 结果按相关度排序：标题前缀 > 标题包含 > 歌手 > 专辑 | `core/data/src/test/kotlin/com/shiyin/core/data/usecase/SearchSongsUseCaseTest.kt` |
-| SPEC-SEARCH-03 | `030-search.md` | 多关键词为「与」语义；拉丁字母大小写不敏感 | `core/data/src/test/kotlin/com/shiyin/core/data/usecase/SearchSongsUseCaseTest.kt` |
-| SPEC-SETTINGS-01 | `060-settings.md` | 主题三态：跟随系统 / 浅色 / 深色 | — |
-| SPEC-SETTINGS-02 | `060-settings.md` | 动态取色开关（Android 12+ 生效，低版本自动忽略） | — |
-| SPEC-SETTINGS-03 | `060-settings.md` | 在线补全开关，关闭后不发任何网络请求 | — |
+| SPEC-SEARCH-03 | `030-search.md` | 多关键词为「与」语义；拉丁字母大小写不敏感 | `core/data/src/test/kotlin/com/shiyin/core/data/usecase/SearchSongsUseCaseTest.kt`<br>`feature/search/src/test/kotlin/com/shiyin/feature/search/SearchViewModelTest.kt` |
+| SPEC-SETTINGS-01 | `060-settings.md` | 主题三态：跟随系统 / 浅色 / 深色 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |
+| SPEC-SETTINGS-02 | `060-settings.md` | 动态取色开关（Android 12+ 生效，低版本自动忽略） | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |
+| SPEC-SETTINGS-03 | `060-settings.md` | 在线补全开关，关闭后不发任何网络请求 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |

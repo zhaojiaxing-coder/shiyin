@@ -9,13 +9,14 @@
 | 1 | 工具链就绪 | `java -version`；`ls ~/Library/Android/sdk/platforms` | JDK 17.0.20.1；platform `android-35`，build-tools `34.0.0/35.0.0` |
 | 2 | 依赖制品可取（15 个 POM） | `curl -o /dev/null -w "%{http_code}" <pom-url>` | 全部 `200`（含 AGP 8.7.3、Kotlin 2.0.21、KSP 2.0.21-1.0.28、Compose BOM 2024.12.01、Media3 1.5.1、Room 2.6.1、Hilt 2.52、Retrofit 2.11.0、Turbine 1.2.0、Robolectric 4.14.1） |
 | 3 | Maven 仓库连通 | `curl https://dl.google.com/...`；`curl https://repo1.maven.org/...` | `200`，耗时 0.25s / 0.75s |
-| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 29 条、被引用 13 条、**未定义引用 0 条**；退出码 0 |
+| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 30 条、被引用 25 条、**未定义引用 0 条**；退出码 0 |
 | 5 | feature 无横向依赖 | `grep -rn 'project(":feature' feature/*/build.gradle.kts` | 无命中 |
 | 6 | feature 不直连 database/network | `grep -rn 'core:database\|core:network\|retrofit2' feature/*/build.gradle.kts` | 无命中 |
-| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 59 个 Kotlin 文件、4874 行（含 build-logic 与测试） |
+| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 71 个业务/测试 Kotlin 文件（不含 build-logic），全仓 6131 行 |
 | 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 13 个 Gradle 子项目 + `build-logic` |
+| 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 56 个：53 个 JVM/ Robolectric + 3 个 Compose UI |
 
-> 规格追踪覆盖：13/29 有 JVM/Robolectric 测试守护；其余 16 条为 UI/系统集成级，见 §3 手工矩阵。
+> 规格追踪覆盖：25/30 有自动化守护；其余 5 条（后台播放、通知、手势、永久拒绝、封面缓存）为纯系统级行为，见 §3 手工矩阵。
 
 ## 2. 待执行（本机第一次跑，按此顺序）
 
@@ -26,9 +27,14 @@ cd /Users/zhao/shiyin
 ./gradlew :app:assembleDebug --stacktrace
 #    期望：BUILD SUCCESSFUL，产物 app/build/outputs/apk/debug/app-debug.apk
 
-# 2.2 单元测试（JVM + Robolectric）
+# 2.2 单元测试（JVM + Robolectric，共 53 例）
 ./gradlew testDebugUnitTest
-#    期望：core:common(7例) core:model(2例) core:data(9例) core:database(7例) core:media(3例) 全绿
+#    期望：app(4) core:common(11) core:model(2) core:data(13) core:database(10)
+#          core:datastore(3) core:media(3) feature:library(4) feature:search(3) 全绿
+
+# 2.2b UI 测试（需模拟器或真机，共 3 例）
+./gradlew :feature:library:connectedDebugAndroidTest
+#    期望：LibraryScreenTest 3 例通过
 
 # 2.3 静态检查
 ./gradlew lintDebug
@@ -36,7 +42,7 @@ cd /Users/zhao/shiyin
 
 # 2.4 规格追踪（CI 口径，未覆盖即失败）
 python3 tools/spec_check.py --strict
-#    期望：当前会因 16 条未覆盖而退出 1 —— 这是有意的诚实阈值，
+#    期望：当前会因 5 条未覆盖而退出 1 —— 这是有意的诚实阈值，
 #    待 §3 的手工项转为自动化后再收紧
 
 # 2.5 发布包（需先在根目录创建 keystore.properties）
@@ -51,24 +57,26 @@ python3 tools/spec_check.py --strict
 
 ## 3. 手工验收矩阵（UI / 系统级）
 
+> 标 ▲ 的 5 条是**尚无自动化守护**、必须人工确认的；其余行虽已有单测，但 UI 表现仍需肉眼走查。
+
 | SPEC | 步骤 | 期望 |
 | --- | --- | --- |
 | SPEC-LIB-01 | 手机放入 3 个 mp3（其中 1 个 5 秒） | 曲库只显示 2 首 |
 | SPEC-LIB-02 | 前台停留时用 adb push 新增 mp3 | 5 秒内自动出现，无需刷新 |
 | SPEC-LIB-04 | 依次切换三种排序 | 顺序正确；中英文混排无大小写错序 |
 | SPEC-LIB-05 | 观察任意列表项 | "歌名 / 歌手 · 专辑 / 时长"，心形可切换 |
-| SPEC-PLAYER-03 | 播放中按 Home；再插拔耳机；再看锁屏 | 后台继续；拔耳机暂停；锁屏可控 |
-| SPEC-PLAYER-04 | 拖拽进度到 2:00 松手；在 10s 处点上一首 | 从 2:00 续播；回到上一首（非本曲开头） |
+| ▲ SPEC-PLAYER-03 | 播放中按 Home；再插拔耳机；再看锁屏 | 后台继续；拔耳机暂停；锁屏可控 |
+| ▲ SPEC-PLAYER-04 | 拖拽进度到 2:00 松手；在 10s 处点上一首 | 从 2:00 续播；回到上一首（非本曲开头） |
 | SPEC-PLAYER-06 | 在三个主页面间切换 | 迷你条常驻且显示当前曲目；无播放时不占位 |
-| SPEC-COLLECT-01 | 快速连点心形 4 次 | 最终为未收藏，数据库只有 0 行 |
-| SPEC-ENRICH-02 | 播放一首有多个翻唱版本的同名歌 | 选中时长最接近的歌词 |
-| SPEC-ENRICH-03 | 播放冷门歌（iTunes 无结果） | 显示占位封面，不崩溃、不重试轰炸 |
+| SPEC-COLLECT-04 | 连播三首后进入「我的」 | 「最近播放」按时间倒序，重复播放不重复占行 |
+| ▲ SPEC-COLLECT-05 | 曲库点「⋮」→ 加入歌单；再试「新建并加入」 | 弹层列出歌单与歌曲数；新建后歌曲立即在歌单内 |
+| ▲ SPEC-ENRICH-03 | 播放冷门歌（iTunes 无结果） | 显示占位封面，不崩溃、不重试轰炸 |
 | SPEC-SETTINGS-01 | 三态切换 + 杀进程重进 | 立即生效且持久化 |
 | SPEC-SETTINGS-02 | API 26 设备打开动态取色 | 使用品牌色，不崩溃 |
 | SPEC-SETTINGS-03 | 关闭联网开关后播放 | 抓包零请求；封面占位、歌词"暂无" |
 | SPEC-PERM-01 | Android 14 首次进入，允许媒体 | 曲库 2 秒内出内容 |
 | SPEC-PERM-02 | 拒绝通知权限后播放 | 音频正常，无通知，不反复弹窗 |
-| SPEC-PERM-03 | 勾选"不再询问"后点"去授权" | 跳系统设置；返回后曲库自动刷新 |
+| ▲ SPEC-PERM-03 | 勾选"不再询问"后点"去授权" | 跳系统设置；返回后曲库自动刷新 |
 
 ## 4. 风险登记
 
@@ -78,7 +86,7 @@ python3 tools/spec_check.py --strict
 | Hilt + KSP 在 13 模块下的处理时间偏长 | 中 | 增量构建变慢 | 仅 feature/app 应用 Hilt，JVM 模块不引入 |
 | 媒体库在不同厂商 ROM 上行为差异 | 中 | 曲库缺失/重复 | 以 MediaStore 为准，不做二次去重；收集机型反馈 |
 | 无真机验证导致 UI 细节问题 | 高 | 观感/交互瑕疵 | §3 矩阵逐条走查；优先修权限与播放路径 |
-| 未做 UI 测试 | 高 | 文案/交互回归 | 规格已写 Gherkin，可直接转 `createComposeRule` 用例 |
+| UI 自动化只覆盖曲库页 | 高 | 播放页/我的页文案回归 | 规格已写 Gherkin，可按 `LibraryScreenTest` 的写法逐页补 |
 | 签名配置缺失时 release 不可安装 | 低 | 无法分发 | 构建脚本已做存在性判断，缺失时产出 unsigned 包 |
 
 ## 5. 复核结论

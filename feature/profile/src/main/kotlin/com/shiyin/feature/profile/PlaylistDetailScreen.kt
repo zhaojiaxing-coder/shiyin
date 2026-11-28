@@ -96,7 +96,7 @@ fun PlaylistDetailScreen(
             if (state.songs.isEmpty()) {
                 EmptyState(
                     title = "歌单还是空的",
-                    message = "在曲库里长按歌曲可以加入歌单（后续版本），现在也可以从「我的收藏」开始试听。",
+                    message = "在曲库或搜索里点歌曲右侧的「⋮」，选择「加入歌单」即可把歌放进来。",
                 )
                 return@Column
             }

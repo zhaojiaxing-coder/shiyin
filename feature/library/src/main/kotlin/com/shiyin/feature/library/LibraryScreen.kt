@@ -20,6 +20,7 @@ import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material.icons.rounded.GraphicEq
 import androidx.compose.material.icons.rounded.MoreVert
+import androidx.compose.material.icons.rounded.PlaylistAdd
 import androidx.compose.material.icons.rounded.Sort
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -53,6 +54,7 @@ import com.shiyin.core.model.SongSort
 fun LibraryRoute(
     onRequestPermission: () -> Unit,
     onOpenPlayer: () -> Unit,
+    onAddToPlaylist: (Song) -> Unit,
     viewModel: LibraryViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
@@ -65,6 +67,7 @@ fun LibraryRoute(
             onOpenPlayer()
         },
         onToggleFavorite = viewModel::onToggleFavorite,
+        onAddToPlaylist = onAddToPlaylist,
         onRequestPermission = onRequestPermission,
     )
 }
@@ -75,6 +78,7 @@ fun LibraryScreen(
     onSortChange: (SongSort) -> Unit,
     onSongClick: (Song) -> Unit,
     onToggleFavorite: (Song) -> Unit,
+    onAddToPlaylist: (Song) -> Unit,
     onRequestPermission: () -> Unit,
 ) {
     when (state) {
@@ -103,6 +107,7 @@ fun LibraryScreen(
             onSortChange = onSortChange,
             onSongClick = onSongClick,
             onToggleFavorite = onToggleFavorite,
+            onAddToPlaylist = onAddToPlaylist,
         )
     }
 }
@@ -113,6 +118,7 @@ private fun LibraryContent(
     onSortChange: (SongSort) -> Unit,
     onSongClick: (Song) -> Unit,
     onToggleFavorite: (Song) -> Unit,
+    onAddToPlaylist: (Song) -> Unit,
 ) {
     Column(modifier = Modifier.fillMaxSize()) {
         LibraryHeader(
@@ -129,6 +135,7 @@ private fun LibraryContent(
                     isFavorite = song.id in state.favoriteIds,
                     onClick = { onSongClick(song) },
                     onToggleFavorite = { onToggleFavorite(song) },
+                    onAddToPlaylist = { onAddToPlaylist(song) },
                 )
                 ShiyinDivider(modifier = Modifier.padding(start = 72.dp))
             }
@@ -187,12 +194,15 @@ private fun SongRow(
     isFavorite: Boolean,
     onClick: () -> Unit,
     onToggleFavorite: () -> Unit,
+    onAddToPlaylist: () -> Unit,
 ) {
+    var menuExpanded by remember { mutableStateOf(false) }
+
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick)
-            .padding(horizontal = 16.dp, vertical = 10.dp),
+            .padding(start = 16.dp, end = 4.dp, top = 10.dp, bottom = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         ArtworkPlaceholder(title = song.title)
@@ -227,6 +237,27 @@ private fun SongRow(
                 contentDescription = if (isFavorite) "取消收藏" else "收藏",
                 tint = if (isFavorite) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.onSurfaceVariant,
             )
+        }
+
+        // 更多操作收进二级菜单：列表项已有收藏按钮，再平铺一个「加入歌单」会挤掉标题。
+        Box {
+            IconButton(onClick = { menuExpanded = true }) {
+                Icon(
+                    imageVector = Icons.Rounded.MoreVert,
+                    contentDescription = "更多操作",
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            DropdownMenu(expanded = menuExpanded, onDismissRequest = { menuExpanded = false }) {
+                DropdownMenuItem(
+                    text = { Text("加入歌单") },
+                    leadingIcon = { Icon(Icons.Rounded.PlaylistAdd, contentDescription = null) },
+                    onClick = {
+                        menuExpanded = false
+                        onAddToPlaylist()
+                    },
+                )
+            }
         }
     }
 }

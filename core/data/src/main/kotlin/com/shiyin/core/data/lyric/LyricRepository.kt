@@ -57,8 +57,11 @@ class DefaultLyricRepository @Inject constructor(
     }
 
     /**
-     * 选词规则：优先有时间轴的，其次时长最接近的。
-     * 只按标题相等匹配会撞上翻唱/现场版，时长是成本最低的判别信号。
+     * 选词规则（与 specs/050-enrichment.md 的 SPEC-ENRICH-02 一致）：
+     * 1. 先找「有同步时间轴 且 时长差 ≤ 4s」的候选，取时长最接近的一条；
+     * 2. 若没有满足容差的同步歌词，退化为「全量候选里时长最接近的一条」。
+     *
+     * 不允许「同步但明显是另一首歌」——错歌的同步歌词比没有歌词更糟。
      */
     private fun pickBest(candidates: List<LrclibTrackDto>, song: Song): LrclibTrackDto {
         val usable = candidates.filter {
@@ -67,13 +70,15 @@ class DefaultLyricRepository @Inject constructor(
         if (usable.isEmpty()) throw NoSuchElementException("没有可用歌词")
 
         val targetSec = song.durationMs / 1000.0
-        val toleranceSec = 4.0
+        val withinTolerance = usable.filter {
+            !it.syncedLyrics.isNullOrBlank() && abs(it.duration - targetSec) <= TOLERANCE_SEC
+        }
+        if (withinTolerance.isNotEmpty()) {
+            return withinTolerance.minByOrNull { abs(it.duration - targetSec) }
+                ?: throw NoSuchElementException("没有可用歌词")
+        }
 
-        val synced = usable.filter { !it.syncedLyrics.isNullOrBlank() }
-        val pool = synced.ifEmpty { usable }
-        return pool.minByOrNull { abs(it.duration - targetSec) }
-            ?.takeIf { abs(it.duration - targetSec) <= toleranceSec }
-            ?: pool.minByOrNull { abs(it.duration - targetSec) }
+        return usable.minByOrNull { abs(it.duration - targetSec) }
             ?: throw NoSuchElementException("没有可用歌词")
     }
 
@@ -81,5 +86,10 @@ class DefaultLyricRepository @Inject constructor(
         if (raw.isBlank()) return Lyric.EMPTY
         val lines = LrcParser.parse(raw)
         return Lyric(synced = lines, plain = raw, fromCache = fromCache)
+    }
+
+    private companion object {
+        /** 4 秒容差：吸收不同来源的编码误差与前后奏差异，又不至于把现场版认成录音室版。 */
+        const val TOLERANCE_SEC = 4.0
     }
 }
