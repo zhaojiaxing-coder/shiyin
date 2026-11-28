@@ -40,6 +40,7 @@
 | `:core:datastore` | library | 偏好设置读写 | 业务逻辑 |
 | `:core:designsystem` | library | 主题、色彩、通用状态组件 | 领域模型依赖 |
 | `:core:model` | JVM | 纯 Kotlin 领域模型 | 任何 Android 依赖 |
+| `:core:testing` | JVM | 共享测试规则（`MainDispatcherRule`） | 被生产代码依赖（仅 testImplementation 引入） |
 | `:core:common` | JVM | 调度器/时间源抽象、格式化、LRC 解析 | 任何 Android 依赖 |
 
 **为什么 model 与 common 是 JVM 模块**：它们的单测不需要 Robolectric，秒级运行；同时也从编译期禁止了「在领域模型里塞 Uri/Context」的坏习惯。
