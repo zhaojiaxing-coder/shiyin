@@ -1,0 +1,322 @@
+package com.shiyin.feature.profile
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.DeleteOutline
+import androidx.compose.material.icons.rounded.QueueMusic
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.shiyin.core.common.formatDuration
+import com.shiyin.core.designsystem.component.SectionHeader
+import com.shiyin.core.designsystem.component.ShiyinDivider
+import com.shiyin.core.datastore.ThemeMode
+import com.shiyin.core.model.Playlist
+import com.shiyin.core.model.Song
+
+@Composable
+fun ProfileRoute(
+    onOpenPlayer: () -> Unit,
+    onOpenPlaylist: (Long) -> Unit,
+    viewModel: ProfileViewModel = hiltViewModel(),
+) {
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
+
+    ProfileScreen(
+        state = state,
+        onPlaySong = { song ->
+            viewModel.playSong(song)
+            onOpenPlayer()
+        },
+        onOpenPlaylist = onOpenPlaylist,
+        onCreatePlaylist = viewModel::createPlaylist,
+        onDeletePlaylist = viewModel::deletePlaylist,
+        onThemeModeChange = viewModel::setThemeMode,
+        onDynamicColorChange = viewModel::setDynamicColor,
+        onNetworkEnrichmentChange = viewModel::setNetworkEnrichment,
+    )
+}
+
+@Composable
+fun ProfileScreen(
+    state: ProfileUiState,
+    onPlaySong: (Song) -> Unit,
+    onOpenPlaylist: (Long) -> Unit,
+    onCreatePlaylist: (String) -> Unit,
+    onDeletePlaylist: (Long) -> Unit,
+    onThemeModeChange: (ThemeMode) -> Unit,
+    onDynamicColorChange: (Boolean) -> Unit,
+    onNetworkEnrichmentChange: (Boolean) -> Unit,
+) {
+    var showCreateDialog by remember { mutableStateOf(false) }
+
+    LazyColumn(modifier = Modifier.fillMaxSize()) {
+        item {
+            Column(modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 16.dp, bottom = 8.dp)) {
+                Text(text = "我的", style = MaterialTheme.typography.headlineSmall)
+                Text(
+                    text = "收藏、歌单与偏好都只在本地保存",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+
+        item { SectionHeader(title = "我的收藏") }
+        if (state.favoriteSongs.isEmpty()) {
+            item {
+                Text(
+                    text = "还没有收藏。在曲库里点歌名右侧的心形即可收藏。",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+                )
+            }
+        } else {
+            items(items = state.favoriteSongs.take(FAVORITE_PREVIEW), key = { "fav-${it.id}" }) { song ->
+                CompactSongRow(song = song, onClick = { onPlaySong(song) })
+            }
+        }
+
+        item { SectionHeader(title = "我的歌单") }
+        items(items = state.playlists, key = { "pl-${it.id}" }) { playlist ->
+            PlaylistRow(
+                playlist = playlist,
+                onClick = { onOpenPlaylist(playlist.id) },
+                onDelete = { onDeletePlaylist(playlist.id) },
+            )
+        }
+        item {
+            TextButton(
+                onClick = { showCreateDialog = true },
+                modifier = Modifier.padding(start = 8.dp),
+            ) {
+                Icon(Icons.Rounded.Add, contentDescription = null)
+                Spacer(modifier = Modifier.width(8.dp))
+                Text("新建歌单")
+            }
+        }
+
+        item { ShiyinDivider(modifier = Modifier.padding(vertical = 8.dp)) }
+        item { SectionHeader(title = "外观") }
+        item {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 4.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                ThemeMode.entries.forEach { mode ->
+                    FilterChip(
+                        selected = state.themeMode == mode,
+                        onClick = { onThemeModeChange(mode) },
+                        label = { Text(mode.label()) },
+                    )
+                }
+            }
+        }
+        item {
+            SettingSwitchRow(
+                title = "跟随壁纸取色",
+                subtitle = "Android 12 及以上生效，优先使用系统动态配色",
+                checked = state.dynamicColor,
+                onCheckedChange = onDynamicColorChange,
+            )
+        }
+
+        item { SectionHeader(title = "在线补全") }
+        item {
+            SettingSwitchRow(
+                title = "联网获取封面与歌词",
+                subtitle = "仅发送歌曲名与歌手名到公开接口；关闭后完全离线运行",
+                checked = state.networkEnrichment,
+                onCheckedChange = onNetworkEnrichmentChange,
+            )
+        }
+
+        item {
+            Column(modifier = Modifier.padding(16.dp)) {
+                Text(text = "关于拾音", style = MaterialTheme.typography.titleSmall)
+                Text(
+                    text = "版本 0.1.0 · MIT · 一个用于学习现代 Android 架构的本地音乐播放器",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(top = 4.dp),
+                )
+            }
+        }
+    }
+
+    if (showCreateDialog) {
+        PlaylistNameDialog(
+            title = "新建歌单",
+            initialName = "",
+            onConfirm = { name ->
+                onCreatePlaylist(name)
+                showCreateDialog = false
+            },
+            onDismiss = { showCreateDialog = false },
+        )
+    }
+}
+
+@Composable
+private fun CompactSongRow(song: Song, onClick: () -> Unit) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = song.title,
+                style = MaterialTheme.typography.bodyLarge,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Text(
+                text = song.artist,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 1,
+            )
+        }
+        Text(
+            text = formatDuration(song.durationMs),
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+}
+
+@Composable
+private fun PlaylistRow(playlist: Playlist, onClick: () -> Unit, onDelete: () -> Unit) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .padding(start = 16.dp, end = 4.dp, top = 8.dp, bottom = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            imageVector = Icons.Rounded.QueueMusic,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.primary,
+        )
+        Spacer(modifier = Modifier.width(16.dp))
+        Column(modifier = Modifier.weight(1f)) {
+            Text(text = playlist.name, style = MaterialTheme.typography.bodyLarge)
+            Text(
+                text = "${playlist.songCount} 首",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        IconButton(onClick = onDelete) {
+            Icon(
+                imageVector = Icons.Rounded.DeleteOutline,
+                contentDescription = "删除歌单 ${playlist.name}",
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+}
+
+@Composable
+private fun SettingSwitchRow(
+    title: String,
+    subtitle: String,
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(modifier = Modifier.weight(1f)) {
+            Text(text = title, style = MaterialTheme.typography.bodyLarge)
+            Text(
+                text = subtitle,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Switch(checked = checked, onCheckedChange = onCheckedChange)
+    }
+}
+
+@Composable
+fun PlaylistNameDialog(
+    title: String,
+    initialName: String,
+    onConfirm: (String) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    var name by remember { mutableStateOf(initialName) }
+    val trimmed = name.trim()
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(title) },
+        text = {
+            OutlinedTextField(
+                value = name,
+                onValueChange = { name = it },
+                singleLine = true,
+                label = { Text("歌单名") },
+                isError = trimmed.length > MAX_NAME_LENGTH,
+                supportingText = { Text("${trimmed.length}/$MAX_NAME_LENGTH") },
+            )
+        },
+        confirmButton = {
+            TextButton(
+                onClick = { onConfirm(trimmed) },
+                enabled = trimmed.isNotEmpty() && trimmed.length <= MAX_NAME_LENGTH,
+            ) { Text("保存") }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss) { Text("取消") }
+        },
+    )
+}
+
+private fun ThemeMode.label(): String = when (this) {
+    ThemeMode.SYSTEM -> "跟随系统"
+    ThemeMode.LIGHT -> "浅色"
+    ThemeMode.DARK -> "深色"
+}
+
+private const val FAVORITE_PREVIEW = 5
+private const val MAX_NAME_LENGTH = 40
