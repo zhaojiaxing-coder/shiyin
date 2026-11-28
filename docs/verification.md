@@ -12,7 +12,7 @@
 | 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 35 条、被引用 31 条、**未定义引用 0 条**；退出码 0 |
 | 5 | feature 无横向依赖 | `grep -rn 'project(":feature' feature/*/build.gradle.kts` | 无命中 |
 | 6 | feature 不直连 database/network | `grep -rn 'core:database\|core:network\|retrofit2' feature/*/build.gradle.kts` | 无命中 |
-| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 79 个业务/测试 Kotlin 文件（不含 build-logic），全仓 7398 行 |
+| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 79 个业务/测试 Kotlin 文件（不含 build-logic），全仓 7400 行 |
 | 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 14 个 Gradle 子项目 + `build-logic` |
 | 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 78 个：75 个 JVM/Robolectric + 3 个 Compose UI |
 

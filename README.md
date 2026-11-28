@@ -112,6 +112,7 @@ Kotlin 2.0.21 · Compose BOM 2024.12.01 · Material 3 · AGP 8.7.3 / Gradle 8.11
 
 | 文档 | 内容 |
 | --- | --- |
+| `docs/final-report.md` | **一页交付**：结论、方案、结构、关键实现、验证、限制 |
 | `docs/research.md` | 开源项目调研（NIA / UAMP / InnerTune / JetpackMvvm）与可借鉴点、放弃项的理由 |
 | `docs/architecture.md` | 分层、数据流、线程模型、错误策略、测试策略 |
 | `docs/verification.md` | 已实测项、待执行命令、手工验收矩阵、风险登记 |
