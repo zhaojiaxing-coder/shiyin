@@ -2,6 +2,8 @@
 
 一个**本地优先**的 Android 音乐播放器，也是一份可以照着读的现代 Android 工程样板：Kotlin + Jetpack Compose + MVVM + 多模块 + SDD。
 
+> 仓库：<https://gitee.com/have-a-cup-of-java11/shiyin>
+>
 > 不登录、不上传、不聚合版权音源。曲库来自你自己的手机，联网只用于补封面与歌词，且可以完全关掉。
 
 ---

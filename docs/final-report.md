@@ -11,7 +11,7 @@
 | 最终做了什么 | 新建独立开源项目 **拾音**：本地优先的音乐播放器，Kotlin + Compose + MVVM + 多模块 + SDD |
 | 代码规模 | 14 个 Gradle 子项目 + `build-logic`；79 个业务/测试 Kotlin 文件；约 7400 行（含 build-logic 与测试） |
 | 规格与测试 | 35 条规格（Gherkin），31 条有自动化守护，78 个用例（75 JVM/Robolectric + 3 Compose UI） |
-| 状态 | 代码与文档完成并本地提交；**未编译、未测试、未运行**（按要求）；**未推送**（无远端与凭据） |
+| 状态 | 代码与文档完成；已推送至 Gitee 公开仓库 `have-a-cup-of-java11/shiyin`；**未编译、未测试、未运行**（按要求） |
 
 ## 2. 项目盘点与决策
 
@@ -127,17 +127,19 @@ shiyin/
 | `7d48430` | 队列查看与跳转、冷启动恢复、失败提示、歌单重命名 |
 | `b06cec4` | 查看全部、搜索历史持久化、抽出 `:core:testing` |
 
-**获取代码**：远端尚未配置，已将全部历史打包为 `git bundle`（见交付说明末尾），可离线克隆：
+**获取代码**：
 
 ```bash
-git clone shiyin.bundle shiyin
+git clone https://gitee.com/have-a-cup-of-java11/shiyin.git
+# 或离线：git clone shiyin.bundle shiyin
 ```
 
-**推送**（待提供远端与凭据）：
+**远端配置**（已生效）：
 
 ```bash
-git remote add origin <repo-url>
+git remote -v
+# origin  https://gitee.com/have-a-cup-of-java11/shiyin.git (fetch/push)
 git push -u origin main
-# 或用 gh（需先 gh auth login）
-gh repo create shiyin --private --source=. --remote=origin --push
 ```
+
+仓库为 **public**（MIT 许可）。如需调整可见性，可在 Gitee 仓库设置里修改。
