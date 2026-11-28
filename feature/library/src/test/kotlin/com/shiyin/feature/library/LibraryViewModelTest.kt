@@ -1,6 +1,7 @@
 package com.shiyin.feature.library
 
 import com.google.common.truth.Truth.assertThat
+import com.shiyin.core.testing.MainDispatcherRule
 import com.shiyin.core.common.ErrorKind
 import com.shiyin.core.data.collection.CollectionRepository
 import com.shiyin.core.data.song.SongRepository
@@ -125,6 +126,8 @@ class LibraryViewModelTest {
 
         override fun observeFavoriteIds(): Flow<Set<Long>> = favorites
         override fun observePlaylists(): Flow<List<Playlist>> = playlists
+
+        override fun observeFavoriteSongIds(): Flow<List<Long>> = MutableStateFlow(emptyList())
         override fun observePlaylistSongIds(playlistId: Long): Flow<List<Long>> = MutableStateFlow(emptyList())
 
         override suspend fun toggleFavorite(songId: Long) = Unit

@@ -8,4 +8,6 @@ android {
 
 dependencies {
     implementation(project(":core:media"))
+
+    testImplementation(project(":core:testing"))
 }

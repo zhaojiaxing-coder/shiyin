@@ -15,7 +15,8 @@
 | 队列 | 点击即从该曲开始，顺序沿用当前列表；可查看队列并跳转；冷启动恢复上次歌曲（暂停态） |
 | 播放控制 | 循环三态（关/列表/单曲）、随机播放、进度拖拽 |
 | 收藏 / 歌单 | Room 持久化，歌单去重、顺序稳定、级联删除；曲库与搜索可一键「加入歌单」 |
-| 最近播放 | 按最近播放时间倒序，同一首只留一行并累计次数 |
+| 最近播放 | 按最近播放时间倒序，同一首只留一行并累计次数；收藏与最近均可「查看全部」 |
+| 搜索历史 | 最近 6 条持久化到 DataStore，杀进程后仍在；空值忽略、重复置顶 |
 | 搜索 | 本地即时搜索，300ms 防抖，标题前缀 > 标题 > 歌手 > 专辑的相关度排序 |
 | 歌词 | LRC 解析 + 当前行高亮；来自 lrclib，命中缓存后离线可用 |
 | 封面 | iTunes 公开检索，600×600，内存缓存 |
@@ -48,6 +49,7 @@ core/
   data/                 仓储实现 · 用例 · DTO↔领域映射
   media/                MediaSessionService · PlaybackConnection · 快照
   designsystem/         主题、色彩、空/错/载状态组件
+  testing/              共享测试规则（MainDispatcherRule）
 feature/
   library/              曲库
   search/               搜索
@@ -83,8 +85,8 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
      └──────────────── tools/spec_check.py 双向校验 ◄──────────────────────────┘
 ```
 
-- 33 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM}-nn`；
-- 29 条已有测试守护（65 个 JVM 用例 + 3 个 Compose UI 用例），其余 4 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
+- 35 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM}-nn`；
+- 31 条已有测试守护（75 个 JVM 用例 + 3 个 Compose UI 用例），其余 4 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 

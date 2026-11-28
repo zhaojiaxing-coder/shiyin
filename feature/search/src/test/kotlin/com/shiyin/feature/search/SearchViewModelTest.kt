@@ -1,6 +1,8 @@
 package com.shiyin.feature.search
 
 import com.google.common.truth.Truth.assertThat
+import com.shiyin.core.testing.MainDispatcherRule
+import com.shiyin.core.data.search.SearchHistoryRepository
 import com.shiyin.core.data.song.SongRepository
 import com.shiyin.core.data.usecase.BuildQueueUseCase
 import com.shiyin.core.data.usecase.SearchSongsUseCase
@@ -33,9 +35,12 @@ class SearchViewModelTest {
         uri = "content://media/$id",
     )
 
+    private val history = FakeSearchHistoryRepository()
+
     private fun viewModel(songs: List<Song>) = SearchViewModel(
         songRepository = FakeSongRepository(MutableStateFlow(songs)),
         searchSongs = SearchSongsUseCase(),
+        searchHistory = history,
         playbackConnection = mockk(relaxed = true),
         buildQueue = BuildQueueUseCase(),
     )
@@ -93,8 +98,36 @@ class SearchViewModelTest {
         assertThat(viewModel.uiState.value).isInstanceOf(SearchUiState.NoResult::class.java)
     }
 
+    // Spec: SPEC-SEARCH-04
+    @Test
+    fun `submitting a query records it in history`() = runTest(mainDispatcherRule.testDispatcher) {
+        val viewModel = viewModel(listOf(song(1, "晴天")))
+
+        viewModel.onQueryChange("  晴天 ")
+        viewModel.onSubmitQuery()
+        runCurrent()
+
+        assertThat(history.stored.value).containsExactly("晴天")
+    }
+
     private class FakeSongRepository(private val songs: MutableStateFlow<List<Song>>) : SongRepository {
         override fun observeSongs(): Flow<List<Song>> = songs
         override suspend fun getSong(songId: Long): Song? = songs.value.firstOrNull { it.id == songId }
+    }
+
+    /** 用内存实现替代 DataStore：这里只验证「提交即写入历史」这条契约。 */
+    private class FakeSearchHistoryRepository : SearchHistoryRepository {
+        val stored = MutableStateFlow<List<String>>(emptyList())
+        override val recentQueries: Flow<List<String>> = stored
+
+        override suspend fun add(query: String) {
+            val trimmed = query.trim()
+            if (trimmed.isEmpty()) return
+            stored.value = (listOf(trimmed) + stored.value.filterNot { it.equals(trimmed, ignoreCase = true) }).take(6)
+        }
+
+        override suspend fun clear() {
+            stored.value = emptyList()
+        }
     }
 }

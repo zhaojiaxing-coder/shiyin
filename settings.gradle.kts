@@ -29,6 +29,7 @@ include(":app")
 
 include(":core:model")
 include(":core:common")
+include(":core:testing")
 include(":core:database")
 include(":core:network")
 include(":core:datastore")

@@ -9,14 +9,14 @@
 | 1 | 工具链就绪 | `java -version`；`ls ~/Library/Android/sdk/platforms` | JDK 17.0.20.1；platform `android-35`，build-tools `34.0.0/35.0.0` |
 | 2 | 依赖制品可取（15 个 POM） | `curl -o /dev/null -w "%{http_code}" <pom-url>` | 全部 `200`（含 AGP 8.7.3、Kotlin 2.0.21、KSP 2.0.21-1.0.28、Compose BOM 2024.12.01、Media3 1.5.1、Room 2.6.1、Hilt 2.52、Retrofit 2.11.0、Turbine 1.2.0、Robolectric 4.14.1） |
 | 3 | Maven 仓库连通 | `curl https://dl.google.com/...`；`curl https://repo1.maven.org/...` | `200`，耗时 0.25s / 0.75s |
-| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 33 条、被引用 29 条、**未定义引用 0 条**；退出码 0 |
+| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 35 条、被引用 31 条、**未定义引用 0 条**；退出码 0 |
 | 5 | feature 无横向依赖 | `grep -rn 'project(":feature' feature/*/build.gradle.kts` | 无命中 |
 | 6 | feature 不直连 database/network | `grep -rn 'core:database\|core:network\|retrofit2' feature/*/build.gradle.kts` | 无命中 |
-| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 71 个业务/测试 Kotlin 文件（不含 build-logic），全仓 6131 行 |
-| 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 13 个 Gradle 子项目 + `build-logic` |
-| 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 68 个：65 个 JVM/Robolectric + 3 个 Compose UI |
+| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 79 个业务/测试 Kotlin 文件（不含 build-logic），全仓 7398 行 |
+| 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 14 个 Gradle 子项目 + `build-logic` |
+| 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 78 个：75 个 JVM/Robolectric + 3 个 Compose UI |
 
-> 规格追踪覆盖：29/33 有自动化守护；其余 4 条（后台播放、控制手势、队列跳转、冷启动恢复）为纯系统级行为，见 §3 手工矩阵。
+> 规格追踪覆盖：31/35 有自动化守护；其余 4 条（后台播放、控制手势、队列跳转、冷启动恢复）为纯系统级行为，见 §3 手工矩阵。
 
 ## 2. 待执行（本机第一次跑，按此顺序）
 
@@ -27,10 +27,11 @@ cd /Users/zhao/shiyin
 ./gradlew :app:assembleDebug --stacktrace
 #    期望：BUILD SUCCESSFUL，产物 app/build/outputs/apk/debug/app-debug.apk
 
-# 2.2 单元测试（JVM + Robolectric，共 65 例）
+# 2.2 单元测试（JVM + Robolectric，共 75 例）
 ./gradlew testDebugUnitTest
 #    期望：app(8) core:common(11) core:model(2) core:data(21) core:database(10)
-#          core:datastore(3) core:media(3) feature:library(4) feature:search(3) 全绿
+#          core:datastore(8) core:media(3) feature:library(4) feature:profile(4)
+#          feature:search(4) 全绿
 
 # 2.2b UI 测试（需模拟器或真机，共 3 例）
 ./gradlew :feature:library:connectedDebugAndroidTest
@@ -73,10 +74,12 @@ python3 tools/spec_check.py --strict
 | SPEC-COLLECT-04 | 连播三首后进入「我的」 | 「最近播放」按时间倒序，重复播放不重复占行 |
 | SPEC-COLLECT-05 | 曲库点「⋮」→ 加入歌单；再试「新建并加入」 | 弹层列出歌单与歌曲数；新建后歌曲立即在歌单内 |
 | SPEC-COLLECT-06 | 点歌单的编辑图标，改名并清空再试 | 改名生效并去空白；空名无法保存 |
+| SPEC-COLLECT-07 | 收藏 >5 首后点「查看全部」；最近播放同理 | 顺序与来源一致；删除的歌曲不出现空行 |
 | SPEC-ENRICH-03 | 播放冷门歌（iTunes 无结果） | 显示占位封面，不崩溃、不重试轰炸 |
 | SPEC-SETTINGS-01 | 三态切换 + 杀进程重进 | 立即生效且持久化 |
 | SPEC-SETTINGS-02 | API 26 设备打开动态取色 | 使用品牌色，不崩溃 |
 | SPEC-SETTINGS-03 | 关闭联网开关后播放 | 抓包零请求；封面占位、歌词"暂无" |
+| SPEC-SEARCH-04 | 搜索两次后杀掉进程再进入搜索页 | 「最近搜索」顺序保留，重复关键词置顶不重复 |
 | SPEC-PERM-01 | Android 14 首次进入，允许媒体 | 曲库 2 秒内出内容 |
 | SPEC-PERM-02 | 拒绝通知权限后播放 | 音频正常，无通知，不反复弹窗 |
 | SPEC-PERM-03 | 勾选"不再询问"后点"去授权" | 跳系统设置；返回后曲库自动刷新 |

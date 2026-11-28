@@ -2,6 +2,7 @@ package com.shiyin.feature.search
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.shiyin.core.data.search.SearchHistoryRepository
 import com.shiyin.core.data.song.SongRepository
 import com.shiyin.core.data.usecase.BuildQueueUseCase
 import com.shiyin.core.data.usecase.SearchSongsUseCase
@@ -17,7 +18,7 @@ import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.stateIn
-import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
 import javax.inject.Inject
 
 sealed interface SearchUiState {
@@ -38,12 +39,12 @@ sealed interface SearchUiState {
 class SearchViewModel @Inject constructor(
     songRepository: SongRepository,
     private val searchSongs: SearchSongsUseCase,
+    private val searchHistory: SearchHistoryRepository,
     private val playbackConnection: PlaybackConnection,
     private val buildQueue: BuildQueueUseCase,
 ) : ViewModel() {
 
     private val query = MutableStateFlow("")
-    private val recentQueries = MutableStateFlow<List<String>>(emptyList())
 
     /**
      * 输入框直接绑这个「未防抖」的值；uiState 里的结果是防抖后的。
@@ -58,7 +59,7 @@ class SearchViewModel @Inject constructor(
     val uiState: StateFlow<SearchUiState> = combine(
         library,
         query.debounce(DEBOUNCE_MS),
-        recentQueries,
+        searchHistory.recentQueries,
     ) { songs, rawQuery, recent ->
         val trimmed = rawQuery.trim()
         when {
@@ -86,9 +87,7 @@ class SearchViewModel @Inject constructor(
     fun onSubmitQuery() {
         val trimmed = query.value.trim()
         if (trimmed.length < MIN_RECENT_QUERY) return
-        recentQueries.update { current ->
-            (listOf(trimmed) + current.filterNot { it.equals(trimmed, ignoreCase = true) }).take(MAX_RECENT)
-        }
+        viewModelScope.launch { searchHistory.add(trimmed) }
     }
 
     fun onResultClick(song: Song) {
@@ -100,7 +99,6 @@ class SearchViewModel @Inject constructor(
     private companion object {
         const val DEBOUNCE_MS = 300L
         const val STOP_TIMEOUT_MS = 5_000L
-        const val MAX_RECENT = 6
         const val MIN_RECENT_QUERY = 1
     }
 }

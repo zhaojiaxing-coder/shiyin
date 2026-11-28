@@ -4,7 +4,7 @@ import com.google.common.truth.Truth.assertThat
 import com.shiyin.core.data.collection.CollectionRepository
 import com.shiyin.core.model.Playlist
 import com.shiyin.core.model.Song
-import com.shiyin.player.MainDispatcherRule
+import com.shiyin.core.testing.MainDispatcherRule
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -81,6 +81,8 @@ class AddToPlaylistViewModelTest {
 
         override fun observeFavoriteIds(): Flow<Set<Long>> = MutableStateFlow(emptySet())
         override fun observePlaylists(): Flow<List<Playlist>> = playlists
+
+        override fun observeFavoriteSongIds(): Flow<List<Long>> = MutableStateFlow(emptyList())
         override fun observePlaylistSongIds(playlistId: Long): Flow<List<Long>> = MutableStateFlow(emptyList())
 
         override suspend fun toggleFavorite(songId: Long) = Unit

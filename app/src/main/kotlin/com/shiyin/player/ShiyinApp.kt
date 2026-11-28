@@ -36,12 +36,15 @@ import com.shiyin.feature.player.MiniPlayer
 import com.shiyin.feature.player.PlayerRoute
 import com.shiyin.feature.profile.PlaylistDetailRoute
 import com.shiyin.feature.profile.ProfileRoute
+import com.shiyin.feature.profile.SongListRoute
+import com.shiyin.feature.profile.SongListSource
 import com.shiyin.feature.search.SearchRoute
 import com.shiyin.player.navigation.LibraryDestination
 import com.shiyin.player.navigation.PlaylistDetailDestination
 import com.shiyin.player.navigation.PlayerDestination
 import com.shiyin.player.navigation.ProfileDestination
 import com.shiyin.player.navigation.SearchDestination
+import com.shiyin.player.navigation.SongListDestination
 import com.shiyin.player.navigation.TopLevelDestination
 import com.shiyin.player.permission.MediaPermissions
 import com.shiyin.player.playlist.AddToPlaylistSheet
@@ -148,6 +151,19 @@ private fun ShiyinNavHost() {
                     onOpenPlaylist = { playlistId ->
                         navController.navigate(PlaylistDetailDestination(playlistId))
                     },
+                    onOpenFavorites = {
+                        navController.navigate(SongListDestination(SongListSource.FAVORITES.name))
+                    },
+                    onOpenRecent = {
+                        navController.navigate(SongListDestination(SongListSource.RECENT.name))
+                    },
+                )
+            }
+
+            composable<SongListDestination> {
+                SongListRoute(
+                    onBack = { navController.popBackStack() },
+                    onOpenPlayer = { navController.navigate(PlayerDestination) },
                 )
             }
 

@@ -26,6 +26,13 @@ data object PlayerDestination
 @Serializable
 data class PlaylistDetailDestination(val playlistId: Long)
 
+/**
+ * 「查看全部」列表：source 取 SongListSource 的枚举名。
+ * 用一个目的地承载收藏/最近播放，避免两条几乎相同的路由与页面。
+ */
+@Serializable
+data class SongListDestination(val source: String)
+
 enum class TopLevelDestination(
     val label: String,
     val icon: ImageVector,

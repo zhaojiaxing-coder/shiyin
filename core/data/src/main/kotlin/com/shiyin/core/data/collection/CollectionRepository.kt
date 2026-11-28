@@ -18,7 +18,12 @@ import javax.inject.Singleton
  * 接口与实现分开，ViewModel 只依赖接口，单测里可以直接换 Fake。
  */
 interface CollectionRepository {
+    /** 用于「是否已收藏」的判断，不需要顺序。 */
     fun observeFavoriteIds(): Flow<Set<Long>>
+
+    /** 用于「收藏全部」列表，按收藏时间倒序（DAO 已排序）。 */
+    fun observeFavoriteSongIds(): Flow<List<Long>>
+
     fun observePlaylists(): Flow<List<Playlist>>
     fun observePlaylistSongIds(playlistId: Long): Flow<List<Long>>
 
@@ -39,9 +44,12 @@ class DefaultCollectionRepository @Inject constructor(
 ) : CollectionRepository {
 
     override fun observeFavoriteIds(): Flow<Set<Long>> =
-        favoriteDao.observeIds()
+        observeFavoriteSongIds()
             .map { it.toSet() }
             .flowOn(dispatchers.io)
+
+    override fun observeFavoriteSongIds(): Flow<List<Long>> =
+        favoriteDao.observeIds().flowOn(dispatchers.io)
 
     override fun observePlaylists(): Flow<List<Playlist>> =
         playlistDao.observeAll()

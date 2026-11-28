@@ -36,7 +36,14 @@ data class UserSettings(
     val lastPlayedSongId: Long = -1,
 )
 
-private val Context.settingsDataStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
+/**
+ * 全 App 唯一的 Preferences 实例。
+ *
+ * 必须是 internal 而不是 private：同一文件名不能创建两个 DataStore（会抛
+ * "There are multiple DataStores active for the same file"）。搜索历史等其它
+ * 偏好型数据都复用它，而不是各自再开一个文件。
+ */
+internal val Context.settingsDataStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
 
 /**
  * 设置存储。

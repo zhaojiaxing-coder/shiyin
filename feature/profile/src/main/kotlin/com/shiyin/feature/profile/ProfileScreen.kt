@@ -48,12 +48,16 @@ import com.shiyin.core.model.Song
 fun ProfileRoute(
     onOpenPlayer: () -> Unit,
     onOpenPlaylist: (Long) -> Unit,
+    onOpenFavorites: () -> Unit,
+    onOpenRecent: () -> Unit,
     viewModel: ProfileViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
 
     ProfileScreen(
         state = state,
+        onOpenFavorites = onOpenFavorites,
+        onOpenRecent = onOpenRecent,
         onPlayFavorite = { song ->
             viewModel.playFavorite(song)
             onOpenPlayer()
@@ -75,6 +79,8 @@ fun ProfileRoute(
 @Composable
 fun ProfileScreen(
     state: ProfileUiState,
+    onOpenFavorites: () -> Unit,
+    onOpenRecent: () -> Unit,
     onPlayFavorite: (Song) -> Unit,
     onPlayRecent: (Song) -> Unit,
     onOpenPlaylist: (Long) -> Unit,
@@ -100,7 +106,13 @@ fun ProfileScreen(
             }
         }
 
-        item { SectionHeader(title = "我的收藏") }
+        item {
+            SectionHeader(title = "我的收藏") {
+                if (state.favoriteSongs.size > SECTION_PREVIEW) {
+                    TextButton(onClick = onOpenFavorites) { Text("查看全部") }
+                }
+            }
+        }
         if (state.favoriteSongs.isEmpty()) {
             item {
                 Text(
@@ -116,7 +128,13 @@ fun ProfileScreen(
             }
         }
 
-        item { SectionHeader(title = "最近播放") }
+        item {
+            SectionHeader(title = "最近播放") {
+                if (state.recentSongs.size > SECTION_PREVIEW) {
+                    TextButton(onClick = onOpenRecent) { Text("查看全部") }
+                }
+            }
+        }
         if (state.recentSongs.isEmpty()) {
             item {
                 Text(

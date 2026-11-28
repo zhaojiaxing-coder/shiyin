@@ -10,6 +10,7 @@
 | SPEC-COLLECT-04 | `040-collection.md` | 播放历史按最近播放倒序，同一首只保留一行并累计次数 | `core/database/src/test/kotlin/com/shiyin/core/database/HistoryDaoTest.kt` |
 | SPEC-COLLECT-05 | `040-collection.md` | 可从曲库/搜索把歌曲加入已有歌单，或新建歌单并加入 | `app/src/test/kotlin/com/shiyin/player/playlist/AddToPlaylistViewModelTest.kt` |
 | SPEC-COLLECT-06 | `040-collection.md` | 歌单可重命名，名称校验与创建一致（去空白、非空、≤40 字） | `core/data/src/test/kotlin/com/shiyin/core/data/collection/CollectionRepositoryTest.kt` |
+| SPEC-COLLECT-07 | `040-collection.md` | 收藏与最近播放支持「查看全部」，顺序与来源一致（收藏时间 / 播放时间倒序） | `feature/profile/src/test/kotlin/com/shiyin/feature/profile/SongListViewModelTest.kt` |
 | SPEC-ENRICH-01 | `050-enrichment.md` | 用「歌手+标题+秒级时长」生成稳定匹配键 | `core/model/src/test/kotlin/com/shiyin/core/model/SongTest.kt` |
 | SPEC-ENRICH-02 | `050-enrichment.md` | 歌词优先取有时间轴的版本，按时长容差选优 | `core/data/src/test/kotlin/com/shiyin/core/data/lyric/LyricRepositoryTest.kt` |
 | SPEC-ENRICH-03 | `050-enrichment.md` | 封面按时长/标题校验后取 600x600，并做内存缓存 | `core/data/src/test/kotlin/com/shiyin/core/data/artwork/ArtworkRepositoryTest.kt` |
@@ -34,6 +35,7 @@
 | SPEC-SEARCH-01 | `030-search.md` | 输入即搜，300ms 防抖 | `feature/search/src/test/kotlin/com/shiyin/feature/search/SearchViewModelTest.kt` |
 | SPEC-SEARCH-02 | `030-search.md` | 结果按相关度排序：标题前缀 > 标题包含 > 歌手 > 专辑 | `core/data/src/test/kotlin/com/shiyin/core/data/usecase/SearchSongsUseCaseTest.kt` |
 | SPEC-SEARCH-03 | `030-search.md` | 多关键词为「与」语义；拉丁字母大小写不敏感 | `core/data/src/test/kotlin/com/shiyin/core/data/usecase/SearchSongsUseCaseTest.kt`<br>`feature/search/src/test/kotlin/com/shiyin/feature/search/SearchViewModelTest.kt` |
+| SPEC-SEARCH-04 | `030-search.md` | 搜索历史持久化：去空白、置顶、大小写去重、最多 6 条、可清空 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SearchHistoryStoreTest.kt`<br>`feature/search/src/test/kotlin/com/shiyin/feature/search/SearchViewModelTest.kt` |
 | SPEC-SETTINGS-01 | `060-settings.md` | 主题三态：跟随系统 / 浅色 / 深色 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |
 | SPEC-SETTINGS-02 | `060-settings.md` | 动态取色开关（Android 12+ 生效，低版本自动忽略） | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |
 | SPEC-SETTINGS-03 | `060-settings.md` | 在线补全开关，关闭后不发任何网络请求 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |

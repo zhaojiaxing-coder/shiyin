@@ -11,6 +11,8 @@ import com.shiyin.core.data.history.DefaultHistoryRepository
 import com.shiyin.core.data.history.HistoryRepository
 import com.shiyin.core.data.lyric.DefaultLyricRepository
 import com.shiyin.core.data.lyric.LyricRepository
+import com.shiyin.core.data.search.DefaultSearchHistoryRepository
+import com.shiyin.core.data.search.SearchHistoryRepository
 import com.shiyin.core.data.settings.DefaultSettingsRepository
 import com.shiyin.core.data.settings.SettingsRepository
 import com.shiyin.core.data.song.MediaStoreSongRepository
@@ -43,6 +45,9 @@ abstract class DataModule {
 
     @Binds
     abstract fun bindSettingsRepository(impl: DefaultSettingsRepository): SettingsRepository
+
+    @Binds
+    abstract fun bindSearchHistoryRepository(impl: DefaultSearchHistoryRepository): SearchHistoryRepository
 
     companion object {
 
