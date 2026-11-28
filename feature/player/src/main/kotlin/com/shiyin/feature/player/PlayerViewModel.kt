@@ -8,6 +8,7 @@ import com.shiyin.core.data.lyric.LyricRepository
 import com.shiyin.core.data.song.SongRepository
 import com.shiyin.core.media.PlaybackConnection
 import com.shiyin.core.media.PlaybackSnapshot
+import com.shiyin.core.media.QueueEntry
 import com.shiyin.core.model.Lyric
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.coroutineScope
@@ -40,6 +41,8 @@ class PlayerViewModel @Inject constructor(
 
     private val lyric = MutableStateFlow<Lyric?>(null)
     private val artworkUrl = MutableStateFlow<String?>(null)
+
+    val queue: StateFlow<List<QueueEntry>> = playbackConnection.queue
 
     private val favoriteIds = collectionRepository.observeFavoriteIds()
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), emptySet())
@@ -94,6 +97,8 @@ class PlayerViewModel @Inject constructor(
     fun cycleRepeatMode() = playbackConnection.cycleRepeatMode()
 
     fun toggleShuffle() = playbackConnection.toggleShuffle()
+
+    fun playItemAt(index: Int) = playbackConnection.playItemAt(index)
 
     fun toggleFavorite() {
         val songId = uiState.value.playback.songId

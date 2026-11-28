@@ -1,6 +1,7 @@
 package com.shiyin.feature.player
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -13,6 +14,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
@@ -21,6 +25,7 @@ import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material.icons.rounded.GraphicEq
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.QueueMusic
 import androidx.compose.material.icons.rounded.Repeat
 import androidx.compose.material.icons.rounded.RepeatOne
 import androidx.compose.material.icons.rounded.Shuffle
@@ -30,6 +35,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
@@ -51,6 +57,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil.compose.AsyncImage
 import com.shiyin.core.common.LrcParser
 import com.shiyin.core.common.formatDuration
+import com.shiyin.core.media.QueueEntry
 import com.shiyin.core.model.Lyric
 import com.shiyin.core.model.RepeatMode
 
@@ -60,9 +67,11 @@ fun PlayerRoute(
     viewModel: PlayerViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val queue by viewModel.queue.collectAsStateWithLifecycle()
 
     PlayerScreen(
         state = state,
+        queue = queue,
         onBack = onBack,
         onTogglePlayPause = viewModel::togglePlayPause,
         onNext = viewModel::playNext,
@@ -71,6 +80,7 @@ fun PlayerRoute(
         onCycleRepeat = viewModel::cycleRepeatMode,
         onToggleShuffle = viewModel::toggleShuffle,
         onToggleFavorite = viewModel::toggleFavorite,
+        onPlayItemAt = viewModel::playItemAt,
     )
 }
 
@@ -78,6 +88,7 @@ fun PlayerRoute(
 @Composable
 fun PlayerScreen(
     state: PlayerUiState,
+    queue: List<QueueEntry>,
     onBack: () -> Unit,
     onTogglePlayPause: () -> Unit,
     onNext: () -> Unit,
@@ -86,8 +97,10 @@ fun PlayerScreen(
     onCycleRepeat: () -> Unit,
     onToggleShuffle: () -> Unit,
     onToggleFavorite: () -> Unit,
+    onPlayItemAt: (Int) -> Unit,
 ) {
     val playback = state.playback
+    var showQueue by remember { mutableStateOf(false) }
 
     Scaffold(
         // 外层 App Scaffold 已经处理过系统栏内边距，这里必须归零，否则会出现双倍留白。
@@ -102,6 +115,13 @@ fun PlayerScreen(
                     }
                 },
                 actions = {
+                    IconButton(onClick = { showQueue = true }, enabled = playback.hasQueue) {
+                        Icon(
+                            imageVector = Icons.Rounded.QueueMusic,
+                            contentDescription = "播放队列",
+                            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
                     IconButton(onClick = onToggleFavorite, enabled = playback.hasSong) {
                         Icon(
                             imageVector = if (state.isFavorite) Icons.Rounded.Favorite else Icons.Rounded.FavoriteBorder,
@@ -141,6 +161,16 @@ fun PlayerScreen(
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
+
+            // 播放失败只降级这一处提示，不弹全屏错误、不打断用户操作。
+            if (playback.errorMessage != null) {
+                Text(
+                    text = "无法播放该文件，可能已被移动或删除",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.error,
+                    modifier = Modifier.padding(top = 4.dp),
+                )
+            }
 
             Spacer(modifier = Modifier.height(20.dp))
 
@@ -222,6 +252,87 @@ fun PlayerScreen(
                     )
                 }
             }
+        }
+    }
+
+    if (showQueue) {
+        QueueSheet(
+            queue = queue,
+            currentIndex = playback.queueIndex,
+            onSelect = { index ->
+                onPlayItemAt(index)
+                showQueue = false
+            },
+            onDismiss = { showQueue = false },
+        )
+    }
+}
+
+/**
+ * 播放队列弹层。
+ *
+ * 设计判断：队列是可预期的来源——用户点的第 N 首决定了后面放什么，
+ * 所以这里只做「查看 + 跳转」，不提供拖拽重排（那会让"下一首是什么"变得不可预测）。
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun QueueSheet(
+    queue: List<QueueEntry>,
+    currentIndex: Int,
+    onSelect: (Int) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    ModalBottomSheet(onDismissRequest = onDismiss) {
+        Column(modifier = Modifier.fillMaxWidth()) {
+            Text(
+                text = "播放队列 · ${queue.size} 首",
+                style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.padding(horizontal = 24.dp, vertical = 8.dp),
+            )
+            LazyColumn(modifier = Modifier.fillMaxWidth()) {
+                items(items = queue, key = { it.index }) { entry ->
+                    val isCurrent = entry.index == currentIndex
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable { onSelect(entry.index) }
+                            .padding(horizontal = 24.dp, vertical = 10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            text = if (isCurrent) "▶" else "${entry.index + 1}",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = if (isCurrent) {
+                                MaterialTheme.colorScheme.primary
+                            } else {
+                                MaterialTheme.colorScheme.onSurfaceVariant
+                            },
+                            modifier = Modifier.width(24.dp),
+                        )
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = entry.title,
+                                style = MaterialTheme.typography.bodyLarge,
+                                color = if (isCurrent) {
+                                    MaterialTheme.colorScheme.primary
+                                } else {
+                                    MaterialTheme.colorScheme.onSurface
+                                },
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                            )
+                            Text(
+                                text = entry.artist,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                            )
+                        }
+                    }
+                }
+            }
+            Spacer(modifier = Modifier.height(24.dp))
         }
     }
 }

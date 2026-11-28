@@ -13,6 +13,7 @@
 | SPEC-COLLECT-03 | 歌单列表展示歌曲数；删除歌单级联删除关联 | P1 |
 | SPEC-COLLECT-04 | 播放历史按最近播放倒序，同一首只保留一行并累计次数 | P2 |
 | SPEC-COLLECT-05 | 可从曲库/搜索把歌曲加入已有歌单，或新建歌单并加入 | P0 |
+| SPEC-COLLECT-06 | 歌单可重命名，名称校验与创建一致（去空白、非空、≤40 字） | P1 |
 
 ## 场景
 
@@ -86,6 +87,21 @@ THEN 歌单被创建，且该曲已放入其中（不再需要二次操作）
 - 入口在 `:feature:library` 与 `:feature:search`，但弹层与 ViewModel 放在 `:app`：feature 之间不允许互相依赖，跨页面能力由 app 层装配（见 ADR-0001 / ADR-0003）。
 - 「新建并加入」是两次仓储调用，中间失败会留下空歌单；这是可接受的降级（用户可见并可删除），不做跨仓储事务。
 
+### SPEC-COLLECT-06 重命名歌单
+
+```gherkin
+GIVEN 歌单「深夜」
+WHEN 在「我的」页点击该歌单的编辑图标并输入「  通勤  」
+THEN 歌单名变为「通勤」（首尾空白被去除）
+
+WHEN 输入为空或仅空格
+THEN 拒绝保存，名称保持不变
+WHEN 输入超过 40 字
+THEN 保存按钮不可用，显示字数计数
+```
+
+**实现约束**：名称校验只写在 `DefaultCollectionRepository`（创建与重命名共用同一套 `require`），DAO 不做二次判断，避免两处规则漂移。
+
 ## 边界
 
 | 情况 | 行为 |
@@ -98,6 +114,6 @@ THEN 歌单被创建，且该曲已放入其中（不再需要二次操作）
 
 ## 验收
 
-- 单测：`PlaylistDaoTest`（4 例）、`HistoryDaoTest`（3 例）
+- 单测：`PlaylistDaoTest`（4 例）、`HistoryDaoTest`（3 例）、`FavoriteDaoTest`（3 例）、`CollectionRepositoryTest`（4 例）、`AddToPlaylistViewModelTest`（3 例）
 - 仪器测试：`LibraryScreenTest`（列表项文案与收藏回调）
-- 手工：建歌单 → 从曲库加入 → 歌单详情可播 → 删歌单 → 收藏页无残留
+- 手工：建歌单 → 从曲库加入 → 重命名 → 歌单详情可播 → 删歌单 → 收藏页无残留

@@ -15,6 +15,8 @@
 | SPEC-PLAYER-05 | 循环三态（关/列表/单曲）与随机播放 | P1 |
 | SPEC-PLAYER-06 | 迷你播放条在所有主页面常驻 | P0 |
 | SPEC-PLAYER-07 | 播放页展示同步歌词并高亮当前行 | P2 |
+| SPEC-PLAYER-08 | 播放队列可查看，并可跳转到任意位置 | P1 |
+| SPEC-PLAYER-09 | 冷启动恢复上次播放的歌曲（暂停态，不自动出声） | P2 |
 
 ## 场景
 
@@ -110,11 +112,42 @@ AND 查找复杂度为 O(log n)，不得每次全表扫描
 
 | 情况 | 行为 |
 | --- | --- |
-| 文件被删除后仍在队列 | 该曲目播放失败，跳到下一首，不崩溃 |
+| 文件被删除后仍在队列 | 该曲目播放失败，跳到下一首，不崩溃；播放页给出一次性提示 |
 | 来电/其他 App 抢占焦点 | 自动暂停，恢复后不自动续播（遵循系统焦点策略） |
 | 用户从最近任务划掉 App | 正在播则继续；已暂停则停止服务 |
 
+## 场景（队列与恢复）
+
+### SPEC-PLAYER-08 队列
+
+```gherkin
+GIVEN 队列为 [A, B, C]，正在播放 B
+WHEN 打开队列
+THEN 展示 3 项，B 标记为当前项
+WHEN 点击 C
+THEN 立即从 C 开始播放，弹层关闭，当前项标记移到 C
+
+GIVEN 没有在播歌曲
+WHEN 进入播放页
+THEN 队列入口不可点击
+```
+
+**实现约束**：队列与进度分成两条 Flow（`queue` / `snapshot`），否则 500ms 的进度刷新会反复重建队列列表。
+
+### SPEC-PLAYER-09 恢复上次播放
+
+```gherkin
+GIVEN 上次播放到歌曲 42，进程已结束
+WHEN 冷启动 App
+THEN 播放页显示 42 的标题与歌手，进度 0，处于暂停态
+AND 不自动出声
+
+GIVEN MediaSessionService 仍存活且已有队列
+WHEN 回到 App
+THEN 不覆盖现有队列与进度
+```
+
 ## 验收
 
-- 单测：`BuildQueueUseCaseTest`、`FormattersTest`、`LrcParserTest.indexAt`
-- 手工：锁屏控制、耳机拔出、通知按钮、拖拽进度
+- 单测：`BuildQueueUseCaseTest`、`FormattersTest`、`LrcParserTest.indexAt`、`PlaybackSnapshotTest`
+- 手工：锁屏控制、耳机拔出、通知按钮、拖拽进度、队列跳转、杀进程后恢复

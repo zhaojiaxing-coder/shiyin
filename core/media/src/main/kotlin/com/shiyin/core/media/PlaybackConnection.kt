@@ -7,6 +7,7 @@ import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
+import androidx.media3.common.Timeline
 import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
 import com.shiyin.core.common.AppDispatchers
@@ -49,6 +50,9 @@ class PlaybackConnection @Inject constructor(
     private val _snapshot = MutableStateFlow(PlaybackSnapshot())
     val snapshot: StateFlow<PlaybackSnapshot> = _snapshot.asStateFlow()
 
+    private val _queue = MutableStateFlow<List<QueueEntry>>(emptyList())
+    val queue: StateFlow<List<QueueEntry>> = _queue.asStateFlow()
+
     private var controller: MediaController? = null
     private var ticker: Job? = null
 
@@ -59,8 +63,15 @@ class PlaybackConnection @Inject constructor(
             publish()
         }
 
+        override fun onTimelineChanged(timeline: Timeline, reason: Int) {
+            // 队列结构变化（setMediaItems / 增删）只在这里发生，与进度刷新解耦。
+            publishQueue()
+            publish()
+        }
+
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             publish()
+            publishQueue()
             if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_SEEK) return
             val songId = mediaItem?.mediaId?.toLongOrNull() ?: return
             // 切歌即记一次播放：副作用放在连接层，UI 与 Service 都不需要知道「历史」这件事。
@@ -96,6 +107,7 @@ class PlaybackConnection @Inject constructor(
                 val connected = runCatching { future.get() }.getOrNull()
                 controller = connected
                 connected?.addListener(playerListener)
+                publishQueue()
                 publish()
             },
             // MediaController 必须在主线程创建与访问。
@@ -123,6 +135,31 @@ class PlaybackConnection @Inject constructor(
     }
 
     fun playNext() = controller?.seekToNextMediaItem()
+
+    /**
+     * 从队列指定位置开始播放。
+     * seekToDefaultPosition 会把进度归零，避免「点第 5 首却从上一首的 2:30 开始」。
+     */
+    fun playItemAt(index: Int) {
+        val controller = controller ?: return
+        if (index !in 0 until controller.mediaItemCount) return
+        controller.seekToDefaultPosition(index)
+        controller.play()
+    }
+
+    /**
+     * 恢复上次播放的歌曲：只 prepare 不 play。
+     *
+     * 两个约束：
+     * 1) 已有会话（例如 Service 还活着）时不覆盖，否则会把用户正在听的队列冲掉；
+     * 2) 冷启动不自动出声，恢复的是「上次听到哪」，不是「开机就放」。
+     */
+    fun restoreLastSong(song: Song) {
+        val controller = controller ?: return
+        if (controller.mediaItemCount > 0) return
+        controller.setMediaItem(song.toMediaItem())
+        controller.prepare()
+    }
 
     fun playPrevious() {
         val controller = controller ?: return
@@ -162,6 +199,7 @@ class PlaybackConnection @Inject constructor(
         val controller = controller ?: return
         controller.stop()
         controller.clearMediaItems()
+        publishQueue()
         publish()
     }
 
@@ -205,11 +243,30 @@ class PlaybackConnection @Inject constructor(
                 positionMs = controller.currentPosition.coerceAtLeast(0),
                 durationMs = controller.duration.coerceAtLeast(0),
                 hasQueue = controller.mediaItemCount > 0,
+                queueIndex = controller.currentMediaItemIndex.takeIf { it >= 0 } ?: -1,
                 repeatMode = PlaybackSnapshot.repeatModeOf(controller.repeatMode),
                 shuffleEnabled = controller.shuffleModeEnabled,
                 errorMessage = null,
             )
         }
+    }
+
+    private fun publishQueue() {
+        val controller = controller ?: return
+        val entries = buildList {
+            for (index in 0 until controller.mediaItemCount) {
+                val item = controller.getMediaItemAt(index)
+                add(
+                    QueueEntry(
+                        index = index,
+                        songId = item.mediaId.toLongOrNull() ?: -1,
+                        title = item.mediaMetadata.title?.toString().orEmpty(),
+                        artist = item.mediaMetadata.artist?.toString().orEmpty(),
+                    ),
+                )
+            }
+        }
+        _queue.value = entries
     }
 
     private fun Song.toMediaItem(): MediaItem =

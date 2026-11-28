@@ -19,6 +19,7 @@ data class PlaybackSnapshot(
     val positionMs: Long = 0,
     val durationMs: Long = 0,
     val hasQueue: Boolean = false,
+    val queueIndex: Int = -1,
     val repeatMode: RepeatMode = RepeatMode.OFF,
     val shuffleEnabled: Boolean = false,
     val errorMessage: String? = null,
@@ -33,3 +34,16 @@ data class PlaybackSnapshot(
         }
     }
 }
+
+/**
+ * 队列项。
+ *
+ * 与 PlaybackSnapshot 分开成两条流：快照每 500ms 变一次，队列只在增删/切歌时变。
+ * 合成一条会让队列列表在进度刷新时被反复重建。
+ */
+data class QueueEntry(
+    val index: Int,
+    val songId: Long,
+    val title: String,
+    val artist: String,
+)

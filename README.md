@@ -12,7 +12,8 @@
 | --- | --- |
 | 曲库 | MediaStore 自动发现，媒体库变化 5 秒内自刷新；支持标题/歌手/最近添加排序 |
 | 播放 | Media3 ExoPlayer + MediaSessionService；后台播放、通知与锁屏控制、耳机拔出自动暂停 |
-| 队列 | 点击即从该曲开始，顺序沿用当前列表；循环三态 + 随机 |
+| 队列 | 点击即从该曲开始，顺序沿用当前列表；可查看队列并跳转；冷启动恢复上次歌曲（暂停态） |
+| 播放控制 | 循环三态（关/列表/单曲）、随机播放、进度拖拽 |
 | 收藏 / 歌单 | Room 持久化，歌单去重、顺序稳定、级联删除；曲库与搜索可一键「加入歌单」 |
 | 最近播放 | 按最近播放时间倒序，同一首只留一行并累计次数 |
 | 搜索 | 本地即时搜索，300ms 防抖，标题前缀 > 标题 > 歌手 > 专辑的相关度排序 |
@@ -82,8 +83,8 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
      └──────────────── tools/spec_check.py 双向校验 ◄──────────────────────────┘
 ```
 
-- 30 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM}-nn`；
-- 25 条已有测试守护（53 个 JVM 用例 + 3 个 Compose UI 用例），其余 5 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
+- 33 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM}-nn`；
+- 29 条已有测试守护（65 个 JVM 用例 + 3 个 Compose UI 用例），其余 4 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 

@@ -14,6 +14,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.DeleteOutline
+import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.QueueMusic
 import androidx.compose.material3.AlertDialog
@@ -63,6 +64,7 @@ fun ProfileRoute(
         },
         onOpenPlaylist = onOpenPlaylist,
         onCreatePlaylist = viewModel::createPlaylist,
+        onRenamePlaylist = viewModel::renamePlaylist,
         onDeletePlaylist = viewModel::deletePlaylist,
         onThemeModeChange = viewModel::setThemeMode,
         onDynamicColorChange = viewModel::setDynamicColor,
@@ -77,12 +79,14 @@ fun ProfileScreen(
     onPlayRecent: (Song) -> Unit,
     onOpenPlaylist: (Long) -> Unit,
     onCreatePlaylist: (String) -> Unit,
+    onRenamePlaylist: (Long, String) -> Unit,
     onDeletePlaylist: (Long) -> Unit,
     onThemeModeChange: (ThemeMode) -> Unit,
     onDynamicColorChange: (Boolean) -> Unit,
     onNetworkEnrichmentChange: (Boolean) -> Unit,
 ) {
     var showCreateDialog by remember { mutableStateOf(false) }
+    var renamingPlaylist by remember { mutableStateOf<Playlist?>(null) }
 
     LazyColumn(modifier = Modifier.fillMaxSize()) {
         item {
@@ -133,6 +137,7 @@ fun ProfileScreen(
             PlaylistRow(
                 playlist = playlist,
                 onClick = { onOpenPlaylist(playlist.id) },
+                onRename = { renamingPlaylist = playlist },
                 onDelete = { onDeletePlaylist(playlist.id) },
             )
         }
@@ -208,6 +213,18 @@ fun ProfileScreen(
             onDismiss = { showCreateDialog = false },
         )
     }
+
+    renamingPlaylist?.let { playlist ->
+        PlaylistNameDialog(
+            title = "重命名歌单",
+            initialName = playlist.name,
+            onConfirm = { newName ->
+                onRenamePlaylist(playlist.id, newName)
+                renamingPlaylist = null
+            },
+            onDismiss = { renamingPlaylist = null },
+        )
+    }
 }
 
 @Composable
@@ -280,7 +297,12 @@ private fun RecentSongRow(song: Song, onClick: () -> Unit) {
 }
 
 @Composable
-private fun PlaylistRow(playlist: Playlist, onClick: () -> Unit, onDelete: () -> Unit) {
+private fun PlaylistRow(
+    playlist: Playlist,
+    onClick: () -> Unit,
+    onRename: () -> Unit,
+    onDelete: () -> Unit,
+) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -300,6 +322,13 @@ private fun PlaylistRow(playlist: Playlist, onClick: () -> Unit, onDelete: () ->
                 text = "${playlist.songCount} 首",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        IconButton(onClick = onRename) {
+            Icon(
+                imageVector = Icons.Rounded.Edit,
+                contentDescription = "重命名歌单 ${playlist.name}",
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
         IconButton(onClick = onDelete) {
