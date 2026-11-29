@@ -23,6 +23,18 @@ python3 tools/spec_check.py     # 必须 0 未定义引用
 | 播放逻辑不得写进 ViewModel | 后台播放与系统控制只认 MediaSessionService |
 | 新增需求必须带测试或登记到 `docs/verification.md` | 保证追踪矩阵不出现"幽灵需求" |
 
+## 提交后立即推送
+
+每次 `commit` 之后立刻 `git push`，不要在本机攒批。推送前先确认远端状态：
+
+```bash
+git ls-remote --heads origin   # 远端当前 HEAD
+git push origin main
+git status -sb                 # 期望输出 "## main...origin/main"（无 ahead）
+```
+
+推送失败（网络、冲突、凭据）必须当次解决或明确记录，不允许把「本地已提交」当成「已交付」。
+
 ## 提交信息
 
 ```
