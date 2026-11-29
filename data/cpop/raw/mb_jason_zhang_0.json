@@ -1,0 +1,1213 @@
+{
+ "created": "2026-11-29T11:36:51.239Z",
+ "count": 310,
+ "offset": 0,
+ "recordings": [
+  {
+   "id": "c23b7635-b6f0-4a59-ab38-fb6797a8663e",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "那年夏天",
+   "length": 218000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2005-03-21",
+   "releases": [
+    {
+     "id": "4c3c51f9-a20e-41a2-b37b-fa070a446dd9",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "第一张",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "5c6769d0-d276-4576-ba78-56369152dd14",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "第一张",
+      "primary-type": "Album"
+     },
+     "date": "2005-03-21",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2005-03-21",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "59955e9d-aa17-3915-a792-8758819cb138",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "f0ec9c7a-2b73-42fe-b3c2-f521a3152e1a",
+         "number": "5",
+         "title": "那年夏天",
+         "length": 218000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8cbe33bd-ece7-414f-ba65-a0ab564a5e08",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "明天过后",
+   "length": 237000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2008-09-17",
+   "releases": [
+    {
+     "id": "4b8f5bee-b388-4350-b37c-80597a8f1250",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "明天过后",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "154f27e6-ce1d-4513-9f9c-7d7c7c412f6a",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "明天过后",
+      "primary-type": "Album"
+     },
+     "date": "2008-09-17",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2008-09-17",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "ac9ad1e7-6252-35ad-9bc8-f1b28f28b763",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "4212780d-3437-4e3b-b2e0-8abcad66b08e",
+         "number": "3",
+         "title": "明天过后",
+         "length": 237000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8015d00a-abaf-4fa4-bdfe-7c61402074f5",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "写下寂寞",
+   "length": 292000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-09-26",
+   "releases": [
+    {
+     "id": "4aaf343e-e26b-46d5-9a11-0ba8f21ccd56",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "再爱我一回",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6730fbb0-00b4-4131-88d2-7c1d8435052f",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "再爱我一回",
+      "primary-type": "Album"
+     },
+     "date": "2006-09-26",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2006-09-26",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "9da32e86-2b3b-3a08-ba55-bcbe4c386831",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "47fca74e-0907-4bee-a670-22919b709960",
+         "number": "10",
+         "title": "写下寂寞",
+         "length": 292000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "24fc3a91-3d1d-4a43-8187-19279ec7be88",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "回忆的独奏",
+   "length": 253000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2008-09-17",
+   "releases": [
+    {
+     "id": "4b8f5bee-b388-4350-b37c-80597a8f1250",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "明天过后",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "154f27e6-ce1d-4513-9f9c-7d7c7c412f6a",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "明天过后",
+      "primary-type": "Album"
+     },
+     "date": "2008-09-17",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2008-09-17",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "ac9ad1e7-6252-35ad-9bc8-f1b28f28b763",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "91c6229d-2044-492b-94ea-549b1ee2852f",
+         "number": "6",
+         "title": "回忆的独奏",
+         "length": 253000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6860d800-b9a1-4ac0-a4bd-009318d52d27",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "今生今世",
+   "length": 246000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2010-12-02",
+   "releases": [
+    {
+     "id": "2c95c1fc-6a57-4f4a-88ec-77df0c93594b",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "这，就是爱",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "c0c3855b-6459-4d9e-98d4-659e255ae8a0",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "这，就是爱",
+      "primary-type": "Album"
+     },
+     "date": "2010-12-02",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2010-12-02",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "671ab724-087a-34b9-ae94-91eb615eb359",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "ed092fe6-b52a-47bd-8424-c018cddbacac",
+         "number": "1",
+         "title": "今生今世",
+         "length": 246000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "08267dc2-9a2f-456f-9bdc-0235948fe135",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "留言",
+   "length": 241000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2008-09-17",
+   "releases": [
+    {
+     "id": "4b8f5bee-b388-4350-b37c-80597a8f1250",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "明天过后",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "154f27e6-ce1d-4513-9f9c-7d7c7c412f6a",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "明天过后",
+      "primary-type": "Album"
+     },
+     "date": "2008-09-17",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2008-09-17",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "ac9ad1e7-6252-35ad-9bc8-f1b28f28b763",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "5c03a954-97de-459f-a94a-8cbb0d5b751f",
+         "number": "8",
+         "title": "留言",
+         "length": 241000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6cb473eb-f864-4502-90cf-8a8b6975566e",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "这就是爱",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2020-07-22",
+   "releases": [
+    {
+     "id": "cc1c6ac8-b421-4bee-bd74-582257cd4fdb",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "听! 我们的歌",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "f74626a5-67cf-43a2-8105-7f886584057d",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "听! 我们的歌",
+      "primary-type": "Album"
+     },
+     "date": "2020-07-22",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2020-07-22",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "992a51ce-61b8-3637-ad41-0634462d954b",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "a89d063e-ec4d-43d2-a30d-b361af2ba52e",
+         "number": "1",
+         "title": "这就是爱"
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f55d7349-98f9-4178-882d-94953d75fdd4",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "真的不能离开你",
+   "length": 304000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-09-26",
+   "releases": [
+    {
+     "id": "4aaf343e-e26b-46d5-9a11-0ba8f21ccd56",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "再爱我一回",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6730fbb0-00b4-4131-88d2-7c1d8435052f",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "再爱我一回",
+      "primary-type": "Album"
+     },
+     "date": "2006-09-26",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2006-09-26",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "9da32e86-2b3b-3a08-ba55-bcbe4c386831",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "dc469e5f-c612-4cf5-bf75-d1ae84bc2c15",
+         "number": "9",
+         "title": "真的不能离开你",
+         "length": 304000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0985106a-c83a-4e4f-a9f4-3817486e6372",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "龙鳞",
+   "length": 340000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009-11-16",
+   "releases": [
+    {
+     "id": "7b8e8911-7213-45ac-ba30-48d0b5ccc148",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "穿越三部曲",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "b3afdb3a-6ba8-443f-831c-dc4c72c82e46",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "穿越三部曲",
+      "primary-type": "Album"
+     },
+     "date": "2009-11-16",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2009-11-16",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 7,
+     "media": [
+      {
+       "id": "3cbfc645-3161-372e-b800-b83ff99ba7d9",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "cd6ba57d-f2d2-4a46-aff6-eb57125bdd50",
+         "number": "7",
+         "title": "龙鳞",
+         "length": 340000
+        }
+       ],
+       "track-count": 7,
+       "track-offset": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4db35e8a-cdc8-446b-90f1-6487697a83e2",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "Crash & Burn",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2020-06-24",
+   "releases": [
+    {
+     "id": "656ea18f-7444-4740-b22f-5af4bd3474ef",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "Risk It All 声来无畏",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "3e84f5b0-5444-4f4c-8240-9f523fbe4307",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "Risk It All 声来无畏",
+      "primary-type": "Album"
+     },
+     "date": "2020-06-24",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2020-06-24",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "ceca5494-8e83-4467-931a-cb34f7571e0c",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "626701f8-afb5-4c2e-be52-e1a5a63ac69b",
+         "number": "4",
+         "title": "Crash & Burn"
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

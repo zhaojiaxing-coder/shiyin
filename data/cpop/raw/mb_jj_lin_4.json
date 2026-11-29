@@ -1,0 +1,3430 @@
+{
+ "created": "2026-11-29T11:34:11.045Z",
+ "count": 482,
+ "offset": 40,
+ "recordings": [
+  {
+   "id": "83e310d7-9a88-43b3-bfd8-b2cf62cefdf4",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "媽媽的娜魯娃",
+   "length": 237000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009-12-15",
+   "releases": [
+    {
+     "id": "4428c7ed-7a47-4b20-93ae-846d7bc13fbd",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "100天",
+     "status": "Official",
+     "disambiguation": "Digital download",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7b278cdf-3c26-4087-bee9-55d92b53dd56",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "100天",
+      "primary-type": "Album"
+     },
+     "date": "2009-12-15",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2009-12-15",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "b6c99d12-3f59-4cf2-861b-d10ed6778d8e",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "f5dd5f5f-cd20-4599-87c0-2f5319cee5ce",
+         "number": "11",
+         "title": "媽媽的娜魯娃",
+         "length": 235000
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "b7b08c20-ec63-4b2f-99e9-ff367655b63e",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "100天",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7b278cdf-3c26-4087-bee9-55d92b53dd56",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "100天",
+      "primary-type": "Album"
+     },
+     "date": "2009-12-18",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2009-12-18",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "5916dfbd-c191-349b-b8b4-f3fd2d625eb1",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "6bdae09c-2d25-3827-8167-7280b22f5a99",
+         "number": "11",
+         "title": "媽媽的娜魯娃",
+         "length": 237000
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "1134cc14-9c17-448c-a968-2b8bb4b3d413",
+     "status-id": "41121bb9-3413-3818-8a9a-9742318349aa",
+     "artist-credit-id": "b7ef0bbc-0e78-3f70-8ab1-e8aa38b12d4d",
+     "count": 1,
+     "title": "100 Days",
+     "status": "Pseudo-Release",
+     "artist-credit": [
+      {
+       "name": "JJ Lin",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7b278cdf-3c26-4087-bee9-55d92b53dd56",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "100天",
+      "primary-type": "Album"
+     },
+     "track-count": 13,
+     "media": [
+      {
+       "id": "d9875966-c065-3064-90be-cb674664754b",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "1a421622-6db4-33da-98bd-c0366c0b63b7",
+         "number": "11",
+         "title": "Mā Mā Dē Nà Lǔ Wá (Mother's Naruwan)",
+         "length": 237000
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 10
+      }
+     ]
+    }
+   ],
+   "tags": [
+    {
+     "count": 1,
+     "name": "soul"
+    },
+    {
+     "count": 1,
+     "name": "r&b"
+    }
+   ]
+  },
+  {
+   "id": "34e2d0e4-8168-4fce-bae6-3fa8a88c2ad3",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "Hurray一起摇",
+   "length": 135143,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-11-08",
+   "releases": [
+    {
+     "id": "5c50587e-f1e7-44e7-bfa5-0d5a8b49b65e",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "Hurray一起摇",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "2238b16c-1f6b-4db9-8c71-ee3bacd53b9a",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "Hurray一起摇",
+      "primary-type": "Single"
+     },
+     "track-count": 1,
+     "media": [
+      {
+       "id": "444921c2-c9af-4bad-967e-5da07de375f0",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "2abd0996-0ebc-4807-8661-e63d65d24b3f",
+         "number": "1",
+         "title": "Hurray一起摇",
+         "length": 135143
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8722aafb-f47d-44cd-88c8-04249b4dbe14",
+   "score": 100,
+   "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+   "title": "我为你祈祷",
+   "length": 184500,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊杰",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2015-07-02",
+   "releases": [
+    {
+     "id": "fc450a32-0288-41f8-87ff-de5d4b458d93",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "我为你祈祷",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "0ca74bf4-d572-4efa-8c2d-6f2257d60eae",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "我为你祈祷",
+      "primary-type": "Single"
+     },
+     "date": "2015-07-02",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2015-07-02",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 1,
+     "media": [
+      {
+       "id": "0d3ee4c0-174e-4505-8e96-f8474f3d7f38",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "60ad8069-220c-4f95-aee1-65e3f03beb68",
+         "number": "1",
+         "title": "我为你祈祷",
+         "length": 184500
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "63153d0b-5f25-48fc-b4cc-6158480cbcf9",
+   "score": 100,
+   "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+   "title": "We Together",
+   "length": 268000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊杰",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-12-30",
+   "releases": [
+    {
+     "id": "7245f0f1-d085-4d1d-a6bc-a3b397a2f6c1",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "学不会",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-01-12",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2012-01-12",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "a27244b4-f4e4-41bb-92b6-a4b88626649c",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "03f33f65-1acb-4dd8-a751-c9d37bb398fb",
+         "number": "7",
+         "title": "We Together",
+         "length": 270653
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 6
+      }
+     ]
+    },
+    {
+     "id": "8d455631-4366-45cb-ad10-c414b1ee0d61",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "学不会",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-30",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2011-12-30",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "edef9069-bd02-4c28-a4b3-ef7381ace3cc",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "9f09eb19-e5cf-4b60-a114-9c3d775361ba",
+         "number": "7",
+         "title": "We Together",
+         "length": 270653
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 6
+      }
+     ]
+    },
+    {
+     "id": "9ad63f26-6b00-48e2-a1c2-9d38af3a0202",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "We Together 歐洲寫真版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "bfba7b69-30ee-3abe-aff9-7d5bf3139073",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "003cde0c-cbb3-3a1a-b900-c83e41cd80ac",
+         "number": "7",
+         "title": "We Together",
+         "length": 268000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 6
+      }
+     ]
+    },
+    {
+     "id": "95d1a553-2f9b-46c2-9261-14de4e7a4ee2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "Warm Forever 聯名紀念版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "d7ccb878-32ff-32e6-92eb-b665ba48e9b2",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "f9a15895-670e-3f7f-8741-33cf6cd41b0c",
+         "number": "7",
+         "title": "We Together",
+         "length": 268000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 6
+      }
+     ]
+    },
+    {
+     "id": "82cb4a92-4c40-4b34-9d48-3162e8ccce78",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "發片珍藏暖灰版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "3d128d19-e5a9-3f81-866e-6c41adf5e72a",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "dc08f4fb-a1d8-3af8-be5a-a1b22c269b47",
+         "number": "7",
+         "title": "We Together",
+         "length": 268000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 6
+      }
+     ]
+    },
+    {
+     "id": "7f1cd3ad-be92-43dc-8879-ad30107263fe",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "one+one 情人節限定版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-04-14",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2012-04-14",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 21,
+     "media": [
+      {
+       "id": "921ec7e9-65ba-38a9-a86f-8ae8935e7bc3",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "fd911698-dbf5-336f-8319-f12d093adeeb",
+         "number": "7",
+         "title": "We Together",
+         "length": 268000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 6
+      }
+     ]
+    },
+    {
+     "id": "506e37d7-f8cc-4209-a96a-8b8ef415d5da",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "黑膠限定版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-03-09",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2012-03-09",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "e02e614c-4e7d-3969-83b4-2d2ffb5591e8",
+       "position": 1,
+       "format": "Vinyl",
+       "track": [
+        {
+         "id": "0233dbc2-d34f-375b-8204-0b430be7f434",
+         "number": "B7",
+         "title": "We Together",
+         "length": 268000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a19aa0f4-26ff-4b27-921a-db84db26566d",
+   "score": 100,
+   "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+   "title": "那些你很冒险的梦",
+   "length": 244000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊杰",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-12-30",
+   "releases": [
+    {
+     "id": "7245f0f1-d085-4d1d-a6bc-a3b397a2f6c1",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "学不会",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-01-12",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2012-01-12",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "a27244b4-f4e4-41bb-92b6-a4b88626649c",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "a6f18569-5350-441f-a3bb-1b6b16b9549f",
+         "number": "4",
+         "title": "那些你很冒险的梦",
+         "length": 245493
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    },
+    {
+     "id": "8d455631-4366-45cb-ad10-c414b1ee0d61",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "学不会",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-30",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2011-12-30",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "edef9069-bd02-4c28-a4b3-ef7381ace3cc",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "1e7d526d-0646-44aa-96e2-c23616316d8a",
+         "number": "4",
+         "title": "那些你很冒险的梦",
+         "length": 245493
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    },
+    {
+     "id": "9ad63f26-6b00-48e2-a1c2-9d38af3a0202",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "We Together 歐洲寫真版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "bfba7b69-30ee-3abe-aff9-7d5bf3139073",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "7ee18c75-f60b-3d97-8c21-d150be8d044b",
+         "number": "4",
+         "title": "那些你很冒險的夢",
+         "length": 244000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    },
+    {
+     "id": "95d1a553-2f9b-46c2-9261-14de4e7a4ee2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "Warm Forever 聯名紀念版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "d7ccb878-32ff-32e6-92eb-b665ba48e9b2",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "44a82ded-6f8e-3b3a-b8f6-bdd6e3b17e51",
+         "number": "4",
+         "title": "那些你很冒險的夢",
+         "length": 244000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    },
+    {
+     "id": "82cb4a92-4c40-4b34-9d48-3162e8ccce78",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "發片珍藏暖灰版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "3d128d19-e5a9-3f81-866e-6c41adf5e72a",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "6cb40580-ccfa-3f29-8bd5-0b621d333767",
+         "number": "4",
+         "title": "那些你很冒險的夢",
+         "length": 244000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    },
+    {
+     "id": "7f1cd3ad-be92-43dc-8879-ad30107263fe",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "one+one 情人節限定版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-04-14",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2012-04-14",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 21,
+     "media": [
+      {
+       "id": "921ec7e9-65ba-38a9-a86f-8ae8935e7bc3",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "1a780ae8-1805-3a2e-bf0f-2749310d4e57",
+         "number": "4",
+         "title": "那些你很冒險的夢",
+         "length": 244000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    },
+    {
+     "id": "506e37d7-f8cc-4209-a96a-8b8ef415d5da",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "黑膠限定版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-03-09",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2012-03-09",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "e02e614c-4e7d-3969-83b4-2d2ffb5591e8",
+       "position": 1,
+       "format": "Vinyl",
+       "track": [
+        {
+         "id": "8247023f-8ddc-3e84-93f3-f5a6f20233cd",
+         "number": "A4",
+         "title": "那些你很冒險的夢",
+         "length": 244000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "36325817-fa20-4086-b1f0-a3ac8d2d2c0e",
+   "score": 100,
+   "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+   "title": "故事细腻",
+   "length": 214000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊杰",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-12-30",
+   "releases": [
+    {
+     "id": "7245f0f1-d085-4d1d-a6bc-a3b397a2f6c1",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "学不会",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-01-12",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2012-01-12",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "a27244b4-f4e4-41bb-92b6-a4b88626649c",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "5218024d-455e-4db0-bf65-30c2713cc9ab",
+         "number": "3",
+         "title": "故事细腻",
+         "length": 217813
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "8d455631-4366-45cb-ad10-c414b1ee0d61",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "学不会",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-30",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2011-12-30",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "edef9069-bd02-4c28-a4b3-ef7381ace3cc",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "6b9a67b4-3fe7-40a0-a24f-c1d3698563f5",
+         "number": "3",
+         "title": "故事细腻",
+         "length": 217813
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "9ad63f26-6b00-48e2-a1c2-9d38af3a0202",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "We Together 歐洲寫真版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "bfba7b69-30ee-3abe-aff9-7d5bf3139073",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "185caf92-6503-36be-b765-f59deae70389",
+         "number": "3",
+         "title": "故事細膩",
+         "length": 214000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "95d1a553-2f9b-46c2-9261-14de4e7a4ee2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "Warm Forever 聯名紀念版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "d7ccb878-32ff-32e6-92eb-b665ba48e9b2",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "f754de1f-be82-379e-81b3-09c21a556cd8",
+         "number": "3",
+         "title": "故事細膩",
+         "length": 214000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "82cb4a92-4c40-4b34-9d48-3162e8ccce78",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "發片珍藏暖灰版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "3d128d19-e5a9-3f81-866e-6c41adf5e72a",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "a73f60d1-c442-34e0-8377-77d0090d3547",
+         "number": "3",
+         "title": "故事細膩",
+         "length": 214000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "7f1cd3ad-be92-43dc-8879-ad30107263fe",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "one+one 情人節限定版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-04-14",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2012-04-14",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 21,
+     "media": [
+      {
+       "id": "921ec7e9-65ba-38a9-a86f-8ae8935e7bc3",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "3cb1cfe6-037b-3ea5-a53e-9035e7cab05f",
+         "number": "3",
+         "title": "故事細膩",
+         "length": 214000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "506e37d7-f8cc-4209-a96a-8b8ef415d5da",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "黑膠限定版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-03-09",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2012-03-09",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "e02e614c-4e7d-3969-83b4-2d2ffb5591e8",
+       "position": 1,
+       "format": "Vinyl",
+       "track": [
+        {
+         "id": "bb88ce06-6fee-36d9-bb14-1805a6d4194f",
+         "number": "A3",
+         "title": "故事細膩",
+         "length": 214000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4befdb68-8527-4414-8171-ab8c516752dd",
+   "score": 100,
+   "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+   "title": "陌生老朋友",
+   "length": 230000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊杰",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-12-30",
+   "releases": [
+    {
+     "id": "7245f0f1-d085-4d1d-a6bc-a3b397a2f6c1",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "学不会",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-01-12",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2012-01-12",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "a27244b4-f4e4-41bb-92b6-a4b88626649c",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "4e80c0d7-62cd-412c-9b27-a2a218769a68",
+         "number": "10",
+         "title": "陌生老朋友",
+         "length": 233453
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "8d455631-4366-45cb-ad10-c414b1ee0d61",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "学不会",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-30",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2011-12-30",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "edef9069-bd02-4c28-a4b3-ef7381ace3cc",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "6a8af61e-6a60-4547-a570-cfbf4dcce1b2",
+         "number": "10",
+         "title": "陌生老朋友",
+         "length": 233453
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "9ad63f26-6b00-48e2-a1c2-9d38af3a0202",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "We Together 歐洲寫真版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "bfba7b69-30ee-3abe-aff9-7d5bf3139073",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "2aac830e-d9d4-3dbd-8698-085cac014394",
+         "number": "10",
+         "title": "陌生老朋友",
+         "length": 230000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "95d1a553-2f9b-46c2-9261-14de4e7a4ee2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "Warm Forever 聯名紀念版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "d7ccb878-32ff-32e6-92eb-b665ba48e9b2",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "45f2c553-05dc-30f3-a230-45db2783b936",
+         "number": "10",
+         "title": "陌生老朋友",
+         "length": 230000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "82cb4a92-4c40-4b34-9d48-3162e8ccce78",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "發片珍藏暖灰版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2011-12-31",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-12-31",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "3d128d19-e5a9-3f81-866e-6c41adf5e72a",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "7923b3a6-b748-3fdd-b8fc-4223456c9ecc",
+         "number": "10",
+         "title": "陌生老朋友",
+         "length": 230000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "7f1cd3ad-be92-43dc-8879-ad30107263fe",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "one+one 情人節限定版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-04-14",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2012-04-14",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 21,
+     "media": [
+      {
+       "id": "921ec7e9-65ba-38a9-a86f-8ae8935e7bc3",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "a2feb061-e5c6-3d13-9322-f0c47a115991",
+         "number": "10",
+         "title": "陌生老朋友",
+         "length": 230000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "506e37d7-f8cc-4209-a96a-8b8ef415d5da",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "學不會",
+     "status": "Official",
+     "disambiguation": "黑膠限定版",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "学不会",
+      "primary-type": "Album"
+     },
+     "date": "2012-03-09",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2012-03-09",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 12,
+     "media": [
+      {
+       "id": "e02e614c-4e7d-3969-83b4-2d2ffb5591e8",
+       "position": 1,
+       "format": "Vinyl",
+       "track": [
+        {
+         "id": "18bd60a0-7065-3de0-bb3d-e2227aca9d8d",
+         "number": "B10",
+         "title": "陌生老朋友",
+         "length": 230000
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b3e7e5d3-9ee5-465a-9ed0-c668fce827b6",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "對的時間點",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2019-08-26",
+   "releases": [
+    {
+     "id": "4d1b3024-fa96-454a-845c-55313ef74d98",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "對的時間點",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "5d0d3d4c-7be9-478d-858d-7b2dc38504c6",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "對的時間點",
+      "primary-type": "Single"
+     },
+     "track-count": 3,
+     "media": [
+      {
+       "id": "30427fff-aa4d-3697-a1c2-b702b2150666",
+       "position": 1,
+       "track": [
+        {
+         "id": "18685a17-d50b-46a6-a4e3-49a611a43d91",
+         "number": "1",
+         "title": "對的時間點"
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e6ab9d58-e6b5-49fc-ab7c-814a738483d3",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "Lemon Tree",
+   "length": 300164,
+   "disambiguation": "live",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2025",
+   "releases": [
+    {
+     "id": "bdf9672f-9e54-4e2f-97be-75cc950eb18c",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "JJ20",
+     "status": "Official",
+     "disambiguation": "JJ20世界巡回演唱会",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1209195d-635b-4527-b087-1c5df1b252ca",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "JJ20",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2025",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2025",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 47,
+     "media": [
+      {
+       "id": "69252de9-bc3e-4fce-9011-deeffa4ad99f",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "72e4a39e-302c-428c-b3fc-74460c5ae367",
+         "number": "1",
+         "title": "Lemon Tree",
+         "length": 300164
+        }
+       ],
+       "track-count": 47,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "b602e388-df03-42c5-a648-4bf4c68d1571",
+     "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "JJ20",
+     "status": "Promotion",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1209195d-635b-4527-b087-1c5df1b252ca",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "JJ20",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2025",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2025",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 47,
+     "media": [
+      {
+       "id": "e04f1432-0d43-4952-a127-5935fd2ae68d",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "08820cc5-fe3a-4501-a1d4-c10d91213e62",
+         "number": "1",
+         "title": "Lemon Tree",
+         "length": 300164
+        }
+       ],
+       "track-count": 47,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2a2787e5-c264-4b02-8325-96d3ae8bf60a",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "願與愁",
+   "length": 188604,
+   "disambiguation": "live",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2025",
+   "releases": [
+    {
+     "id": "bdf9672f-9e54-4e2f-97be-75cc950eb18c",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "JJ20",
+     "status": "Official",
+     "disambiguation": "JJ20世界巡回演唱会",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1209195d-635b-4527-b087-1c5df1b252ca",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "JJ20",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2025",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2025",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 47,
+     "media": [
+      {
+       "id": "69252de9-bc3e-4fce-9011-deeffa4ad99f",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "d9f99310-179a-4cb1-aadd-4e879bcb2a20",
+         "number": "23",
+         "title": "愿与愁",
+         "length": 189000
+        }
+       ],
+       "track-count": 47,
+       "track-offset": 22
+      }
+     ]
+    },
+    {
+     "id": "b602e388-df03-42c5-a648-4bf4c68d1571",
+     "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "JJ20",
+     "status": "Promotion",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1209195d-635b-4527-b087-1c5df1b252ca",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "JJ20",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2025",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2025",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 47,
+     "media": [
+      {
+       "id": "e04f1432-0d43-4952-a127-5935fd2ae68d",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "68fc7f26-1297-49c9-aa12-4be3e654ab62",
+         "number": "23",
+         "title": "願與愁",
+         "length": 188604
+        }
+       ],
+       "track-count": 47,
+       "track-offset": 22
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

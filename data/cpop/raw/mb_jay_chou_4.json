@@ -1,0 +1,2418 @@
+{
+ "created": "2026-11-29T11:32:18.046Z",
+ "count": 880,
+ "offset": 40,
+ "recordings": [
+  {
+   "id": "a6a92d64-2549-4daa-a4c8-f1e4b4e588cb",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "找自己",
+   "length": 219373,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009-06-02",
+   "releases": [
+    {
+     "id": "31d2952a-9412-4e57-b049-f13a3ad101bd",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 4,
+     "title": "三十而立",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "55ffa130-144b-4893-bfb0-616e8af6decd",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "三十而立",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "track-count": 43,
+     "media": [
+      {
+       "id": "905be9e3-d0b3-3990-a217-d475a825e38c",
+       "position": 4,
+       "format": "CD",
+       "track": [
+        {
+         "id": "5ef84b6a-1bdf-4153-87c0-36f1096500a5",
+         "number": "1",
+         "title": "找自己",
+         "length": 219373
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4130396-4f6f-46d2-bdec-72ee825eed2d",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "稻香",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2019",
+   "releases": [
+    {
+     "id": "6b11b64b-260e-4d2b-bc7a-20659b185b85",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "說好不哭 SACD珍藏版",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7c231da1-c0da-41e3-b4ff-76d24478ad97",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "說好不哭 SACD珍藏版",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "track-count": 12,
+     "media": [
+      {
+       "id": "4c79afa4-a2fc-3615-9e18-d355d4239aef",
+       "position": 1,
+       "format": "SACD",
+       "track": [
+        {
+         "id": "4367d999-88f9-443a-9819-2b80a6f28bc2",
+         "number": "4",
+         "title": "稻香"
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ef1ada8d-add4-418f-8d36-5c2043df6d3a",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "青花瓷",
+   "length": 237000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "7eef7f9d-e566-4ac9-9e4e-1e200e43333c",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "稻香",
+   "length": 225226,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2024-04-03",
+   "releases": [
+    {
+     "id": "9adfbc8d-d3ad-4232-b0d1-fbfd2d6441cd",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 2,
+     "title": "Jay Chou Carnival World Tour Japan Special Edition",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "02fd87fa-9cb1-428c-bc2d-4012c1635057",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "Carnival",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2024-04-03",
+     "country": "JP",
+     "release-events": [
+      {
+       "date": "2024-04-03",
+       "area": {
+        "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+        "name": "Japan",
+        "sort-name": "Japan",
+        "iso-3166-1-codes": [
+         "JP"
+        ]
+       }
+      }
+     ],
+     "track-count": 30,
+     "media": [
+      {
+       "id": "e5b5379f-f7b5-382e-a32e-160c88eb704d",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "f5a18cf8-f73a-40ca-a96c-44b19f059804",
+         "number": "12",
+         "title": "稻香",
+         "length": 225226
+        }
+       ],
+       "track-count": 15,
+       "track-offset": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dd18874e-e2ca-4b16-8912-35036cb3da27",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "那天下雨了",
+   "length": 223333,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2026-03-24",
+   "releases": [
+    {
+     "id": "5b0a53e5-e144-40cb-ac9e-1ad4e031913a",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 1,
+     "title": "Children of the Sun",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "35a0c2e9-5bdb-4418-87b1-8b059958f593",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "太陽之子",
+      "primary-type": "Album"
+     },
+     "date": "2026-03-25",
+     "country": "GB",
+     "release-events": [
+      {
+       "date": "2026-03-25",
+       "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "iso-3166-1-codes": [
+         "GB"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "6b9e5b88-48d4-4b23-a66f-a98555cb9e17",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "24112a9c-b6f4-45d1-8c52-cf13575486d3",
+         "number": "3",
+         "title": "The Day It Rained",
+         "length": 223333
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "69f3f3da-b219-4f64-bdce-87876ba0f0fc",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "太陽之子",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "35a0c2e9-5bdb-4418-87b1-8b059958f593",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "太陽之子",
+      "primary-type": "Album"
+     },
+     "date": "2026-03-25",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2026-03-25",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "d9dcdc8d-7909-4986-ad5b-e583b217737e",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "18eae97c-b1e9-474e-ad16-8d98f7886369",
+         "number": "3",
+         "title": "那天下雨了",
+         "length": 223333
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "e51d7e29-4870-4851-ac20-3775ffe2d46f",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "太陽之子",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "35a0c2e9-5bdb-4418-87b1-8b059958f593",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "太陽之子",
+      "primary-type": "Album"
+     },
+     "date": "2026-03-24",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2026-03-24",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "a68c522c-854f-47e9-8785-3a24a457f129",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "71baa8f8-16a3-4136-ac6d-d2218b5a6a5d",
+         "number": "3",
+         "title": "那天下雨了",
+         "length": 223333
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "f84d3613-7a69-4eeb-89bf-daf82cf6fd48",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "太阳之子",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "35a0c2e9-5bdb-4418-87b1-8b059958f593",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "太陽之子",
+      "primary-type": "Album"
+     },
+     "date": "2026-03-25",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2026-03-25",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "8917b99f-8d02-4a4c-a264-28a1910efe6b",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "07203190-3bff-4954-9126-792f8f3c174d",
+         "number": "3",
+         "title": "那天下雨了",
+         "length": 223000
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 2
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK972601103"
+   ]
+  },
+  {
+   "id": "6faa4c08-51c3-429f-b904-60e4603e8916",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "雙截棍",
+   "length": 202226,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009-06-02",
+   "releases": [
+    {
+     "id": "31d2952a-9412-4e57-b049-f13a3ad101bd",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 4,
+     "title": "三十而立",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "55ffa130-144b-4893-bfb0-616e8af6decd",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "三十而立",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "track-count": 43,
+     "media": [
+      {
+       "id": "3cb94ae8-d9ac-31cc-9f3f-25efb9f25870",
+       "position": 2,
+       "format": "CD",
+       "track": [
+        {
+         "id": "9e37ccc0-1299-4cb9-8986-4dcf6ad87443",
+         "number": "9",
+         "title": "雙截棍",
+         "length": 202226
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e70fd44c-3427-480e-bac0-e45f79230b00",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "鬥牛",
+   "length": 277400,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009-06-02",
+   "releases": [
+    {
+     "id": "31d2952a-9412-4e57-b049-f13a3ad101bd",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 4,
+     "title": "三十而立",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "55ffa130-144b-4893-bfb0-616e8af6decd",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "三十而立",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "track-count": 43,
+     "media": [
+      {
+       "id": "8d969d5c-d697-3f38-b67d-fce8764ea46a",
+       "position": 3,
+       "format": "CD",
+       "track": [
+        {
+         "id": "82fe8e8f-271a-4de1-b5a5-e95971f86f87",
+         "number": "8",
+         "title": "鬥牛",
+         "length": 277400
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "507e9ef2-3954-4dff-a7dc-7e89a90b516b",
+   "score": 100,
+   "artist-credit-id": "fb9bcf24-ba55-34d2-b9a6-f75a2dedaf48",
+   "title": "千山万水",
+   "length": 247653,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰伦",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2008-05-01",
+   "releases": [
+    {
+     "id": "32c5a9d9-df20-49ab-ad5d-6f85b88dd36b",
+     "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+     "artist-credit-id": "fb9bcf24-ba55-34d2-b9a6-f75a2dedaf48",
+     "count": 3,
+     "title": "旷世杰作·精选集",
+     "status": "Bootleg",
+     "artist-credit": [
+      {
+       "name": "周杰伦",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "716e3edb-8373-45a0-abd5-74c136e4e03a",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "旷世杰作",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2015-08-13",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2015-08-13",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 53,
+     "media": [
+      {
+       "id": "c981690f-9544-4874-96fc-3cde0831787d",
+       "position": 3,
+       "format": "CD",
+       "track": [
+        {
+         "id": "02722554-daf8-43fb-a7cf-1950cdf6d3b3",
+         "number": "8",
+         "title": "千山万水",
+         "length": 247653
+        }
+       ],
+       "track-count": 18,
+       "track-offset": 7
+      }
+     ]
+    },
+    {
+     "id": "2a0cad4a-4faf-4e9d-9db0-b35c4fcf963e",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+     "count": 2,
+     "title": "北京2008年奧運會歌曲專輯",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7ef708ab-8719-3c0f-b782-a2b894c4caff",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "北京2008年奥运会歌曲专辑",
+      "primary-type": "Album"
+     },
+     "date": "2008",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2008",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "242def5f-acfd-3d63-bf8a-d99ce21906cf",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "ff08644a-856d-4b81-93ab-e6428a1a20d4",
+         "number": "4",
+         "title": "千山萬水"
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    },
+    {
+     "id": "4f30ba30-a18f-49ca-bedf-9b43c2895efb",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+     "count": 3,
+     "title": "北京2008年奥运会歌曲专辑",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7ef708ab-8719-3c0f-b782-a2b894c4caff",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "北京2008年奥运会歌曲专辑",
+      "primary-type": "Album"
+     },
+     "date": "2008-05-01",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2008-05-01",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 28,
+     "media": [
+      {
+       "id": "dc2b7ab4-ca01-329f-ab8c-1d47ef7a0673",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "cc352d31-1345-3bd0-83ba-4c139b5dac2a",
+         "number": "4",
+         "title": "千山万水",
+         "length": 247653
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5ca03008-60a8-455f-8198-38d4a9898dec",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "彩虹",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2019",
+   "releases": [
+    {
+     "id": "6b11b64b-260e-4d2b-bc7a-20659b185b85",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "說好不哭 SACD珍藏版",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7c231da1-c0da-41e3-b4ff-76d24478ad97",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "說好不哭 SACD珍藏版",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "track-count": 12,
+     "media": [
+      {
+       "id": "4c79afa4-a2fc-3615-9e18-d355d4239aef",
+       "position": 1,
+       "format": "SACD",
+       "track": [
+        {
+         "id": "9e4a3640-3c51-441e-b3c5-91d98b5cb4bd",
+         "number": "12",
+         "title": "彩虹"
+        }
+       ],
+       "track-count": 12,
+       "track-offset": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "449b4365-53ad-42b9-9746-262b000afdef",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "開不了口",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009-04-28",
+   "releases": [
+    {
+     "id": "4e9a11b2-7379-4ad1-a53a-0b1e2bf1ec92",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+     "count": 6,
+     "title": "鋼琴戀曲101",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "cf730261-e865-4774-a5d8-37b8f0b0e232",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "鋼琴戀曲101",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2009-04-28",
+     "country": "HK",
+     "release-events": [
+      {
+       "date": "2009-04-28",
+       "area": {
+        "id": "0373cdff-eac8-3fbc-92dc-36a607da06d1",
+        "name": "Hong Kong",
+        "sort-name": "Hong Kong",
+        "iso-3166-1-codes": [
+         "HK"
+        ]
+       }
+      }
+     ],
+     "track-count": 101,
+     "media": [
+      {
+       "id": "cb0caf76-f704-3c28-8c94-534827a01d7d",
+       "position": 6,
+       "format": "CD",
+       "track": [
+        {
+         "id": "2ba1a0c7-be17-4850-9f0f-a5e2ab64273f",
+         "number": "9",
+         "title": "開不了口"
+        }
+       ],
+       "track-count": 17,
+       "track-offset": 8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1210 @@
+{
+ "created": "2026-11-29T11:36:58.737Z",
+ "count": 310,
+ "offset": 20,
+ "recordings": [
+  {
+   "id": "c122709a-3cdd-47c3-b712-641376f0d814",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "因为爱情来得不容易",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2014-01-06",
+   "releases": [
+    {
+     "id": "aadb55e8-c95e-4cd8-ba5a-5314d0578ee8",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "爱，不解释",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "3310f355-5982-4107-82c1-23dff5e57b0a",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "爱，不解释",
+      "primary-type": "Album"
+     },
+     "date": "2014-01-06",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2014-01-06",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "53a97de5-6a35-334a-8444-161c5052f9de",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "70d9f9b4-9f30-4373-93bb-da2c742a2266",
+         "number": "7",
+         "title": "因为爱情来得不容易"
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cbe77025-228c-4822-be6e-c0e3ddbf6ead",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "无情的情书",
+   "length": 310000,
+   "disambiguation": "live",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2014-02-21",
+   "releases": [
+    {
+     "id": "4f74e63b-ac28-4890-bf10-6ecd0514d6bc",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "534a3475-ecae-3caf-a233-5d5c9ed0ae40",
+     "count": 1,
+     "title": "我是歌手第二季 第7期",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "我是歌手",
+       "artist": {
+        "id": "3254a58f-a633-4bcc-ba25-8d78881b6e61",
+        "name": "我是歌手",
+        "sort-name": "I Am a Singer",
+        "disambiguation": "Chinese TV music show"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "39df2f62-0c4a-4933-b6b5-b1fec61a6b29",
+      "type-id": "3b2e49e1-2875-37b8-9fa9-1f7cf3f49900",
+      "primary-type-id": "3b2e49e1-2875-37b8-9fa9-1f7cf3f49900",
+      "title": "我是歌手第二季 第7期",
+      "primary-type": "Broadcast",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "track-count": 8,
+     "media": [
+      {
+       "id": "28488ac3-eabf-3fcb-8cca-18116f555850",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "5d7df7ae-dfea-4cd8-8ed3-9ba9202cdadb",
+         "number": "3",
+         "title": "无情的情书",
+         "length": 310000
+        }
+       ],
+       "track-count": 8,
+       "track-offset": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ff07e71a-3113-4c43-941f-b82a359406ba",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "Millionaire",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2018-05-20",
+   "releases": [
+    {
+     "id": "f676962c-8ca8-4d7e-9ce9-b9e9f59c6bd2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "未·LIVE",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "0e07e37c-862e-4e6a-aa5a-8bf52ec6dea0",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "未·LIVE",
+      "primary-type": "Album"
+     },
+     "date": "2018-05-20",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2018-05-20",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "8f30e684-45c9-323b-ae42-a1feece90ae3",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "9a38c518-da8d-43f9-9cfb-5ab53304c065",
+         "number": "3",
+         "title": "Millionaire"
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4cfe38d8-0506-408b-8ea4-c1f181241607",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "徒手",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2015-04-15",
+   "releases": [
+    {
+     "id": "e472ae1d-0ac5-48b6-acd7-a9da9554a020",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "拾",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "9168c500-7f57-47ae-a67b-6e6839bd5de2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "拾",
+      "primary-type": "Album"
+     },
+     "date": "2015-04-15",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2015-04-15",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 14,
+     "media": [
+      {
+       "id": "4ce3207f-b5fa-34d0-9bd0-e59376d5e449",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "8f0f6995-aa98-4b6a-be9c-fd70380a3a44",
+         "number": "11",
+         "title": "徒手"
+        }
+       ],
+       "track-count": 14,
+       "track-offset": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decee361-bd6a-4934-8148-6b87d5717b46",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "手中沙",
+   "length": 220000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2010-12-02",
+   "releases": [
+    {
+     "id": "2c95c1fc-6a57-4f4a-88ec-77df0c93594b",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "这，就是爱",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "c0c3855b-6459-4d9e-98d4-659e255ae8a0",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "这，就是爱",
+      "primary-type": "Album"
+     },
+     "date": "2010-12-02",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2010-12-02",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "671ab724-087a-34b9-ae94-91eb615eb359",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "9b58a103-5571-40aa-acf0-366aa66c8061",
+         "number": "5",
+         "title": "手中沙",
+         "length": 220000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c99f319c-f3e7-4455-baa4-abfefd5b939f",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "消失",
+   "length": 289000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-12-21",
+   "releases": [
+    {
+     "id": "ad30eac8-1fba-456a-8a8f-30df805b1cca",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "最美的太阳",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1e98f3f6-4f04-4aaa-b6ee-9880d7342f10",
+      "type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+      "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+      "title": "最美的太阳",
+      "primary-type": "EP"
+     },
+     "date": "2007-12-21",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2007-12-21",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 4,
+     "media": [
+      {
+       "id": "1e921d86-b5ae-3885-beb5-c4a7b62a40d3",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "300e91b4-16a1-4333-bc33-a50069a65654",
+         "number": "4",
+         "title": "消失",
+         "length": 289000
+        }
+       ],
+       "track-count": 4,
+       "track-offset": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "20aa3442-e900-4ac9-bcc6-6089cb4d49d1",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "原来你什么都不要",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2012-12-06",
+   "releases": [
+    {
+     "id": "6dda787f-79d4-432f-acf7-9f546f9f6b88",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "那些和我们打过招呼的爱情",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "65167e7e-74da-4179-9361-e83276200906",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "那些和我们打过招呼的爱情",
+      "primary-type": "Album"
+     },
+     "date": "2012-12-06",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2012-12-06",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "153638ae-e3a5-33ea-918e-bcfeb2c0f35f",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "5c1a7674-0577-4bce-998d-1fd4b0c95d49",
+         "number": "1",
+         "title": "原来你什么都不要"
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e3b53516-a280-4615-9308-f8fd8bd2e446",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "何必在一起",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009",
+   "releases": [
+    {
+     "id": "aa008187-ca8a-4260-a1eb-1d6dce30c892",
+     "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+     "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+     "count": 3,
+     "title": "愛上你很快樂",
+     "status": "Bootleg",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1f72bd26-489e-495a-971a-2bd26912ae8a",
+      "title": "愛上你很快樂",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2009",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2009",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 54,
+     "media": [
+      {
+       "id": "5e60345e-4e38-3598-85c2-19f72211101e",
+       "position": 3,
+       "format": "CD",
+       "track": [
+        {
+         "id": "6591e333-d6c3-4dda-bbdc-3183f076d539",
+         "number": "3",
+         "title": "何必在一起"
+        }
+       ],
+       "track-count": 18,
+       "track-offset": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "affbb0a3-6e94-4742-ab91-7ba49e4961cd",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "Better Man",
+   "length": 287744,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2017-02-11",
+   "releases": [
+    {
+     "id": "7098dc57-3d79-4a94-b456-4c696c00d452",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+     "count": 1,
+     "title": "歌手2017 (第四期 Live)",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "45826dae-6acd-4b65-b6a0-88cd49027ee0",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "歌手2017 (第四期 Live)",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation",
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2017-02-11",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2017-02-11",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 7,
+     "media": [
+      {
+       "id": "e3026428-bb5d-4413-bac3-75d2431a901a",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "dfbf5884-449f-4d4c-a871-effdded8c605",
+         "number": "1",
+         "title": "Better Man",
+         "length": 287744
+        }
+       ],
+       "track-count": 7,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "25825882-3c3b-468b-bdd7-b641784ce195",
+   "score": 100,
+   "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+   "title": "消失",
+   "length": 289000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "张杰",
+     "artist": {
+      "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+      "name": "张杰",
+      "sort-name": "Zhang, Jason",
+      "disambiguation": "Chinese pop singer",
+      "aliases": [
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jason Zhang",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang, Jason",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "张杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "張傑",
+        "name": "張傑",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhang Jie",
+        "name": "Zhang Jie",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-12-24",
+   "releases": [
+    {
+     "id": "ae908485-4ba6-43fa-b05b-d59906854b80",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "3b45f2e4-4b18-3677-b357-4c267eea0af7",
+     "count": 1,
+     "title": "最美的太阳",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "张杰",
+       "artist": {
+        "id": "9249dd1d-68dd-4fcd-8dcb-c3104791032d",
+        "name": "张杰",
+        "sort-name": "Zhang, Jason",
+        "disambiguation": "Chinese pop singer"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1e98f3f6-4f04-4aaa-b6ee-9880d7342f10",
+      "type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+      "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+      "title": "最美的太阳",
+      "primary-type": "EP"
+     },
+     "date": "2007-12-24",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2007-12-24",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 4,
+     "media": [
+      {
+       "id": "42c9f789-b553-4c60-bb90-b63c4b266126",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "0011cc6c-3743-4605-8831-d71162006c47",
+         "number": "4",
+         "title": "消失",
+         "length": 289000
+        }
+       ],
+       "track-count": 4,
+       "track-offset": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

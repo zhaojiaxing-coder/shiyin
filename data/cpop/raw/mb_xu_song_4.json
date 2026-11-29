@@ -1,0 +1,1137 @@
+{
+ "created": "2026-11-29T11:41:55.244Z",
+ "count": 192,
+ "offset": 40,
+ "recordings": [
+  {
+   "id": "db3de215-f733-4251-88f0-c988910877b8",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "伤声",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-06-02",
+   "releases": [
+    {
+     "id": "59312aaa-f2a3-4bb4-bd8a-8b9150d50a69",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "许嵩早期单曲集",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d5977285-d33f-42c1-9ee4-1ddb61922cc2",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "许嵩早期单曲集",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2007-06-02",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2007-06-02",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 36,
+     "media": [
+      {
+       "id": "91516607-11a5-4373-9df9-6559acda7b4e",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "6b9fb7fc-27f2-4afa-9c22-0a46fbcf20ff",
+         "number": "23",
+         "title": "伤声"
+        }
+       ],
+       "track-count": 36,
+       "track-offset": 22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d46509b6-dc44-4e98-b3d2-92cd1fe20ee0",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "清明雨上",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-06-02",
+   "releases": [
+    {
+     "id": "59312aaa-f2a3-4bb4-bd8a-8b9150d50a69",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "许嵩早期单曲集",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d5977285-d33f-42c1-9ee4-1ddb61922cc2",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "许嵩早期单曲集",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2007-06-02",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2007-06-02",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 36,
+     "media": [
+      {
+       "id": "91516607-11a5-4373-9df9-6559acda7b4e",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "286107f7-35ee-430b-b393-830736bf5143",
+         "number": "31",
+         "title": "清明雨上"
+        }
+       ],
+       "track-count": 36,
+       "track-offset": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9ff03813-c5e6-4ddf-832d-ed4a45f10438",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "烟花笑",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-06-02",
+   "releases": [
+    {
+     "id": "59312aaa-f2a3-4bb4-bd8a-8b9150d50a69",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "许嵩早期单曲集",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d5977285-d33f-42c1-9ee4-1ddb61922cc2",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "许嵩早期单曲集",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2007-06-02",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2007-06-02",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 36,
+     "media": [
+      {
+       "id": "91516607-11a5-4373-9df9-6559acda7b4e",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "64f1474f-0de2-4468-8986-10e660a1dfc0",
+         "number": "21",
+         "title": "烟花笑"
+        }
+       ],
+       "track-count": 36,
+       "track-offset": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6f3a0fb4-1a2b-4072-9673-21bfae7d7bc8",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "安徒生不后悔",
+   "length": 230000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-06-02",
+   "releases": [
+    {
+     "id": "59312aaa-f2a3-4bb4-bd8a-8b9150d50a69",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "许嵩早期单曲集",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d5977285-d33f-42c1-9ee4-1ddb61922cc2",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "许嵩早期单曲集",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2007-06-02",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2007-06-02",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 36,
+     "media": [
+      {
+       "id": "91516607-11a5-4373-9df9-6559acda7b4e",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "1b8e84b4-c350-4581-b1f6-2269db35efce",
+         "number": "4",
+         "title": "安徒生不后悔",
+         "length": 230000
+        }
+       ],
+       "track-count": 36,
+       "track-offset": 3
+      }
+     ]
+    },
+    {
+     "id": "10fc18d6-8485-4be2-8e03-870c175516d3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "许嵩精选合辑",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "9d6e3b6c-92d3-4ce8-8312-5acc7c6ab934",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "许嵩精选合辑",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2008-03-28",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2008-03-28",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 18,
+     "media": [
+      {
+       "id": "14d858ce-966d-3707-9381-ea58a2ca5252",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "4f998c12-a747-47d3-b2eb-6d1b09d38942",
+         "number": "10",
+         "title": "安徒生不后悔",
+         "length": 230000
+        }
+       ],
+       "track-count": 18,
+       "track-offset": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3d7dde47-91d5-493f-81de-2c81a21b6b25",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "尘世美",
+   "length": 259000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-06-02",
+   "releases": [
+    {
+     "id": "59312aaa-f2a3-4bb4-bd8a-8b9150d50a69",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "许嵩早期单曲集",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d5977285-d33f-42c1-9ee4-1ddb61922cc2",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "许嵩早期单曲集",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2007-06-02",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2007-06-02",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 36,
+     "media": [
+      {
+       "id": "91516607-11a5-4373-9df9-6559acda7b4e",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "eec693e9-87e9-4439-9de8-87c68bb94083",
+         "number": "7",
+         "title": "尘世美",
+         "length": 259000
+        }
+       ],
+       "track-count": 36,
+       "track-offset": 6
+      }
+     ]
+    },
+    {
+     "id": "10fc18d6-8485-4be2-8e03-870c175516d3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "许嵩精选合辑",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "9d6e3b6c-92d3-4ce8-8312-5acc7c6ab934",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "许嵩精选合辑",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2008-03-28",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2008-03-28",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 18,
+     "media": [
+      {
+       "id": "14d858ce-966d-3707-9381-ea58a2ca5252",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "0f739763-a688-4967-a85b-ffc9cf6a49d9",
+         "number": "9",
+         "title": "尘世美",
+         "length": 259000
+        }
+       ],
+       "track-count": 18,
+       "track-offset": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1832e4ee-3fcb-4bd8-b168-07fae3683f62",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "齐天大圣",
+   "length": 200000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "dfc98928-2fb3-428a-9964-a864f8d37396",
+   "score": 100,
+   "artist-credit-id": "49da5bb5-4351-4ec9-9b42-847d154582f1",
+   "title": "最佳歌手",
+   "length": 269826,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "許嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2016-06-28",
+   "releases": [
+    {
+     "id": "598bbd03-adcb-47f3-8efd-9ec2c89e4214",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "青年晚報",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7f7868d7-7f28-4f5b-8368-e54f0ec9cbed",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "青年晚报",
+      "primary-type": "Album"
+     },
+     "date": "2016-06-28",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2016-06-28",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "0325192d-3117-3a21-ab41-f7e08082c86b",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "8ef115da-c525-4024-8639-8af288848624",
+         "number": "3",
+         "title": "最佳歌手",
+         "length": 269826
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7aa56b40-fd7c-4683-ad25-36be78104c36",
+   "score": 100,
+   "artist-credit-id": "49da5bb5-4351-4ec9-9b42-847d154582f1",
+   "title": "平行宇宙",
+   "length": 211066,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "許嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2016-06-28",
+   "releases": [
+    {
+     "id": "598bbd03-adcb-47f3-8efd-9ec2c89e4214",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "青年晚報",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7f7868d7-7f28-4f5b-8368-e54f0ec9cbed",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "青年晚报",
+      "primary-type": "Album"
+     },
+     "date": "2016-06-28",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2016-06-28",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "0325192d-3117-3a21-ab41-f7e08082c86b",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "b18afa82-425d-4fc0-966a-717364110ccd",
+         "number": "6",
+         "title": "平行宇宙",
+         "length": 211066
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "59f73b73-093a-45b9-8a13-530c618e9fe4",
+   "score": 100,
+   "artist-credit-id": "49da5bb5-4351-4ec9-9b42-847d154582f1",
+   "title": "燕歸巢",
+   "length": 296640,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "許嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2016-06-28",
+   "releases": [
+    {
+     "id": "598bbd03-adcb-47f3-8efd-9ec2c89e4214",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "青年晚報",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "7f7868d7-7f28-4f5b-8368-e54f0ec9cbed",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "青年晚报",
+      "primary-type": "Album"
+     },
+     "date": "2016-06-28",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2016-06-28",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "0325192d-3117-3a21-ab41-f7e08082c86b",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "c4465153-9a79-431b-9c45-38841c1a725c",
+         "number": "7",
+         "title": "燕歸巢",
+         "length": 296640
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6a85650d-5aa4-47ad-bd1a-16cea531e2b1",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "雨幕",
+   "length": 240000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

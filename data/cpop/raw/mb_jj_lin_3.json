@@ -1,0 +1,2107 @@
+{
+ "created": "2026-11-29T11:34:00.769Z",
+ "count": 482,
+ "offset": 30,
+ "recordings": [
+  {
+   "id": "b5693fbf-aec5-4e5c-ab0d-3468f9e9082f",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "子彈列車",
+   "disambiguation": "live video, 2006-06-10: Hongkou Football Stadium, Shanghai, China",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-12-29",
+   "releases": [
+    {
+     "id": "7b2deb1f-1090-4afd-8e1c-5ee756c5797a",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "2006就是俊傑世界巡迴演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6c6cd24e-b7d2-4ac0-8985-cd9a11cb4f5e",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2006就是俊傑世界巡迴演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2006-12-29",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2006-12-29",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 62,
+     "media": [
+      {
+       "id": "04126758-ff87-32c0-8c7b-f2fec08cafa9",
+       "position": 1,
+       "format": "DVD-Video",
+       "track": [
+        {
+         "id": "afd77226-d27a-4b6f-be62-e9d7ead30dc0",
+         "number": "26",
+         "title": "子彈列車"
+        }
+       ],
+       "track-count": 39,
+       "track-offset": 25
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWB680607226"
+   ]
+  },
+  {
+   "id": "9c0cf013-a971-4f5c-87d7-7b9fa8a9cba7",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "演唱會前傳",
+   "disambiguation": "live video, 2006-06-10: Hongkou Football Stadium, Shanghai, China",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-12-29",
+   "releases": [
+    {
+     "id": "7b2deb1f-1090-4afd-8e1c-5ee756c5797a",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "2006就是俊傑世界巡迴演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6c6cd24e-b7d2-4ac0-8985-cd9a11cb4f5e",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2006就是俊傑世界巡迴演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2006-12-29",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2006-12-29",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 62,
+     "media": [
+      {
+       "id": "04126758-ff87-32c0-8c7b-f2fec08cafa9",
+       "position": 1,
+       "format": "DVD-Video",
+       "track": [
+        {
+         "id": "d14db738-cc66-42e4-830d-74a550580bd3",
+         "number": "38",
+         "title": "演唱會前傳"
+        }
+       ],
+       "track-count": 39,
+       "track-offset": 37
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWB680607238"
+   ]
+  },
+  {
+   "id": "c8378671-a9b6-4077-a424-d8758417d938",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "木乃伊",
+   "length": 340000,
+   "disambiguation": "live, 2006-06-10: Hongkou Football Stadium, Shanghai, China",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-12-29",
+   "releases": [
+    {
+     "id": "7b2deb1f-1090-4afd-8e1c-5ee756c5797a",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "2006就是俊傑世界巡迴演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6c6cd24e-b7d2-4ac0-8985-cd9a11cb4f5e",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2006就是俊傑世界巡迴演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2006-12-29",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2006-12-29",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 62,
+     "media": [
+      {
+       "id": "521bd8a6-2d3a-38d0-9ccf-a5ac06cb8724",
+       "position": 2,
+       "format": "CD",
+       "track": [
+        {
+         "id": "79cd44e4-2fa6-441a-a8fb-eec8fcab3ceb",
+         "number": "2",
+         "title": "木乃伊",
+         "length": 340000
+        }
+       ],
+       "track-count": 23,
+       "track-offset": 1
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWB670607202"
+   ]
+  },
+  {
+   "id": "e87e5a57-8309-4e7d-90ba-8287a5e61fe7",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "決戰時刻",
+   "length": 53000,
+   "disambiguation": "live, 2006-06-10: Hongkou Football Stadium, Shanghai, China",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-12-29",
+   "releases": [
+    {
+     "id": "7b2deb1f-1090-4afd-8e1c-5ee756c5797a",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "2006就是俊傑世界巡迴演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6c6cd24e-b7d2-4ac0-8985-cd9a11cb4f5e",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2006就是俊傑世界巡迴演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2006-12-29",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2006-12-29",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 62,
+     "media": [
+      {
+       "id": "521bd8a6-2d3a-38d0-9ccf-a5ac06cb8724",
+       "position": 2,
+       "format": "CD",
+       "track": [
+        {
+         "id": "a0dc28d7-2f89-4ee9-b80f-8d1d2c9941e2",
+         "number": "14",
+         "title": "決戰時刻",
+         "length": 53000
+        }
+       ],
+       "track-count": 23,
+       "track-offset": 13
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWB670607214"
+   ]
+  },
+  {
+   "id": "09d469a6-b5cf-4ae9-a145-966d6090ccc0",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "獨白",
+   "length": 94000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-06-29",
+   "releases": [
+    {
+     "id": "65840632-5b18-4d19-8a9c-075770b36a81",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "西界 Westside",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "51fce6ba-00f3-317b-be7c-4ba6e439e08c",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "西界",
+      "primary-type": "Album"
+     },
+     "date": "",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "e11a3ef7-ccc5-37f9-8258-03dbf5f4256a",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "9c1120ee-dd66-4664-a0b7-27c809b20c5b",
+         "number": "1",
+         "title": "独白 Confession",
+         "length": 94000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "3b22f81d-f17d-41c3-850a-1e9c1ce765fa",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 2,
+     "title": "西界",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "51fce6ba-00f3-317b-be7c-4ba6e439e08c",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "西界",
+      "primary-type": "Album"
+     },
+     "date": "2007-10-30",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2007-10-30",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 18,
+     "media": [
+      {
+       "id": "e07b5a14-7bb8-3ec6-95dc-9ba8702d2030",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "a56d0550-4981-448a-b741-c57e4f60a16c",
+         "number": "1",
+         "title": "独白"
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "5f443066-de7c-41af-9283-2661ac773321",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "西界",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "51fce6ba-00f3-317b-be7c-4ba6e439e08c",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "西界",
+      "primary-type": "Album"
+     },
+     "date": "2007-06-29",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2007-06-29",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "6000e8aa-109a-3c3f-9540-039a9c684911",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "6b0529bd-2113-380d-b61c-2bb3ad511848",
+         "number": "1",
+         "title": "独白",
+         "length": 94000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "e7d55782-0262-4527-88ad-7525308d5d4d",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "西界",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "51fce6ba-00f3-317b-be7c-4ba6e439e08c",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "西界",
+      "primary-type": "Album"
+     },
+     "date": "2007-06-29",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2007-06-29",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "60c9d424-54f7-33c2-93f7-765388092da2",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "c833e89a-93c1-3d1e-85ca-5c792d5076a0",
+         "number": "1",
+         "title": "獨白",
+         "length": 94000
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2f3b254e-1db0-49dc-bd64-edbf9a258227",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "黑色幽默",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-01-24",
+   "releases": [
+    {
+     "id": "34f8301b-30b6-49a1-be07-72cd8ed9adfe",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "音乐进化全过程",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "e4940e49-86a7-41ff-91be-deea543b132e",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "音乐进化全过程",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2007-01-24",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2007-01-24",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 27,
+     "media": [
+      {
+       "id": "a3032e48-bca7-31d3-aac7-391824273df2",
+       "position": 2,
+       "format": "CD",
+       "track": [
+        {
+         "id": "50336ba1-b77c-32ea-8993-58b076936c1e",
+         "number": "2",
+         "title": "黑色幽默"
+        }
+       ],
+       "track-count": 13,
+       "track-offset": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb23f361-3337-4688-aae6-a2e2216a4c33",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "善與惡",
+   "disambiguation": "live video, 2006-06-10: Hongkou Football Stadium, Shanghai, China",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-12-29",
+   "releases": [
+    {
+     "id": "7b2deb1f-1090-4afd-8e1c-5ee756c5797a",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "2006就是俊傑世界巡迴演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6c6cd24e-b7d2-4ac0-8985-cd9a11cb4f5e",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2006就是俊傑世界巡迴演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2006-12-29",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2006-12-29",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 62,
+     "media": [
+      {
+       "id": "04126758-ff87-32c0-8c7b-f2fec08cafa9",
+       "position": 1,
+       "format": "DVD-Video",
+       "track": [
+        {
+         "id": "9c5edc1c-e4ca-41bf-bba6-da8732767098",
+         "number": "9",
+         "title": "善與惡"
+        }
+       ],
+       "track-count": 39,
+       "track-offset": 8
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWB680607209"
+   ]
+  },
+  {
+   "id": "56bc96f7-f9de-4868-9f9a-50a265904720",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "一千年以後",
+   "length": 303000,
+   "disambiguation": "live, 2006-06-10: Hongkou Football Stadium, Shanghai, China",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-12-29",
+   "releases": [
+    {
+     "id": "7b2deb1f-1090-4afd-8e1c-5ee756c5797a",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "2006就是俊傑世界巡迴演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6c6cd24e-b7d2-4ac0-8985-cd9a11cb4f5e",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2006就是俊傑世界巡迴演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2006-12-29",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2006-12-29",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 62,
+     "media": [
+      {
+       "id": "521bd8a6-2d3a-38d0-9ccf-a5ac06cb8724",
+       "position": 2,
+       "format": "CD",
+       "track": [
+        {
+         "id": "e975fb3e-3281-449f-aa41-7c04fb6e1f03",
+         "number": "18",
+         "title": "一千年以後",
+         "length": 303000
+        }
+       ],
+       "track-count": 23,
+       "track-offset": 17
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWB670607218"
+   ]
+  },
+  {
+   "id": "5712eb9e-d988-40e9-9434-41a41e07598a",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "修煉愛情",
+   "length": 292000,
+   "disambiguation": "Instrumental Version",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2014-03-12",
+   "releases": [
+    {
+     "id": "4e0a6041-0f75-49d5-b2ac-95aadfaaa6a2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "林俊傑",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1333d7e2-73bd-4833-b1f8-33ebdd2533dc",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "林俊傑",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2014-03-12",
+     "country": "HK",
+     "release-events": [
+      {
+       "date": "2014-03-12",
+       "area": {
+        "id": "0373cdff-eac8-3fbc-92dc-36a607da06d1",
+        "name": "Hong Kong",
+        "sort-name": "Hong Kong",
+        "iso-3166-1-codes": [
+         "HK"
+        ]
+       }
+      }
+     ],
+     "track-count": 18,
+     "media": [
+      {
+       "id": "79300f9f-c2cf-3ba6-a84e-7fdd4de184bd",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "47494c07-4c29-40d4-bdf2-71d69f43fc55",
+         "number": "16",
+         "title": "修煉愛情",
+         "length": 292000
+        }
+       ],
+       "track-count": 18,
+       "track-offset": 15
+      }
+     ]
+    },
+    {
+     "id": "7d6b7e50-05f8-4248-8eec-db576c5bdcd5",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "林俊傑",
+     "status": "Official",
+     "disambiguation": "K2HD",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1333d7e2-73bd-4833-b1f8-33ebdd2533dc",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "林俊傑",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2015-02-10",
+     "country": "HK",
+     "release-events": [
+      {
+       "date": "2015-02-10",
+       "area": {
+        "id": "0373cdff-eac8-3fbc-92dc-36a607da06d1",
+        "name": "Hong Kong",
+        "sort-name": "Hong Kong",
+        "iso-3166-1-codes": [
+         "HK"
+        ]
+       }
+      }
+     ],
+     "track-count": 18,
+     "media": [
+      {
+       "id": "74195c60-67af-3fc0-8f99-4b08dc497525",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "b450801d-df9b-4f82-9b35-8fc227e0959d",
+         "number": "16",
+         "title": "修煉愛情"
+        }
+       ],
+       "track-count": 18,
+       "track-offset": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "da2a9b10-53a3-4d4d-abf2-532beff61592",
+   "score": 100,
+   "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+   "title": "美人魚",
+   "disambiguation": "live video, 2006-06-10: Hongkou Football Stadium, Shanghai, China",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "林俊傑",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-12-29",
+   "releases": [
+    {
+     "id": "7b2deb1f-1090-4afd-8e1c-5ee756c5797a",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 2,
+     "title": "2006就是俊傑世界巡迴演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6c6cd24e-b7d2-4ac0-8985-cd9a11cb4f5e",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2006就是俊傑世界巡迴演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2006-12-29",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2006-12-29",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 62,
+     "media": [
+      {
+       "id": "04126758-ff87-32c0-8c7b-f2fec08cafa9",
+       "position": 1,
+       "format": "DVD-Video",
+       "track": [
+        {
+         "id": "0603a0e9-9324-484d-bf56-053694037fb6",
+         "number": "28",
+         "title": "美人魚"
+        }
+       ],
+       "track-count": 39,
+       "track-offset": 27
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWB680607228"
+   ]
+  }
+ ]
+}

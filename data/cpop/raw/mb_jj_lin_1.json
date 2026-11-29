@@ -1,0 +1,2446 @@
+{
+ "created": "2026-11-29T11:34:41.038Z",
+ "count": 16,
+ "offset": 10,
+ "recordings": [
+  {
+   "id": "25d1d945-48a9-460b-adae-4f40ee8c0d64",
+   "score": 66,
+   "artist-credit-id": "24cd8db0-077b-48fa-9738-25a6b3d31c61",
+   "title": "The Show",
+   "length": 207550,
+   "video": null,
+   "artist-credit": [
+    {
+     "joinphrase": " & ",
+     "name": "Steve Aoki",
+     "artist": {
+      "id": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+      "name": "Steve Aoki",
+      "sort-name": "Aoki, Steve",
+      "aliases": [
+       {
+        "sort-name": "Aoki, Steven Hiroyuki",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Steven Hiroyuki Aoki",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "スティーヴン・ヒロユキ・アオキ",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "スティーヴン・ヒロユキ・アオキ",
+        "locale": "ja",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "name": "JJ Lin",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2023-05-26",
+   "releases": [
+    {
+     "id": "2f5c7c46-febf-4107-9457-8d82389e0bf7",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "24cd8db0-077b-48fa-9738-25a6b3d31c61",
+     "count": 1,
+     "title": "The Show",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "joinphrase": " & ",
+       "name": "Steve Aoki",
+       "artist": {
+        "id": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+        "name": "Steve Aoki",
+        "sort-name": "Aoki, Steve"
+       }
+      },
+      {
+       "name": "JJ Lin",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "f449aafd-988e-441c-824b-b649f0a2c5dc",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "The Show",
+      "primary-type": "Single"
+     },
+     "date": "2023-05-26",
+     "country": "US",
+     "release-events": [
+      {
+       "date": "2023-05-26",
+       "area": {
+        "id": "489ce91b-6658-3307-9877-795b68554c98",
+        "name": "United States",
+        "sort-name": "United States",
+        "iso-3166-1-codes": [
+         "US"
+        ]
+       }
+      }
+     ],
+     "track-count": 1,
+     "media": [
+      {
+       "id": "fb0d4146-15b0-436d-83c0-0fb828178b32",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "4e26cee3-262a-4adb-8068-08c40a7d34c7",
+         "number": "1",
+         "title": "The Show",
+         "length": 207000
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "b6c484e0-4247-4909-88f0-3f10ab1c1a22",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "24cd8db0-077b-48fa-9738-25a6b3d31c61",
+     "count": 1,
+     "title": "The Show",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "joinphrase": " & ",
+       "name": "Steve Aoki",
+       "artist": {
+        "id": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+        "name": "Steve Aoki",
+        "sort-name": "Aoki, Steve"
+       }
+      },
+      {
+       "name": "JJ Lin",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "f449aafd-988e-441c-824b-b649f0a2c5dc",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "The Show",
+      "primary-type": "Single"
+     },
+     "date": "2023-05-26",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2023-05-26",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 1,
+     "media": [
+      {
+       "id": "10210dbe-af51-4992-aef4-0f67ee7de6a9",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "bd399b81-c768-43e7-85cb-b4076770125a",
+         "number": "1",
+         "title": "The Show",
+         "length": 207550
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "bc0fda21-4490-445a-9400-66ccf21e963b",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "24cd8db0-077b-48fa-9738-25a6b3d31c61",
+     "count": 1,
+     "title": "The Show",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "joinphrase": " & ",
+       "name": "Steve Aoki",
+       "artist": {
+        "id": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+        "name": "Steve Aoki",
+        "sort-name": "Aoki, Steve"
+       }
+      },
+      {
+       "name": "JJ Lin",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "f449aafd-988e-441c-824b-b649f0a2c5dc",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "The Show",
+      "primary-type": "Single"
+     },
+     "track-count": 1,
+     "media": [
+      {
+       "id": "0bb42ec9-b596-49fa-be1b-d24e60463a1a",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "d9d88adb-dd6a-44af-9b4c-d71392e3becb",
+         "number": "1",
+         "title": "The Show",
+         "length": 207550
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "6e655170-ffae-49d8-95bb-b32ae21860ea",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "d91c382c-f45d-3602-a233-3728eb3ce726",
+     "count": 1,
+     "title": "HiROQUEST 2: Double Helix",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Steve Aoki",
+       "artist": {
+        "id": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+        "name": "Steve Aoki",
+        "sort-name": "Aoki, Steve"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "bf8b0618-b0fd-4421-bfed-6c5370ebfd91",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "HiROQUEST 2: Double Helix",
+      "primary-type": "Album"
+     },
+     "track-count": 23,
+     "media": [
+      {
+       "id": "ef0c9a0d-102d-4e40-bdaf-dae7a9c5c6f6",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "cb3b8870-7766-4232-8be8-a0391538630f",
+         "number": "16",
+         "title": "The Show",
+         "length": 207550
+        }
+       ],
+       "track-count": 23,
+       "track-offset": 15
+      }
+     ]
+    },
+    {
+     "id": "4f899424-dc87-43bb-855a-4cd984433fa3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "d91c382c-f45d-3602-a233-3728eb3ce726",
+     "count": 1,
+     "title": "HiROQUEST 2: Double Helix",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Steve Aoki",
+       "artist": {
+        "id": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+        "name": "Steve Aoki",
+        "sort-name": "Aoki, Steve"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "bf8b0618-b0fd-4421-bfed-6c5370ebfd91",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "HiROQUEST 2: Double Helix",
+      "primary-type": "Album"
+     },
+     "track-count": 23,
+     "media": [
+      {
+       "id": "d9b4dbe7-bb91-3d81-bf00-c8b86d7e3e52",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "e2f1ac62-b023-4860-8eb6-771c9599204f",
+         "number": "16",
+         "title": "The Show",
+         "length": 207550
+        }
+       ],
+       "track-count": 23,
+       "track-offset": 15
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "US39N2204810"
+   ]
+  },
+  {
+   "id": "93550c2d-9ad1-4a0d-811e-86569ce9deb8",
+   "score": 66,
+   "artist-credit-id": "4279e330-64b3-3284-aec2-b88bf294a399",
+   "title": "Despacito",
+   "length": 228000,
+   "disambiguation": "Mandarin version",
+   "video": null,
+   "artist-credit": [
+    {
+     "joinphrase": " feat. ",
+     "name": "Luis Fonsi",
+     "artist": {
+      "id": "d68fda90-ab8d-4799-be56-317ba4ae700f",
+      "name": "Luis Fonsi",
+      "sort-name": "Fonsi, Luis",
+      "aliases": [
+       {
+        "sort-name": "Rodríguez López-Cepero, Luis Alfonso",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Luis Alfonso Rodríguez López-Cepero",
+        "locale": null,
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "name": "JJ Lin",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2018-01-26",
+   "releases": [
+    {
+     "id": "a195705f-ea30-4a92-9996-d35ee77e6dc5",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "9d21afc8-08da-34d5-8b36-e2bf23cb0046",
+     "count": 1,
+     "title": "Despacito (Mandarin Version)",
+     "status": "Official",
+     "disambiguation": "iTunes, Hans AC, as of 2020-01-02",
+     "artist-credit": [
+      {
+       "joinphrase": " feat. ",
+       "name": "Luis Fonsi",
+       "artist": {
+        "id": "d68fda90-ab8d-4799-be56-317ba4ae700f",
+        "name": "Luis Fonsi",
+        "sort-name": "Fonsi, Luis"
+       }
+      },
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "331764c7-08e2-4dbc-bd92-737cce647df7",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "Despacito (versión Mandarín)",
+      "primary-type": "Single",
+      "secondary-types": [
+       "Remix"
+      ],
+      "secondary-type-ids": [
+       "0c60f497-ff81-3818-befd-abfc84a4858b"
+      ]
+     },
+     "date": "2018-01-26",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2018-01-26",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 1,
+     "media": [
+      {
+       "id": "0e6380ca-baad-3484-b4a3-93b191329c75",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "71d4cf78-2891-4d8d-b882-9ccb2f225572",
+         "number": "1",
+         "title": "Despacito (Mandarin version)",
+         "length": 228000
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "c2fec75b-24e1-46d3-8c94-adc837d01923",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "4279e330-64b3-3284-aec2-b88bf294a399",
+     "count": 1,
+     "title": "Despacito (Mandarin version)",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "joinphrase": " feat. ",
+       "name": "Luis Fonsi",
+       "artist": {
+        "id": "d68fda90-ab8d-4799-be56-317ba4ae700f",
+        "name": "Luis Fonsi",
+        "sort-name": "Fonsi, Luis"
+       }
+      },
+      {
+       "name": "JJ Lin",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "331764c7-08e2-4dbc-bd92-737cce647df7",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "Despacito (versión Mandarín)",
+      "primary-type": "Single",
+      "secondary-types": [
+       "Remix"
+      ],
+      "secondary-type-ids": [
+       "0c60f497-ff81-3818-befd-abfc84a4858b"
+      ]
+     },
+     "date": "2018-01-26",
+     "country": "CH",
+     "release-events": [
+      {
+       "date": "2018-01-26",
+       "area": {
+        "id": "1333ff06-8e3d-3c8e-9f3a-13a2a38b41df",
+        "name": "Switzerland",
+        "sort-name": "Switzerland",
+        "iso-3166-1-codes": [
+         "CH"
+        ]
+       }
+      }
+     ],
+     "track-count": 1,
+     "media": [
+      {
+       "id": "304736cf-829b-3b0e-9d31-b615cb461a03",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "4fdf097d-1238-4f55-a61e-eabc8f95d60a",
+         "number": "1",
+         "title": "Despacito (Mandarin version)",
+         "length": 228933
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "USUM71713833"
+   ]
+  },
+  {
+   "id": "936e3df6-8d50-4e01-8a23-8b4251970117",
+   "score": 66,
+   "artist-credit-id": "24cd8db0-077b-48fa-9738-25a6b3d31c61",
+   "title": "The Show (Steve Aoki & Lucas & Steve remix)",
+   "length": 168000,
+   "video": null,
+   "artist-credit": [
+    {
+     "joinphrase": " & ",
+     "name": "Steve Aoki",
+     "artist": {
+      "id": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+      "name": "Steve Aoki",
+      "sort-name": "Aoki, Steve",
+      "aliases": [
+       {
+        "sort-name": "Aoki, Steven Hiroyuki",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Steven Hiroyuki Aoki",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "スティーヴン・ヒロユキ・アオキ",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "スティーヴン・ヒロユキ・アオキ",
+        "locale": "ja",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "name": "JJ Lin",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2024-01-12",
+   "releases": [
+    {
+     "id": "eda1b3f8-b43d-458f-8b3e-3f2aa249efbe",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "24cd8db0-077b-48fa-9738-25a6b3d31c61",
+     "count": 1,
+     "title": "The Show (Steve Aoki & Lucas & Steve remix)",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "joinphrase": " & ",
+       "name": "Steve Aoki",
+       "artist": {
+        "id": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+        "name": "Steve Aoki",
+        "sort-name": "Aoki, Steve"
+       }
+      },
+      {
+       "name": "JJ Lin",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "c050e313-681c-42ba-b89a-6968273d60ec",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "The Show (Steve Aoki & Lucas & Steve remix)",
+      "primary-type": "Single",
+      "secondary-types": [
+       "Remix"
+      ],
+      "secondary-type-ids": [
+       "0c60f497-ff81-3818-befd-abfc84a4858b"
+      ]
+     },
+     "date": "2024-01-12",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2024-01-12",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 1,
+     "media": [
+      {
+       "id": "b42302d0-c799-46a6-a8a9-c8a9161c0bc8",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "c1ce552a-857a-48b1-a386-4d523600a257",
+         "number": "1",
+         "title": "The Show (Steve Aoki & Lucas & Steve remix)",
+         "length": 168000
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7f3ca700-f3db-4fa4-bc80-478d392c6246",
+   "score": 59,
+   "artist-credit-id": "94696964-845b-3887-9192-1ad7c4a9cdfe",
+   "title": "Checkmate (R3HAB Remix)",
+   "length": 153000,
+   "video": null,
+   "artist-credit": [
+    {
+     "joinphrase": " With ",
+     "name": "Jung Yong Hwa",
+     "artist": {
+      "id": "daa21d16-172a-47e0-b9f8-133d83c747e7",
+      "name": "정용화",
+      "sort-name": "Jung, Yong Hwa",
+      "aliases": [
+       {
+        "sort-name": "Jung Yong Hwa",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jung Yong Hwa",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jung, Yong Hwa",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "정용화",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jung, Yong Hwa",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "チョン・ヨンファ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "name": "JJ Lin",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2021-04-16",
+   "releases": [
+    {
+     "id": "f112de98-647f-4422-9de7-0891917f71d7",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e4e18c49-ef77-35f5-8161-8dfa5dbcc9d2",
+     "count": 1,
+     "title": "Checkmate (R3HAB Remix)",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "정용화",
+       "artist": {
+        "id": "daa21d16-172a-47e0-b9f8-133d83c747e7",
+        "name": "정용화",
+        "sort-name": "Jung, Yong Hwa"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "c12fc8e4-63b7-469c-8efc-f3f4756f1e80",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "Checkmate (R3HAB Remix)",
+      "primary-type": "Single",
+      "secondary-types": [
+       "Remix"
+      ],
+      "secondary-type-ids": [
+       "0c60f497-ff81-3818-befd-abfc84a4858b"
+      ]
+     },
+     "date": "2021-04-16",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2021-04-16",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 1,
+     "media": [
+      {
+       "id": "38af4ea4-b4ab-385b-90bd-d0f6af2f27d1",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "8c0ce746-1967-460c-9c5b-d282555dd17d",
+         "number": "1",
+         "title": "Checkmate (R3HAB Remix)",
+         "length": 153000
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "697785e8-53b2-4e30-aeca-3fd5cb178054",
+   "score": 54,
+   "artist-credit-id": "1e0dd53c-989c-4918-bb2a-d818337dd78c",
+   "title": "丹宁执着",
+   "length": 254000,
+   "video": null,
+   "artist-credit": [
+    {
+     "joinphrase": " & ",
+     "name": "JJ Lin",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "name": "消除聯萌",
+     "artist": {
+      "id": "244f061e-256d-4eb4-b160-94efb755ea62",
+      "name": "消除聯萌",
+      "sort-name": "MOE",
+      "aliases": [
+       {
+        "sort-name": "消除联萌",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "消除联萌",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "消除联萌",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "消除联萌",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2017-11-25",
+   "releases": [
+    {
+     "id": "9836f302-dd4a-4025-9912-1a3b7357d766",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "Message In A Bottle",
+     "status": "Official",
+     "disambiguation": "Digital download",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1c040b01-6e4b-41d3-9a0a-b2ae745f0887",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "偉大的渺小",
+      "primary-type": "Album"
+     },
+     "date": "2017-12-29",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2017-12-29",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "41f2c468-aec9-46d9-9e92-c65ab06d321f",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "91e8326e-67b2-4443-9011-c1e64f1270a4",
+         "number": "8",
+         "title": "Own the Day",
+         "length": 254000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 7
+      }
+     ]
+    },
+    {
+     "id": "19725867-6c7f-412a-aa5f-672d73d982a5",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "ffe2a40e-80f4-30bc-9571-88e47db92dad",
+     "count": 1,
+     "title": "伟大的渺小",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊杰",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1c040b01-6e4b-41d3-9a0a-b2ae745f0887",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "偉大的渺小",
+      "primary-type": "Album"
+     },
+     "date": "2017-12-28",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2017-12-28",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "b6a3f92a-d4eb-4c5a-923e-4eb3d4df4a17",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "f065f924-6833-466a-b83b-3596cdca53c8",
+         "number": "8",
+         "title": "丹宁执着",
+         "length": 254000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 7
+      }
+     ]
+    },
+    {
+     "id": "ddcae68e-777f-4326-a6a2-531d17b8a6bc",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "偉大的渺小",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1c040b01-6e4b-41d3-9a0a-b2ae745f0887",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "偉大的渺小",
+      "primary-type": "Album"
+     },
+     "date": "2017-12-29",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2017-12-29",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "6193dcbe-ffa8-3e7a-815e-dcc77956f87f",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "c60ca976-e521-487b-94b5-db11051a442b",
+         "number": "8",
+         "title": "丹寧執著",
+         "length": 254000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 7
+      }
+     ]
+    },
+    {
+     "id": "cc59dec9-7215-4ce1-84c2-cadb01742467",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "abeafc40-4e97-333a-9fb4-aed76e91138f",
+     "count": 1,
+     "title": "偉大的渺小",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "林俊傑",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1c040b01-6e4b-41d3-9a0a-b2ae745f0887",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "偉大的渺小",
+      "primary-type": "Album"
+     },
+     "date": "2017-11-25",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2017-11-25",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "7ece27c5-3605-3e9c-bf99-b76e14de68b1",
+       "position": 1,
+       "track": [
+        {
+         "id": "bbdc5bd9-6200-4efd-9076-7eea4d01da31",
+         "number": "8",
+         "title": "丹寧執著",
+         "length": 254000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9e2d3ca-e508-4c8c-9c19-d2963cc41d76",
+   "score": 10,
+   "artist-credit-id": "d37e4daa-9125-3b16-9713-30a513f4053e",
+   "title": "Our Singapore (NDP 2019 theme song)",
+   "length": 240419,
+   "video": null,
+   "artist-credit": [
+    {
+     "joinphrase": ", ",
+     "name": "Stefanie Sun",
+     "artist": {
+      "id": "ff0ecbbe-34b0-49c7-a36d-81a47700ac13",
+      "name": "孙燕姿",
+      "sort-name": "Sun, Stefanie",
+      "disambiguation": "Singaporean singer-songwriter",
+      "aliases": [
+       {
+        "sort-name": "孫燕姿",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "孫燕姿",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "孙燕姿",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "孙燕姿",
+        "locale": "zh_Hans_CN",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Sun, Stefanie",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "孙燕姿",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ËïÑà×Ë",
+        "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+        "name": "ËïÑà×Ë",
+        "locale": null,
+        "type": "Search hint",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "スン・イェンツー",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "スン・イェンツー",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Sun, Stefanie",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Stefanie Sun",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Stef Sun",
+        "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+        "name": "Stef Sun",
+        "locale": null,
+        "type": "Search hint",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Stephanie Sun",
+        "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+        "name": "Stephanie Sun",
+        "locale": null,
+        "type": "Search hint",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Yan-Zi",
+        "name": "Yan-Zi",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "¥¼§¹¦¨",
+        "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+        "name": "¥¼§¹¦¨",
+        "locale": null,
+        "type": "Search hint",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Yanzi",
+        "name": "Yanzi",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Sun Yan Zi",
+        "name": "Sun Yan Zi",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Sun Yan-Zi",
+        "name": "Sun Yan-Zi",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "®]¿P«º",
+        "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+        "name": "®]¿P«º",
+        "locale": null,
+        "type": "Search hint",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "孙燕姿",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "孙燕姿",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "JJ Lin",
+     "artist": {
+      "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+      "name": "林俊傑",
+      "sort-name": "Lin, JJ",
+      "aliases": [
+       {
+        "sort-name": "Lin, Jun Jie",
+        "name": "Jun Jie Lin",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊杰",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "林俊杰",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Junjie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊杰",
+        "locale": "zh_Hans",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "林俊傑",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "林俊傑",
+        "locale": "zh_Hant",
+        "type": "Legal name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lim, Wayne",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Wayne Lim",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun-jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun-jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, Jun Jie",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Lin Jun Jie",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lin, JJ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "JJ Lin",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "リン・ジュンジエ",
+        "name": "リン・ジュンジエ",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Aisyah Aziz",
+     "artist": {
+      "id": "31275c42-14fe-4c8e-a656-ccce959a8d67",
+      "name": "Aisyah Aziz",
+      "sort-name": "Aisyah Aziz"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "The Sam Willows",
+     "artist": {
+      "id": "418a1116-8fde-4759-8a04-19d3a953ab71",
+      "name": "The Sam Willows",
+      "sort-name": "Sam Willows, The",
+      "disambiguation": "Singaporean indie pop band"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Taufik Batisah",
+     "artist": {
+      "id": "1409f092-3b28-4862-94d4-fa651e6d5dff",
+      "name": "Taufik Batisah",
+      "sort-name": "Taufik Batisah"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Shabir",
+     "artist": {
+      "id": "873ea31f-910c-4f88-ba86-f8e489aa35a3",
+      "name": "Shabir",
+      "sort-name": "Shabir",
+      "disambiguation": "Singaporean composer",
+      "aliases": [
+       {
+        "sort-name": "Sulthan, Shabir",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Shabir Sulthan",
+        "locale": null,
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Kit Chan",
+     "artist": {
+      "id": "fe50b533-fb75-4eec-9392-38efbd032c0f",
+      "name": "陳潔儀",
+      "sort-name": "Chan, Kit",
+      "disambiguation": "Singaporean singer",
+      "aliases": [
+       {
+        "sort-name": "Chén, Jiéyí",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "陳潔儀",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chén, Jiéyí",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "陈洁仪",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chan, Kit",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Kit Chan",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Dick Lee",
+     "artist": {
+      "id": "0648647d-36de-4ad6-a37e-cc820895ef5b",
+      "name": "Dick Lee",
+      "sort-name": "Lee, Dick",
+      "disambiguation": "Singaporean pop singer",
+      "aliases": [
+       {
+        "sort-name": "Lee, Dick",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ディック・リー",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lǐ Bǐngwén",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "李炳文",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lee, Peng Boon, Richard",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Richard Lee Peng Boon",
+        "locale": "en",
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Lǐ Díwén",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "李迪文",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Brian Richmond",
+     "artist": {
+      "id": "9d6e65a1-ada0-4e86-a05c-89f45823c2a3",
+      "name": "Brian Richmond",
+      "sort-name": "Richmond, Brian"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Pan Xiu Qiong",
+     "artist": {
+      "id": "5b2b4dc3-ab3d-4667-94ef-3883e81b0f89",
+      "name": "潘秀瓊",
+      "sort-name": "Poon, Sow Keng",
+      "aliases": [
+       {
+        "sort-name": "Pan Xiu Qiong",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Pan Xiu Qiong",
+        "locale": null,
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Sow Keng Poon",
+        "name": "Sow Keng Poon",
+        "locale": null,
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Rahimah Rahim",
+     "artist": {
+      "id": "62d0e330-2f19-4cfb-914d-f051a6ef2f54",
+      "name": "Rahimah Rahim",
+      "sort-name": "Rahimah Rahim"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Louis Soliano",
+     "artist": {
+      "id": "9da2bc05-25c8-47e9-8e1a-9635d52a0b6a",
+      "name": "Louis Soliano",
+      "sort-name": "Soliano, Louis"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Jacintha Abisheganaden",
+     "artist": {
+      "id": "629cb55e-9e5f-40d1-8fa9-97675ce9b253",
+      "name": "Jacintha",
+      "sort-name": "Jacintha",
+      "disambiguation": "Singaporean jazz singer",
+      "aliases": [
+       {
+        "sort-name": "Abisheganaden, Jacintha",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Jacintha Abisheganaden",
+        "locale": null,
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Ramli Sarip",
+     "artist": {
+      "id": "cd868856-031d-4d0b-9dc6-27589319db5c",
+      "name": "Ramli Sarip",
+      "sort-name": "Ramli Sarip",
+      "aliases": [
+       {
+        "sort-name": "Ramli bin Sarip",
+        "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+        "name": "Ramli bin Sarip",
+        "locale": null,
+        "type": "Legal name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Sheikh Haikel",
+     "artist": {
+      "id": "7d16f8c8-729f-4f1b-a47c-ee98d3463fc5",
+      "name": "Sheikh Haikel",
+      "sort-name": "Sheikh Haikel"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "The Lion City Boy",
+     "artist": {
+      "id": "cee52e8d-817d-4241-b6e3-8184b5149696",
+      "name": "The Lion City Boy",
+      "sort-name": "Lion City Boy, The"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Yung Raja",
+     "artist": {
+      "id": "ceb05e59-e210-4a85-b258-a4e84b35f549",
+      "name": "Yung Raja",
+      "sort-name": "Raja, Yung"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Fariz Jabba",
+     "artist": {
+      "id": "20ed0663-bb37-43bc-87e3-dfad232cf67b",
+      "name": "Fariz Jabba",
+      "sort-name": "Jabba, Fariz"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Wheelsmith",
+     "artist": {
+      "id": "b43608d2-a932-469c-b142-97197a557547",
+      "name": "Wheelsmith",
+      "sort-name": "Wheelsmith"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Syah Riszuan",
+     "artist": {
+      "id": "1f35b647-aef6-451f-9591-821dc19c62a8",
+      "name": "Syah Riszuan",
+      "sort-name": "Riszuan, Syah"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Nurjannah Qurratul’ Farhaien",
+     "artist": {
+      "id": "0cd0b7ee-e8f4-43bd-834c-105c98bb977e",
+      "name": "Nurjannah Qurratul’ Farhaien",
+      "sort-name": "Nurjannah Qurratul’ Farhaien"
+     }
+    },
+    {
+     "joinphrase": ", ",
+     "name": "Caitlin Tan",
+     "artist": {
+      "id": "cfe66b2b-ef80-4230-b465-7dad577a5ff8",
+      "name": "Caitlin Tan",
+      "sort-name": "Tan, Caitlin"
+     }
+    },
+    {
+     "joinphrase": " & ",
+     "name": "Heema Izzati Zainudin",
+     "artist": {
+      "id": "8d2b17dd-1915-4f48-9d5c-3a6ff1efaf73",
+      "name": "Heema Izzati Zainudin",
+      "sort-name": "Heema Izzati Zainudin"
+     }
+    },
+    {
+     "name": "Jordin Tan",
+     "artist": {
+      "id": "e4357413-03d2-48ff-bba8-c36d893e55ef",
+      "name": "Jordin Tan",
+      "sort-name": "Tan, Jordin"
+     }
+    }
+   ],
+   "first-release-date": "2019-05-22",
+   "releases": [
+    {
+     "id": "b8f7bce1-3ca4-48bd-8d2e-137eb6e01bdf",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "d37e4daa-9125-3b16-9713-30a513f4053e",
+     "count": 1,
+     "title": "Our Singapore 2019",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "joinphrase": ", ",
+       "name": "Stefanie Sun",
+       "artist": {
+        "id": "ff0ecbbe-34b0-49c7-a36d-81a47700ac13",
+        "name": "孙燕姿",
+        "sort-name": "Sun, Stefanie",
+        "disambiguation": "Singaporean singer-songwriter"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "JJ Lin",
+       "artist": {
+        "id": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+        "name": "林俊傑",
+        "sort-name": "Lin, JJ"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Aisyah Aziz",
+       "artist": {
+        "id": "31275c42-14fe-4c8e-a656-ccce959a8d67",
+        "name": "Aisyah Aziz",
+        "sort-name": "Aisyah Aziz"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "The Sam Willows",
+       "artist": {
+        "id": "418a1116-8fde-4759-8a04-19d3a953ab71",
+        "name": "The Sam Willows",
+        "sort-name": "Sam Willows, The",
+        "disambiguation": "Singaporean indie pop band"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Taufik Batisah",
+       "artist": {
+        "id": "1409f092-3b28-4862-94d4-fa651e6d5dff",
+        "name": "Taufik Batisah",
+        "sort-name": "Taufik Batisah"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Shabir",
+       "artist": {
+        "id": "873ea31f-910c-4f88-ba86-f8e489aa35a3",
+        "name": "Shabir",
+        "sort-name": "Shabir",
+        "disambiguation": "Singaporean composer"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Kit Chan",
+       "artist": {
+        "id": "fe50b533-fb75-4eec-9392-38efbd032c0f",
+        "name": "陳潔儀",
+        "sort-name": "Chan, Kit",
+        "disambiguation": "Singaporean singer"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Dick Lee",
+       "artist": {
+        "id": "0648647d-36de-4ad6-a37e-cc820895ef5b",
+        "name": "Dick Lee",
+        "sort-name": "Lee, Dick",
+        "disambiguation": "Singaporean pop singer"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Brian Richmond",
+       "artist": {
+        "id": "9d6e65a1-ada0-4e86-a05c-89f45823c2a3",
+        "name": "Brian Richmond",
+        "sort-name": "Richmond, Brian"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Pan Xiu Qiong",
+       "artist": {
+        "id": "5b2b4dc3-ab3d-4667-94ef-3883e81b0f89",
+        "name": "潘秀瓊",
+        "sort-name": "Poon, Sow Keng"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Rahimah Rahim",
+       "artist": {
+        "id": "62d0e330-2f19-4cfb-914d-f051a6ef2f54",
+        "name": "Rahimah Rahim",
+        "sort-name": "Rahimah Rahim"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Louis Soliano",
+       "artist": {
+        "id": "9da2bc05-25c8-47e9-8e1a-9635d52a0b6a",
+        "name": "Louis Soliano",
+        "sort-name": "Soliano, Louis"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Jacintha Abisheganaden",
+       "artist": {
+        "id": "629cb55e-9e5f-40d1-8fa9-97675ce9b253",
+        "name": "Jacintha",
+        "sort-name": "Jacintha",
+        "disambiguation": "Singaporean jazz singer"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Ramli Sarip",
+       "artist": {
+        "id": "cd868856-031d-4d0b-9dc6-27589319db5c",
+        "name": "Ramli Sarip",
+        "sort-name": "Ramli Sarip"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Sheikh Haikel",
+       "artist": {
+        "id": "7d16f8c8-729f-4f1b-a47c-ee98d3463fc5",
+        "name": "Sheikh Haikel",
+        "sort-name": "Sheikh Haikel"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "The Lion City Boy",
+       "artist": {
+        "id": "cee52e8d-817d-4241-b6e3-8184b5149696",
+        "name": "The Lion City Boy",
+        "sort-name": "Lion City Boy, The"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Yung Raja",
+       "artist": {
+        "id": "ceb05e59-e210-4a85-b258-a4e84b35f549",
+        "name": "Yung Raja",
+        "sort-name": "Raja, Yung"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Fariz Jabba",
+       "artist": {
+        "id": "20ed0663-bb37-43bc-87e3-dfad232cf67b",
+        "name": "Fariz Jabba",
+        "sort-name": "Jabba, Fariz"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Wheelsmith",
+       "artist": {
+        "id": "b43608d2-a932-469c-b142-97197a557547",
+        "name": "Wheelsmith",
+        "sort-name": "Wheelsmith"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Syah Riszuan",
+       "artist": {
+        "id": "1f35b647-aef6-451f-9591-821dc19c62a8",
+        "name": "Syah Riszuan",
+        "sort-name": "Riszuan, Syah"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Nurjannah Qurratul’ Farhaien",
+       "artist": {
+        "id": "0cd0b7ee-e8f4-43bd-834c-105c98bb977e",
+        "name": "Nurjannah Qurratul’ Farhaien",
+        "sort-name": "Nurjannah Qurratul’ Farhaien"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Caitlin Tan",
+       "artist": {
+        "id": "cfe66b2b-ef80-4230-b465-7dad577a5ff8",
+        "name": "Caitlin Tan",
+        "sort-name": "Tan, Caitlin"
+       }
+      },
+      {
+       "joinphrase": " & ",
+       "name": "Heema Izzati Zainudin",
+       "artist": {
+        "id": "8d2b17dd-1915-4f48-9d5c-3a6ff1efaf73",
+        "name": "Heema Izzati Zainudin",
+        "sort-name": "Heema Izzati Zainudin"
+       }
+      },
+      {
+       "name": "Jordin Tan",
+       "artist": {
+        "id": "e4357413-03d2-48ff-bba8-c36d893e55ef",
+        "name": "Jordin Tan",
+        "sort-name": "Tan, Jordin"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "1742269c-e5e9-4558-867d-fbc23ce9ba48",
+      "type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "title": "Our Singapore 2019",
+      "primary-type": "Single"
+     },
+     "date": "2019-05-22",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2019-05-22",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 1,
+     "media": [
+      {
+       "id": "6198b609-e5df-30b1-8438-d5a1c47229db",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "543b3f48-f532-4201-a5df-74ba6c227ced",
+         "number": "1",
+         "title": "Our Singapore (NDP 2019 theme song)",
+         "length": 240419
+        }
+       ],
+       "track-count": 1,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

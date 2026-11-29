@@ -1,0 +1,2317 @@
+{
+ "created": "2026-11-29T11:38:44.750Z",
+ "count": 27,
+ "offset": 0,
+ "recordings": [
+  {
+   "id": "23ea8b67-f84a-4e10-ba43-1741b7f2218a",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "東風破",
+   "length": 322986,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "d491065f-142e-3170-96ec-75e6536b1ae3",
+       "position": 2,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "239bf00b-58d7-4360-8157-e2046d5ff79e",
+         "number": "8",
+         "title": "東風破",
+         "length": 322986
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 7
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001826"
+   ]
+  },
+  {
+   "id": "495b7532-a80b-46a5-a1f3-aaabaff3774d",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "Magician",
+   "length": 193000,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "b8b0b2a6-1e26-3736-a2f5-d1d1ec8ab9b0",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "a70cd161-a8f6-4731-896f-ec9bb9b21473",
+         "number": "8",
+         "title": "Magician",
+         "length": 193000
+        }
+       ],
+       "track-count": 15,
+       "track-offset": 7
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001809"
+   ]
+  },
+  {
+   "id": "76fa5e3c-3dd9-416c-a241-9019ac80c664",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "Tornado",
+   "length": 249000,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "b8b0b2a6-1e26-3736-a2f5-d1d1ec8ab9b0",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "d5e1ddad-1ac3-4a78-85b0-e70073a9303e",
+         "number": "14",
+         "title": "Tornado",
+         "length": 249000
+        }
+       ],
+       "track-count": 15,
+       "track-offset": 13
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001815"
+   ]
+  },
+  {
+   "id": "224f3e25-b365-4f7b-a769-8e46f449adee",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "Free Tutorial Video",
+   "length": 299053,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "d491065f-142e-3170-96ec-75e6536b1ae3",
+       "position": 2,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "82a36ce1-00ab-4474-a4b5-1ae4a7a43f95",
+         "number": "1",
+         "title": "Free Tutorial Video",
+         "length": 299053
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 0
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001817"
+   ]
+  },
+  {
+   "id": "291b3514-4df4-414c-ade6-63cffa074fd0",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "Hip-Hop Flight Attendant",
+   "length": 173000,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "b8b0b2a6-1e26-3736-a2f5-d1d1ec8ab9b0",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "65610422-01c8-42d7-8373-b3fe94a4902e",
+         "number": "6",
+         "title": "Hip-Hop Flight Attendant",
+         "length": 173000
+        }
+       ],
+       "track-count": 15,
+       "track-offset": 5
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001807"
+   ]
+  },
+  {
+   "id": "102eed63-9bb8-41ee-91dd-7cfcee64c26c",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "The Era",
+   "length": 191000,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "b8b0b2a6-1e26-3736-a2f5-d1d1ec8ab9b0",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "c6cb5ef4-4170-4738-9698-0b909e11beee",
+         "number": "2",
+         "title": "The Era",
+         "length": 191000
+        }
+       ],
+       "track-count": 15,
+       "track-offset": 1
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001803"
+   ]
+  },
+  {
+   "id": "0ef0426d-9b11-460f-983a-1d0637b25443",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "Dragon Rider",
+   "length": 237000,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "b8b0b2a6-1e26-3736-a2f5-d1d1ec8ab9b0",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "c194fb43-0d9e-4692-ab89-3e24b8ccfe97",
+         "number": "1",
+         "title": "Dragon Rider",
+         "length": 237000
+        }
+       ],
+       "track-count": 15,
+       "track-offset": 0
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001802"
+   ]
+  },
+  {
+   "id": "9b6be1bd-8a1f-4026-9639-a62151c2c603",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "Dad, I'm Home / Who Knows What’s on My Mind",
+   "length": 150906,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "d491065f-142e-3170-96ec-75e6536b1ae3",
+       "position": 2,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "45a5f58e-c78a-4b89-8c82-58b039f8a8d7",
+         "number": "3",
+         "title": "Dad, I'm Home / Who Knows What’s on My Mind",
+         "length": 150906
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 2
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001819"
+   ]
+  },
+  {
+   "id": "60840b08-4db8-46b3-98c0-5a8dfb3bc2f1",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "Sunshine Nerd",
+   "length": 251000,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "b8b0b2a6-1e26-3736-a2f5-d1d1ec8ab9b0",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "760eec1b-ea8b-404f-8a2f-44fbfbb6f5d0",
+         "number": "13",
+         "title": "Sunshine Nerd",
+         "length": 251000
+        }
+       ],
+       "track-count": 15,
+       "track-offset": 12
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001814"
+   ]
+  },
+  {
+   "id": "8d75cf8b-9a8f-4373-b7cf-5abddcdafc2c",
+   "score": 100,
+   "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+   "title": "I Find It Hard to Say",
+   "length": 283920,
+   "disambiguation": "live, 2010-06 Taipei Arena",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "Jay Chou",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01",
+   "releases": [
+    {
+     "id": "e4bfa89d-3fb4-4aaf-9586-d56218c711a3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 2,
+     "title": "The Era 2010 World Tour",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01",
+     "country": "XW",
+     "release-events": [
+      {
+       "date": "2011-01",
+       "area": {
+        "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+        "name": "[Worldwide]",
+        "sort-name": "[Worldwide]",
+        "iso-3166-1-codes": [
+         "XW"
+        ]
+       }
+      }
+     ],
+     "track-count": 24,
+     "media": [
+      {
+       "id": "d491065f-142e-3170-96ec-75e6536b1ae3",
+       "position": 2,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "34ff6983-4b9c-4e80-afab-402af9c08f44",
+         "number": "7",
+         "title": "I Find It Hard to Say",
+         "length": 283920
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 6
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001824"
+   ]
+  }
+ ]
+}

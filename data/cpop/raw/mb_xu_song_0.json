@@ -1,0 +1,1223 @@
+{
+ "created": "2026-11-29T11:34:53.049Z",
+ "count": 192,
+ "offset": 0,
+ "recordings": [
+  {
+   "id": "2b414070-9353-4188-b160-711c988df7a2",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "亲情式的爱情",
+   "length": 284000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2012-07-11",
+   "releases": [
+    {
+     "id": "5e0a8204-f510-48b3-a4e9-0ad6b53ee6a6",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "梦游计",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "0077bfe6-c874-45da-b420-f68a278a1d9b",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "梦游计",
+      "primary-type": "Album"
+     },
+     "date": "2012-07-11",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2012-07-11",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "6a39921b-4167-3f47-bdc8-18d1053904d0",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "83a7a3d9-ba91-42c1-ac81-8c2cb45c198f",
+         "number": "10",
+         "title": "亲情式的爱情",
+         "length": 284000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "da34ca46-1d28-4f1b-8b8e-185818b2e018",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "伴虎",
+   "length": 271000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2012-07-11",
+   "releases": [
+    {
+     "id": "5e0a8204-f510-48b3-a4e9-0ad6b53ee6a6",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "梦游计",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "0077bfe6-c874-45da-b420-f68a278a1d9b",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "梦游计",
+      "primary-type": "Album"
+     },
+     "date": "2012-07-11",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2012-07-11",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "6a39921b-4167-3f47-bdc8-18d1053904d0",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "cfac831f-36ae-40b5-b2d4-7a3c92d4979b",
+         "number": "4",
+         "title": "伴虎",
+         "length": 271000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "207e40dd-0862-42be-8f08-20e5f654c3cf",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "胡萝卜须",
+   "length": 231000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2012-07-11",
+   "releases": [
+    {
+     "id": "5e0a8204-f510-48b3-a4e9-0ad6b53ee6a6",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "梦游计",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "0077bfe6-c874-45da-b420-f68a278a1d9b",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "梦游计",
+      "primary-type": "Album"
+     },
+     "date": "2012-07-11",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2012-07-11",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "6a39921b-4167-3f47-bdc8-18d1053904d0",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "66f887b8-dc67-4c05-a8f2-60a00bc8645f",
+         "number": "1",
+         "title": "胡萝卜须",
+         "length": 231000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "339f2485-5721-4c22-8040-55c670997722",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "全球变冷",
+   "length": 252000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2012-07-11",
+   "releases": [
+    {
+     "id": "5e0a8204-f510-48b3-a4e9-0ad6b53ee6a6",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "梦游计",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "0077bfe6-c874-45da-b420-f68a278a1d9b",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "梦游计",
+      "primary-type": "Album"
+     },
+     "date": "2012-07-11",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2012-07-11",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "6a39921b-4167-3f47-bdc8-18d1053904d0",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "152567c8-925f-4c3c-8301-35c93daadd93",
+         "number": "9",
+         "title": "全球变冷",
+         "length": 252000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cbf503f0-8d3e-40fc-ad7a-6756b2b3c8df",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "装糊涂",
+   "length": 252000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2012-07-11",
+   "releases": [
+    {
+     "id": "5e0a8204-f510-48b3-a4e9-0ad6b53ee6a6",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "梦游计",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "0077bfe6-c874-45da-b420-f68a278a1d9b",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "梦游计",
+      "primary-type": "Album"
+     },
+     "date": "2012-07-11",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2012-07-11",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "6a39921b-4167-3f47-bdc8-18d1053904d0",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "d9ea22d4-f6a0-49c1-a453-e7bbf5fae391",
+         "number": "6",
+         "title": "装糊涂",
+         "length": 252000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c804da8f-d9a8-4ac7-98e8-611ed8bb23f4",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "七夕",
+   "length": 233000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2014-08-23",
+   "releases": [
+    {
+     "id": "91f733e2-8297-4ded-83bb-7a7c0ac423ad",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "不如吃茶去",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "9d7e369b-0f2c-4dfe-8093-800dbd66c959",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "不如吃茶去",
+      "primary-type": "Album"
+     },
+     "date": "2014-08-25",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2014-08-25",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "99d1e584-225f-3e65-866a-0049a94c4c96",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "31f1eb6e-6887-4fbd-9b63-852c1cdfaa66",
+         "number": "3",
+         "title": "七夕",
+         "length": 233000
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 2
+      }
+     ]
+    },
+    {
+     "id": "d254cdbc-d04f-49cc-bae3-77aea2484c52",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "不如吃茶去",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "9d7e369b-0f2c-4dfe-8093-800dbd66c959",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "不如吃茶去",
+      "primary-type": "Album"
+     },
+     "date": "2014-08-23",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2014-08-23",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "d80b5755-b7aa-37ba-9ea3-6475fa1e2d7e",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "9203123a-103d-45ba-b118-5bb18652e82f",
+         "number": "3",
+         "title": "七夕",
+         "length": 233000
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d06b0b26-dda3-4a32-be59-778bbaab753a",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "等到烟火清凉",
+   "length": 181000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2014-08-23",
+   "releases": [
+    {
+     "id": "91f733e2-8297-4ded-83bb-7a7c0ac423ad",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "不如吃茶去",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "9d7e369b-0f2c-4dfe-8093-800dbd66c959",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "不如吃茶去",
+      "primary-type": "Album"
+     },
+     "date": "2014-08-25",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2014-08-25",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "99d1e584-225f-3e65-866a-0049a94c4c96",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "9db7d8b3-b403-4e22-b5ec-4d9ebcadbce2",
+         "number": "1",
+         "title": "等到烟火清凉",
+         "length": 181000
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "d254cdbc-d04f-49cc-bae3-77aea2484c52",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "不如吃茶去",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "9d7e369b-0f2c-4dfe-8093-800dbd66c959",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "不如吃茶去",
+      "primary-type": "Album"
+     },
+     "date": "2014-08-23",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2014-08-23",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "d80b5755-b7aa-37ba-9ea3-6475fa1e2d7e",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "8d32905e-1662-4a06-87cc-6ab59f7ab814",
+         "number": "1",
+         "title": "等到烟火清凉",
+         "length": 181000
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8ea20761-9514-41af-ab86-8a8a7b48d4b9",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "不煽情",
+   "length": 317000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009-01-02",
+   "releases": [
+    {
+     "id": "7a73cdec-fceb-4160-9cab-10e2b2fe5137",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "寻雾启示",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "5deb3b13-bbcf-447d-81c4-82e29ffe2021",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "寻雾启示",
+      "primary-type": "Album"
+     },
+     "date": "2009-01-02",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2009-01-02",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "99df7d47-9927-3f88-90c3-35cf55a71622",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "194376e7-9fb3-4932-84dc-68b2dcd9c502",
+         "number": "5",
+         "title": "不煽情",
+         "length": 317000
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e63cf92e-7a24-4f5b-81aa-eac134624ad9",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "星座书上",
+   "length": 238000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009-01-10",
+   "releases": [
+    {
+     "id": "9e239dc4-9458-4f13-8791-c7034a5cffaa",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "自定义",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "495429cd-a872-4b87-9a25-37560e4280cb",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "自定义",
+      "primary-type": "Album"
+     },
+     "date": "2009-01-10",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2009-01-10",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "83d7ba47-3587-3bed-8c30-2438bf58396e",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "4cfe0dd6-efc5-4b43-ba84-672d9b058e22",
+         "number": "9",
+         "title": "星座书上",
+         "length": 238000
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8d988d23-d061-40e8-b680-f3baf885d575",
+   "score": 100,
+   "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+   "title": "多余的解释",
+   "length": 277000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "许嵩",
+     "artist": {
+      "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+      "name": "许嵩",
+      "sort-name": "Xu, Song",
+      "aliases": [
+       {
+        "sort-name": "Xu, Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "许嵩",
+        "locale": "zh",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "許嵩",
+        "name": "許嵩",
+        "locale": "zh_Hant",
+        "type": null,
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Vae",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Vae",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2009-01-10",
+   "releases": [
+    {
+     "id": "9e239dc4-9458-4f13-8791-c7034a5cffaa",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "0c71355a-6e6e-391c-968b-08e7a3813f27",
+     "count": 1,
+     "title": "自定义",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "许嵩",
+       "artist": {
+        "id": "ca084e75-0f3e-4c05-9f4d-b2714a8c8bb5",
+        "name": "许嵩",
+        "sort-name": "Xu, Song"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "495429cd-a872-4b87-9a25-37560e4280cb",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "自定义",
+      "primary-type": "Album"
+     },
+     "date": "2009-01-10",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2009-01-10",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 9,
+     "media": [
+      {
+       "id": "83d7ba47-3587-3bed-8c30-2438bf58396e",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "44079951-bd80-47f5-8128-aa12ef203edd",
+         "number": "2",
+         "title": "多余的解释",
+         "length": 277000
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

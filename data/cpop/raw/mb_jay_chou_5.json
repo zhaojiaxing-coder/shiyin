@@ -1,0 +1,3903 @@
+{
+ "created": "2026-11-29T11:32:30.650Z",
+ "count": 880,
+ "offset": 50,
+ "recordings": [
+  {
+   "id": "808d0c28-8099-4cc9-b3b1-4089985168f3",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "百萬動畫",
+   "length": 206000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2005",
+   "releases": [
+    {
+     "id": "de3a8329-c810-4eff-ba06-90056b39da5a",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "2004無與倫比演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "dc977ef5-1678-3ed4-bfeb-baf3b2dee17b",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2004無與倫比演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2005",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2005",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 33,
+     "media": [
+      {
+       "id": "ed180cfd-b27f-3a8a-aa2c-353ffa5714eb",
+       "position": 1,
+       "format": "DVD",
+       "track": [
+        {
+         "id": "c47adfa1-5162-3750-b5f7-f48eceb2b117",
+         "number": "32",
+         "title": "百萬動畫",
+         "length": 206000
+        }
+       ],
+       "track-count": 33,
+       "track-offset": 31
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a79b8f95-ac6a-4757-9641-977cf4ef4c42",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "找自己",
+   "length": 219000,
+   "disambiguation": "live, 2002: The One",
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2002-10-25",
+   "releases": [
+    {
+     "id": "09f83143-55b7-4506-a16e-c8705bbb7023",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 3,
+     "title": "The One",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "eae7f8b6-b73b-3c39-98d2-4938168181cd",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "The One",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2002-10-25",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2002-10-25",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 30,
+     "media": [
+      {
+       "id": "60baad9b-5c7c-3381-87a5-78e3e01771fa",
+       "position": 2,
+       "format": "CD",
+       "track": [
+        {
+         "id": "738ec4ea-95bb-30d9-b61b-7aae89ae4a14",
+         "number": "1",
+         "title": "找自己",
+         "length": 219000
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "354f2750-5d7d-487e-a031-9bb4156ac014",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 3,
+     "title": "The One",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "eae7f8b6-b73b-3c39-98d2-4938168181cd",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "The One",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 30,
+     "media": [
+      {
+       "id": "fcc967c6-f6d8-3fc8-8eff-5cedcda5b668",
+       "position": 2,
+       "format": "CD",
+       "track": [
+        {
+         "id": "f184c2d8-8425-36d3-ba6b-88730ba573fd",
+         "number": "1",
+         "title": "找自己",
+         "length": 219000
+        }
+       ],
+       "track-count": 9,
+       "track-offset": 0
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK970204012"
+   ]
+  },
+  {
+   "id": "56a8c33b-ce8b-448a-9c63-7d03ab2cea4e",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "超人不會飛",
+   "length": 299800,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2010-05-18",
+   "releases": [
+    {
+     "id": "cc3da954-6619-4dac-b768-1e1280536c4d",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "29e4afb5-2336-301a-a301-dd6182247843",
+     "count": 2,
+     "title": "金曲100：第22屆流行音樂金曲獎得獎專輯",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "群星",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "6de231fc-47ff-44d4-93b9-9d12f051b217",
+      "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "金曲100：第22屆流行音樂金曲獎得獎專輯",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Compilation"
+      ],
+      "secondary-type-ids": [
+       "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+      ]
+     },
+     "date": "2011-09-25",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-09-25",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 21,
+     "media": [
+      {
+       "id": "e73f4f24-e588-49d3-ba93-bc2ce0bd4192",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "f4e8619d-15ca-45c2-a234-16cb6a18f1a1",
+         "number": "2",
+         "title": "超人不會飛",
+         "length": 300000
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 1
+      }
+     ]
+    },
+    {
+     "id": "bb939631-4e40-4c0f-a991-80d4a8604bda",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "跨時代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2020-11-06",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2020-11-06",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "dad166ec-c57a-4c4a-b404-0e487d7d81d8",
+       "position": 1,
+       "format": "12\" Vinyl",
+       "track": [
+        {
+         "id": "d57b9b6f-69b7-4e87-affb-da9c8e6975c7",
+         "number": "11",
+         "title": "超人不會飛",
+         "length": 300000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "04b4ab34-1d97-47fb-b4c7-7cc99c92c2b1",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "fb9bcf24-ba55-34d2-b9a6-f75a2dedaf48",
+     "count": 1,
+     "title": "跨时代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰伦",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2010-05-18",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2010-05-18",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "f149b1e9-13df-3d68-bd55-facec1131aba",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "5c78273f-50d4-3a49-86dd-d65a19a22069",
+         "number": "10",
+         "title": "超人不会飞",
+         "length": 300800
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "ca5ea15c-dd0c-48ea-991d-873056465ce0",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "跨時代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "track-count": 11,
+     "media": [
+      {
+       "id": "72e6f0cb-707c-41ba-8709-2f0d660de8b4",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "117b8275-f817-4f22-a5cf-e98fd154dfa5",
+         "number": "11",
+         "title": "超人不會飛",
+         "length": 299800
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "3bf689fb-dd71-390c-bcd4-9ff04f928be2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 2,
+     "title": "跨時代",
+     "status": "Official",
+     "disambiguation": "珍藏紙盒版",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2010-05-18",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2010-05-18",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "501104d6-00b2-3513-8f53-9209d3409149",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "1d99f117-be47-382f-9c1f-c1b74659d1ff",
+         "number": "11",
+         "title": "超人不會飛",
+         "length": 299800
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "c0b2c20e-5fe2-4cb4-9776-6900b297c0b4",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 1,
+     "title": "The Era",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "track-count": 11,
+     "media": [
+      {
+       "id": "6c58e7d8-65ed-46ac-9727-1efe7b3789c5",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "aa145393-f78d-4aa8-bae2-6fd6fac999e2",
+         "number": "11",
+         "title": "Superman Can't Fly",
+         "length": 299800
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "8cfe16c1-fbe2-413d-a30d-d39ce8850f6c",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "跨時代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2010-05-18",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2010-05-18",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "8d765555-9fb3-4ae5-9870-0148797eca47",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "7a0768a0-5051-44c0-8373-67b8492fb673",
+         "number": "11",
+         "title": "超人不會飛",
+         "length": 299800
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "eeb10f66-b5fd-478d-a669-1abb1b52823a",
+     "status-id": "41121bb9-3413-3818-8a9a-9742318349aa",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 1,
+     "title": "跨時代 The Era",
+     "status": "Pseudo-Release",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "track-count": 11,
+     "media": [
+      {
+       "id": "8b145443-5164-37e4-bc0c-204cd7a86a15",
+       "position": 1,
+       "track": [
+        {
+         "id": "2826c6cb-c35a-40dd-b69e-49fb7be422b5",
+         "number": "11",
+         "title": "超人不會飛 Superman Can't Fly",
+         "length": 299800
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "b5611d58-f110-443b-9f64-1ba0a955355c",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 2,
+     "title": "跨時代",
+     "status": "Official",
+     "disambiguation": "3D鐵盒版",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2010-05-18",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2010-05-18",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "19e761f7-9431-3bde-bd97-f691502ec6d0",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "1e3ed444-4b2b-3549-9fa8-d9b191498af5",
+         "number": "11",
+         "title": "超人不會飛",
+         "length": 299800
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "7ffca19b-b1f9-49aa-a001-0931340afb36",
+     "status-id": "41121bb9-3413-3818-8a9a-9742318349aa",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 1,
+     "title": "The Era",
+     "status": "Pseudo-Release",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "track-count": 11,
+     "media": [
+      {
+       "id": "63264046-0c31-316b-8ac5-c003729fb8c7",
+       "position": 1,
+       "track": [
+        {
+         "id": "60e0c0dd-d6f6-3d21-b659-0b10bf3bf8ed",
+         "number": "11",
+         "title": "Chao Ren Bu Hui Fei",
+         "length": 300000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "21022935-6037-475a-9cd0-dfca846fd9f3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 2,
+     "title": "跨時代",
+     "status": "Official",
+     "disambiguation": "初回生産限定盤",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2011-01-12",
+     "country": "JP",
+     "release-events": [
+      {
+       "date": "2011-01-12",
+       "area": {
+        "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+        "name": "Japan",
+        "sort-name": "Japan",
+        "iso-3166-1-codes": [
+         "JP"
+        ]
+       }
+      }
+     ],
+     "track-count": 14,
+     "media": [
+      {
+       "id": "cb703494-43fe-3773-aad3-45ec3b170697",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "b8c255ba-34a2-323d-bfa1-b8587b700020",
+         "number": "11",
+         "title": "Superman Can’t Fly / 超人不會飛"
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "da286ebf-42dd-44c6-b59c-d9a8a084a1d2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "跨時代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2011-01-12",
+     "country": "JP",
+     "release-events": [
+      {
+       "date": "2011-01-12",
+       "area": {
+        "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+        "name": "Japan",
+        "sort-name": "Japan",
+        "iso-3166-1-codes": [
+         "JP"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "b91254c8-daec-3a2a-b9cb-a120a8a8ffbb",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "d6dee275-4743-3b13-bd39-e2402c2b5dae",
+         "number": "11",
+         "title": "Superman Can’t Fly / 超人不會飛"
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001611"
+   ]
+  },
+  {
+   "id": "ddbe53f0-f01f-427b-a932-578a49d88b00",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "自導自演",
+   "length": 255333,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2010-05-18",
+   "releases": [
+    {
+     "id": "bb939631-4e40-4c0f-a991-80d4a8604bda",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "跨時代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2020-11-06",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2020-11-06",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "dad166ec-c57a-4c4a-b404-0e487d7d81d8",
+       "position": 1,
+       "format": "12\" Vinyl",
+       "track": [
+        {
+         "id": "29bb2810-3c33-4bda-9ee3-37009679b818",
+         "number": "10",
+         "title": "自導自演",
+         "length": 256000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "04b4ab34-1d97-47fb-b4c7-7cc99c92c2b1",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "fb9bcf24-ba55-34d2-b9a6-f75a2dedaf48",
+     "count": 1,
+     "title": "跨时代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰伦",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2010-05-18",
+     "country": "CN",
+     "release-events": [
+      {
+       "date": "2010-05-18",
+       "area": {
+        "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+        "name": "China",
+        "sort-name": "China",
+        "iso-3166-1-codes": [
+         "CN"
+        ]
+       }
+      }
+     ],
+     "track-count": 10,
+     "media": [
+      {
+       "id": "f149b1e9-13df-3d68-bd55-facec1131aba",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "75277c9f-bc5a-3deb-b30b-9f90b1d82100",
+         "number": "9",
+         "title": "自导自演",
+         "length": 255946
+        }
+       ],
+       "track-count": 10,
+       "track-offset": 8
+      }
+     ]
+    },
+    {
+     "id": "ca5ea15c-dd0c-48ea-991d-873056465ce0",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "跨時代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "track-count": 11,
+     "media": [
+      {
+       "id": "72e6f0cb-707c-41ba-8709-2f0d660de8b4",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "65747bfd-dc85-4ae3-b04a-cc7fc2a503e5",
+         "number": "10",
+         "title": "自導自演",
+         "length": 255333
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "3bf689fb-dd71-390c-bcd4-9ff04f928be2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 2,
+     "title": "跨時代",
+     "status": "Official",
+     "disambiguation": "珍藏紙盒版",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2010-05-18",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2010-05-18",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "501104d6-00b2-3513-8f53-9209d3409149",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "5a082f4b-ab88-3ab7-aa2c-5f3b57557691",
+         "number": "10",
+         "title": "自導自演",
+         "length": 255333
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "c0b2c20e-5fe2-4cb4-9776-6900b297c0b4",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 1,
+     "title": "The Era",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "track-count": 11,
+     "media": [
+      {
+       "id": "6c58e7d8-65ed-46ac-9727-1efe7b3789c5",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "9153ad09-3082-40e3-86d1-d642dc8f3d6e",
+         "number": "10",
+         "title": "Self-Directed Act",
+         "length": 255333
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "8cfe16c1-fbe2-413d-a30d-d39ce8850f6c",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "跨時代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2010-05-18",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2010-05-18",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "8d765555-9fb3-4ae5-9870-0148797eca47",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "69b7ab9a-4813-4f7a-acb6-1897f11ad167",
+         "number": "10",
+         "title": "自導自演",
+         "length": 255333
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "eeb10f66-b5fd-478d-a669-1abb1b52823a",
+     "status-id": "41121bb9-3413-3818-8a9a-9742318349aa",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 1,
+     "title": "跨時代 The Era",
+     "status": "Pseudo-Release",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "track-count": 11,
+     "media": [
+      {
+       "id": "8b145443-5164-37e4-bc0c-204cd7a86a15",
+       "position": 1,
+       "track": [
+        {
+         "id": "c3b9915a-8a8b-42d5-a466-6cee968ab966",
+         "number": "10",
+         "title": "自導自演 Self Directed & Acted",
+         "length": 255333
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "b5611d58-f110-443b-9f64-1ba0a955355c",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 2,
+     "title": "跨時代",
+     "status": "Official",
+     "disambiguation": "3D鐵盒版",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2010-05-18",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2010-05-18",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "19e761f7-9431-3bde-bd97-f691502ec6d0",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "1c70050b-c211-3023-aa72-8021c32ea44c",
+         "number": "10",
+         "title": "自導自演",
+         "length": 255333
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "7ffca19b-b1f9-49aa-a001-0931340afb36",
+     "status-id": "41121bb9-3413-3818-8a9a-9742318349aa",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 1,
+     "title": "The Era",
+     "status": "Pseudo-Release",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "track-count": 11,
+     "media": [
+      {
+       "id": "63264046-0c31-316b-8ac5-c003729fb8c7",
+       "position": 1,
+       "track": [
+        {
+         "id": "d8e65ffc-da16-3956-a219-57902dfbe578",
+         "number": "10",
+         "title": "Zi Dao Zi Yan",
+         "length": 253000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "21022935-6037-475a-9cd0-dfca846fd9f3",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 2,
+     "title": "跨時代",
+     "status": "Official",
+     "disambiguation": "初回生産限定盤",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2011-01-12",
+     "country": "JP",
+     "release-events": [
+      {
+       "date": "2011-01-12",
+       "area": {
+        "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+        "name": "Japan",
+        "sort-name": "Japan",
+        "iso-3166-1-codes": [
+         "JP"
+        ]
+       }
+      }
+     ],
+     "track-count": 14,
+     "media": [
+      {
+       "id": "cb703494-43fe-3773-aad3-45ec3b170697",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "1ee5b702-de76-3876-9fc7-13619eacc765",
+         "number": "10",
+         "title": "Self Directed / 自導自演"
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    },
+    {
+     "id": "da286ebf-42dd-44c6-b59c-d9a8a084a1d2",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "跨時代",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "跨時代",
+      "primary-type": "Album"
+     },
+     "date": "2011-01-12",
+     "country": "JP",
+     "release-events": [
+      {
+       "date": "2011-01-12",
+       "area": {
+        "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+        "name": "Japan",
+        "sort-name": "Japan",
+        "iso-3166-1-codes": [
+         "JP"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "b91254c8-daec-3a2a-b9cb-a120a8a8ffbb",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "6417305a-e6a9-38a3-8e08-1e93926972f0",
+         "number": "10",
+         "title": "Self Directed / 自導自演"
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 9
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK971001610"
+   ]
+  },
+  {
+   "id": "dd3e658b-73dd-4a27-9950-fd06acbc0e02",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "麥芽糖",
+   "length": 309000,
+   "disambiguation": "live video",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2008-01-30",
+   "releases": [
+    {
+     "id": "8948c731-2f11-4858-a837-4d032604c7cd",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 3,
+     "title": "2007世界巡迴演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d87401cf-ad76-3f2a-95dd-631e03b0e04b",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2007世界巡迴演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2008-01-30",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2008-01-30",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 46,
+     "media": [
+      {
+       "id": "7e650250-0816-32cc-a35a-cc5a6f188720",
+       "position": 1,
+       "format": "DVD",
+       "track": [
+        {
+         "id": "90c6f34e-d0d2-35cf-88ae-68a2d135765b",
+         "number": "11",
+         "title": "麥芽糖",
+         "length": 309000
+        }
+       ],
+       "track-count": 25,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "e48cb1b9-5f80-4763-9082-0589259cce06",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "2007世界巡迴演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d87401cf-ad76-3f2a-95dd-631e03b0e04b",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2007世界巡迴演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2008-01-30",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2008-01-30",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 25,
+     "media": [
+      {
+       "id": "38fe3c9e-4afc-35d9-a0a0-9232f7354233",
+       "position": 1,
+       "format": "DVD",
+       "track": [
+        {
+         "id": "e6a149ff-aff3-3a7f-9aef-66ac14c455ad",
+         "number": "11",
+         "title": "麥芽糖",
+         "length": 309000
+        }
+       ],
+       "track-count": 25,
+       "track-offset": 10
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK980801410"
+   ]
+  },
+  {
+   "id": "2768bc11-8be3-45c0-bf45-fb5917c9e4ac",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "威廉古堡",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01-25",
+   "releases": [
+    {
+     "id": "0600d3b9-f0f4-47c3-b957-34d6dba1e9bc",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 3,
+     "title": "2010超時代演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01-25",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-01-25",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 52,
+     "media": [
+      {
+       "id": "1e42fe03-c7de-38b2-a6c3-a007b69d3022",
+       "position": 1,
+       "format": "DVD-Video",
+       "track": [
+        {
+         "id": "1c9762f4-03eb-3134-aa2e-142a15ff28ef",
+         "number": "8",
+         "title": "威廉古堡"
+        }
+       ],
+       "track-count": 28,
+       "track-offset": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7ed24294-6b2b-405e-a950-cef458b41c59",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "超人VCR",
+   "video": true,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01-25",
+   "releases": [
+    {
+     "id": "0600d3b9-f0f4-47c3-b957-34d6dba1e9bc",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 3,
+     "title": "2010超時代演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01-25",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-01-25",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 52,
+     "media": [
+      {
+       "id": "1e42fe03-c7de-38b2-a6c3-a007b69d3022",
+       "position": 1,
+       "format": "DVD-Video",
+       "track": [
+        {
+         "id": "0df21a06-f42c-3546-8f35-77b34e04a784",
+         "number": "22",
+         "title": "超人VCR"
+        }
+       ],
+       "track-count": 28,
+       "track-offset": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "71f409e5-2351-4c1c-8371-209b9cfac9ac",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "威廉古堡",
+   "length": 230000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2011-01-25",
+   "releases": [
+    {
+     "id": "0600d3b9-f0f4-47c3-b957-34d6dba1e9bc",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 3,
+     "title": "2010超時代演唱會",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "d7762703-d3f9-48b7-97fc-58dcf5a7724a",
+      "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "2010超時代演唱會",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Live"
+      ],
+      "secondary-type-ids": [
+       "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+      ]
+     },
+     "date": "2011-01-25",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2011-01-25",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 52,
+     "media": [
+      {
+       "id": "c2ad45c9-9799-31da-8134-493f3a18be1b",
+       "position": 2,
+       "format": "CD",
+       "track": [
+        {
+         "id": "85313b64-89e0-388c-9643-9a6f657ab054",
+         "number": "7",
+         "title": "威廉古堡",
+         "length": 230000
+        }
+       ],
+       "track-count": 15,
+       "track-offset": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4cdc6ae5-8cc7-4660-b77d-f42bcf7a4074",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "路小雨",
+   "length": 99253,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2007-08-13",
+   "releases": [
+    {
+     "id": "53e6d524-b3bd-4662-8678-3ee72964ca1e",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "29e4afb5-2336-301a-a301-dd6182247843",
+     "count": 1,
+     "title": "不能説的‧秘密",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "群星",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "b8b7446d-3a4a-341e-86d6-313ca45cbb86",
+      "type-id": "22a628ad-c082-3c4f-b1b6-d41665107b88",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "《不能說的秘密》電影原聲帶",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Soundtrack"
+      ],
+      "secondary-type-ids": [
+       "22a628ad-c082-3c4f-b1b6-d41665107b88"
+      ]
+     },
+     "date": "2007-08-13",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2007-08-13",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 25,
+     "media": [
+      {
+       "id": "889eb7ed-e546-49bf-b5aa-aa65ee81110f",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "c6bfc2b1-d613-41ed-a5c9-4e2b511c764c",
+         "number": "15",
+         "title": "路小雨",
+         "length": 99253
+        }
+       ],
+       "track-count": 25,
+       "track-offset": 14
+      }
+     ]
+    },
+    {
+     "id": "142aafd8-9291-4eaf-a635-e44c455d91f9",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "29e4afb5-2336-301a-a301-dd6182247843",
+     "count": 1,
+     "title": "不能說的‧秘密（電影原聲帶）",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "群星",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "b8b7446d-3a4a-341e-86d6-313ca45cbb86",
+      "type-id": "22a628ad-c082-3c4f-b1b6-d41665107b88",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "《不能說的秘密》電影原聲帶",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Soundtrack"
+      ],
+      "secondary-type-ids": [
+       "22a628ad-c082-3c4f-b1b6-d41665107b88"
+      ]
+     },
+     "date": "2007-08-13",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2007-08-13",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 25,
+     "media": [
+      {
+       "id": "cf1fce00-eff2-40f1-b142-088ccd00eb48",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "5fb6fe92-53d1-4576-bdf5-d799e3869f08",
+         "number": "15",
+         "title": "路小雨",
+         "length": 99253
+        }
+       ],
+       "track-count": 25,
+       "track-offset": 14
+      }
+     ]
+    },
+    {
+     "id": "549d4dc0-d013-45cd-9f31-b1be51bc02f1",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "29e4afb5-2336-301a-a301-dd6182247843",
+     "count": 1,
+     "title": "Secret（不能說的‧秘密）",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "群星",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "b8b7446d-3a4a-341e-86d6-313ca45cbb86",
+      "type-id": "22a628ad-c082-3c4f-b1b6-d41665107b88",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "《不能說的秘密》電影原聲帶",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Soundtrack"
+      ],
+      "secondary-type-ids": [
+       "22a628ad-c082-3c4f-b1b6-d41665107b88"
+      ]
+     },
+     "date": "2007-08-13",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2007-08-13",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 25,
+     "media": [
+      {
+       "id": "77d3208a-bb75-300f-8a31-ee0c2e57f63a",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "a3fb67d2-e051-34e1-9a7e-d0195689da30",
+         "number": "15",
+         "title": "路小雨",
+         "length": 99253
+        }
+       ],
+       "track-count": 25,
+       "track-offset": 14
+      }
+     ]
+    },
+    {
+     "id": "748195ea-612a-469d-bf59-13242d877f99",
+     "status-id": "41121bb9-3413-3818-8a9a-9742318349aa",
+     "artist-credit-id": "e19d5e08-4202-3e4c-ab55-d9f0b2c757d7",
+     "count": 1,
+     "title": "Secret",
+     "status": "Pseudo-Release",
+     "artist-credit": [
+      {
+       "name": "Jay Chou",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "b8b7446d-3a4a-341e-86d6-313ca45cbb86",
+      "type-id": "22a628ad-c082-3c4f-b1b6-d41665107b88",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "《不能說的秘密》電影原聲帶",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Soundtrack"
+      ],
+      "secondary-type-ids": [
+       "22a628ad-c082-3c4f-b1b6-d41665107b88"
+      ]
+     },
+     "date": "2007-08-13",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2007-08-13",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 25,
+     "media": [
+      {
+       "id": "ae6c4c7b-b405-3e29-b4a7-0bc1c09a288c",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "aabb0fab-cf12-449f-a803-953e3f054760",
+         "number": "15",
+         "title": "Lu Xiao Yu",
+         "length": 99253
+        }
+       ],
+       "track-count": 25,
+       "track-offset": 14
+      }
+     ]
+    },
+    {
+     "id": "72b328c6-d778-3478-923b-ab87d211d8ed",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "不能說的秘密",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "b8b7446d-3a4a-341e-86d6-313ca45cbb86",
+      "type-id": "22a628ad-c082-3c4f-b1b6-d41665107b88",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "《不能說的秘密》電影原聲帶",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Soundtrack"
+      ],
+      "secondary-type-ids": [
+       "22a628ad-c082-3c4f-b1b6-d41665107b88"
+      ]
+     },
+     "date": "2007-11-28",
+     "country": "JP",
+     "release-events": [
+      {
+       "date": "2007-11-28",
+       "area": {
+        "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+        "name": "Japan",
+        "sort-name": "Japan",
+        "iso-3166-1-codes": [
+         "JP"
+        ]
+       }
+      }
+     ],
+     "track-count": 25,
+     "media": [
+      {
+       "id": "0f67ab5d-019b-39cb-94bd-64b5782e9b72",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "bacd244a-45c8-3a68-b184-eca5cc12b2c6",
+         "number": "15",
+         "title": "路小雨",
+         "length": 99253
+        }
+       ],
+       "track-count": 25,
+       "track-offset": 14
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWA470713016"
+   ]
+  },
+  {
+   "id": "d4b7ff2d-4530-4c7a-a020-0996a74f8881",
+   "score": 100,
+   "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+   "title": "黄金甲",
+   "length": 215000,
+   "video": null,
+   "artist-credit": [
+    {
+     "name": "周杰倫",
+     "artist": {
+      "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+      "name": "周杰倫",
+      "sort-name": "Chou, Jay",
+      "aliases": [
+       {
+        "sort-name": "Jay Chou",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰伦",
+        "locale": "zh_Hans",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "ジェイ・チョウ",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "ジェイ・チョウ",
+        "locale": "ja",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "주걸륜",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "주걸륜",
+        "locale": "ko",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jou, Jie-Luen",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Luen Jou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Jhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Jhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Chieh-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Chieh-Lun Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhōu Jié Lún",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhōu Jié Lún",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jie Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jie Lun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou Jielun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Zhou Jielun",
+        "locale": "zh_Latn",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Zhou, Jie-Lun",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jie-Lun Zhou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": null,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "周杰倫",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "周杰倫",
+        "locale": "zh_Hant_TW",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       },
+       {
+        "sort-name": "Chou, Jay",
+        "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+        "name": "Jay Chou",
+        "locale": "en",
+        "type": "Artist name",
+        "primary": true,
+        "begin-date": null,
+        "end-date": null
+       }
+      ]
+     }
+    }
+   ],
+   "first-release-date": "2006-12-08",
+   "releases": [
+    {
+     "id": "dbdf9f13-93ad-4615-b5a4-1e2c8ea45912",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "依然范特西",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "bb41418c-24b7-37c2-bfe9-aaf5e571e97b",
+      "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "依然范特西",
+      "primary-type": "Album"
+     },
+     "date": "2020-11-06",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2020-11-06",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 11,
+     "media": [
+      {
+       "id": "df45c313-002f-4ac9-bae7-fe42b177ca5c",
+       "position": 1,
+       "format": "12\" Vinyl",
+       "track": [
+        {
+         "id": "16ae499e-faf7-4890-a2f9-27d3de6acf95",
+         "number": "C3",
+         "title": "黄金甲",
+         "length": 215000
+        }
+       ],
+       "track-count": 11,
+       "track-offset": 10
+      }
+     ]
+    },
+    {
+     "id": "904478b2-8a08-416a-a457-7d6adb1243c4",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 1,
+     "title": "黄金甲",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "29e848d0-8635-311b-89fc-2e59bb3d1437",
+      "type-id": "22a628ad-c082-3c4f-b1b6-d41665107b88",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "黃金甲",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Soundtrack"
+      ],
+      "secondary-type-ids": [
+       "22a628ad-c082-3c4f-b1b6-d41665107b88"
+      ]
+     },
+     "date": "2006-12-08",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2006-12-08",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 2,
+     "media": [
+      {
+       "id": "b1c878c1-ca69-3bb9-8607-f115f45ec6fd",
+       "position": 1,
+       "format": "Digital Media",
+       "track": [
+        {
+         "id": "3c9c6df2-4084-407c-9cee-8cb7a2445adf",
+         "number": "1",
+         "title": "黄金甲",
+         "length": 214813
+        }
+       ],
+       "track-count": 2,
+       "track-offset": 0
+      }
+     ]
+    },
+    {
+     "id": "8fe17b01-1fa1-4742-adb9-6c74ee9d95c4",
+     "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+     "artist-credit-id": "88a2699f-ba5f-3cfc-a3d5-8861f14767fa",
+     "count": 2,
+     "title": "黃金甲",
+     "status": "Official",
+     "artist-credit": [
+      {
+       "name": "周杰倫",
+       "artist": {
+        "id": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+        "name": "周杰倫",
+        "sort-name": "Chou, Jay"
+       }
+      }
+     ],
+     "release-group": {
+      "id": "29e848d0-8635-311b-89fc-2e59bb3d1437",
+      "type-id": "22a628ad-c082-3c4f-b1b6-d41665107b88",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "title": "黃金甲",
+      "primary-type": "Album",
+      "secondary-types": [
+       "Soundtrack"
+      ],
+      "secondary-type-ids": [
+       "22a628ad-c082-3c4f-b1b6-d41665107b88"
+      ]
+     },
+     "date": "2006-12-08",
+     "country": "TW",
+     "release-events": [
+      {
+       "date": "2006-12-08",
+       "area": {
+        "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+        "name": "Taiwan",
+        "sort-name": "Taiwan",
+        "iso-3166-1-codes": [
+         "TW"
+        ]
+       }
+      }
+     ],
+     "track-count": 13,
+     "media": [
+      {
+       "id": "7f18def8-ff5d-3569-ba6d-6e2a81e02fac",
+       "position": 1,
+       "format": "CD",
+       "track": [
+        {
+         "id": "81348c79-95fa-356e-aba4-b19aca098511",
+         "number": "1",
+         "title": "黃金甲",
+         "length": 215000
+        }
+       ],
+       "track-count": 2,
+       "track-offset": 0
+      }
+     ]
+    }
+   ],
+   "isrcs": [
+    "TWK970601201"
+   ],
+   "tags": [
+    {
+     "count": 1,
+     "name": "rap rock"
+    },
+    {
+     "count": 1,
+     "name": "zhongguo feng"
+    }
+   ]
+  }
+ ]
+}
