@@ -8,6 +8,7 @@ import com.shiyin.core.datastore.AuthBackend
 import com.shiyin.core.datastore.BackendStore
 import com.shiyin.core.datastore.SessionStore
 import com.shiyin.core.network.server.ServerApiProvider
+import com.shiyin.core.network.server.ServerErrorDto
 import com.shiyin.core.network.server.ServerLoginRequest
 import com.shiyin.core.network.server.ServerRegisterRequest
 import dagger.hilt.android.qualifiers.ApplicationContext
@@ -18,7 +19,14 @@ import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
+import kotlinx.serialization.decodeFromString
+import kotlinx.serialization.json.Json
+import okhttp3.MediaType
 import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.RequestBody
+import okio.BufferedSink
+import okio.source
+import java.io.InputStream
 import okhttp3.MultipartBody
 import okhttp3.RequestBody.Companion.toRequestBody
 import retrofit2.HttpException
@@ -49,6 +57,7 @@ class DefaultBackendRepository @Inject constructor(
  */
 @Singleton
 class RemoteAuthRepository @Inject constructor(
+    private val json: Json,
     private val apiProvider: ServerApiProvider,
     private val backendStore: BackendStore,
     private val sessionStore: SessionStore,
@@ -61,6 +70,11 @@ class RemoteAuthRepository @Inject constructor(
             runCatching {
                 val user = apiProvider.api(backendStore.baseUrl.first()).me("Bearer $token")
                 Account(id = user.id, username = user.username)
+            }.onFailure { throwable ->
+                // 令牌过期/被吊销：清掉本地令牌，避免每次重组都拿废 token 重试。
+                if (throwable is HttpException && throwable.code() == 401) {
+                    sessionStore.clearToken()
+                }
             }.getOrNull()
         }
         .flowOn(dispatchers.io)
@@ -107,17 +121,30 @@ class RemoteAuthRepository @Inject constructor(
 
     override suspend fun logout() = sessionStore.clear()
 
-    /** 只按 HTTP 状态映射，不解析文案：服务端换文案不会影响客户端分支。 */
+    /**
+     * 先按状态码映射，400 再读 `code` 区分「用户名不合法」与「密码太弱」；
+     * 读响应体失败时退回按状态码的默认值，避免因为解析问题把错误变成崩溃。
+     */
     private fun Throwable.toAuthError(): AuthError = when (this) {
         is HttpException -> when (code()) {
             409 -> AuthError.USERNAME_TAKEN
-            400 -> AuthError.USERNAME_INVALID
             401 -> AuthError.CREDENTIALS_INVALID
+            400 -> when (serverCode()) {
+                "invalid_password" -> AuthError.PASSWORD_WEAK
+                "username_taken" -> AuthError.USERNAME_TAKEN
+                else -> AuthError.USERNAME_INVALID
+            }
             else -> AuthError.UNKNOWN
         }
 
         else -> AuthError.UNKNOWN
     }
+
+    private fun HttpException.serverCode(): String? = runCatching {
+        response()?.errorBody()?.string()
+            ?.let { json.decodeFromString<ServerErrorDto>(it).code }
+            ?.takeIf { it.isNotBlank() }
+    }.getOrNull()
 }
 
 /**
@@ -182,12 +209,13 @@ class DefaultServerUploadRepository @Inject constructor(
             val mime = context.contentResolver.getType(uri) ?: "audio/mpeg"
             require(mime.startsWith("audio/")) { "只支持音频文件" }
 
-            val bytes = context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
-                ?: error("无法读取所选文件")
+            // 流式上传：不把 20MB 文件读进内存，写请求体时才打开输入流。
             val part = MultipartBody.Part.createFormData(
                 "file",
                 meta.name,
-                bytes.toRequestBody(mime.toMediaType()),
+                InputStreamRequestBody(mime.toMediaType(), meta.size) {
+                    context.contentResolver.openInputStream(uri) ?: error("无法读取所选文件")
+                },
             )
             val title = meta.name.substringBeforeLast('.').ifBlank { meta.name }
 
@@ -221,6 +249,18 @@ class DefaultServerUploadRepository @Inject constructor(
     }
 
     private data class Meta(val name: String, val size: Long)
+
+    private class InputStreamRequestBody(
+        private val mediaType: MediaType?,
+        private val length: Long,
+        private val open: () -> InputStream,
+    ) : RequestBody() {
+        override fun contentType(): MediaType? = mediaType
+        override fun contentLength(): Long = length
+        override fun writeTo(sink: BufferedSink) {
+            open().use { input -> sink.writeAll(input.source()) }
+        }
+    }
 
     private companion object {
         const val MAX_BYTES = 20L * 1024 * 1024

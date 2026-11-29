@@ -36,7 +36,7 @@
 1. **数据本来就在设备上**。曲库的唯一真源是 MediaStore，把它复制到云端只增加一致性维护成本（扫描、删除、改名、多端冲突），不增加任何播放能力。
 2. **使用场景决定离线是硬约束**。地铁、电梯、飞机上网络不可靠；如果播放依赖联网，产品在最需要它的时候失效。
 3. **隐私成本为零**。不登录、不上传，就不需要账号体系、隐私政策与数据合规链路，也不需要向用户解释"你上传了什么"。
-4. **可验证性**。没有服务端意味着所有状态都在本机：测试、排障、复现都不依赖外部环境，这对学习项目尤其重要。
+4. **可验证性**。默认不依赖服务端，所有状态都在本机：测试、排障、复现都不需要外部环境；需要远端账号时再启用 `server/`，不影响本地链路。
 
 代价同样明确：没有跨设备同步、没有推荐、没有社交。当这些成为核心需求时，「本地优先」应让位于「同步优先」——推翻条件写在 `docs/adr/0002-mediastore-as-source-of-truth.md`。
 
@@ -108,8 +108,8 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
      └──────────────── tools/spec_check.py 双向校验 ◄──────────────────────────┘
 ```
 
-- 52 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP,ACCOUNT,IMPORT,SERVER}-nn`；
-- 44 条已有测试守护（121 个 JVM 用例 + 5 个 UI 用例），其余 8 条为系统级行为，列在 `docs/verification.md` 的手工矩阵；
+- 53 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP,ACCOUNT,IMPORT,SERVER}-nn`；
+- 45 条已有测试守护（122 个 JVM 用例 + 5 个 UI 用例），其余 8 条为系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 

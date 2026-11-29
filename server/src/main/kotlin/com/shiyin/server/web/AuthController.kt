@@ -32,7 +32,7 @@ class AuthController(
         val saved = users.save(
             UserEntity(
                 username = username,
-                passwordHash = passwordEncoder.encode(request.password) ?: "",
+                passwordHash = passwordEncoder.encode(request.password),
             ),
         )
         val userId = saved.id ?: throw ApiException(

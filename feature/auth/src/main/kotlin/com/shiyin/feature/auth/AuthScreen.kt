@@ -103,7 +103,7 @@ fun AuthScreen(
                 .padding(horizontal = 24.dp),
         ) {
             Text(
-                text = "拾音的账号只保存在本机，用于区分同一台设备上的使用者，不会上传到任何服务器。",
+                text = "默认账号只保存在本机；如果你在「我的 → 账号」把来源切到服务器，注册与登录会发到你配置的服务端。",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

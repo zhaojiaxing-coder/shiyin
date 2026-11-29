@@ -121,4 +121,36 @@ class ApiIntegrationTest @Autowired constructor(
 
         assertThat(response.statusCode).isEqualTo(HttpStatus.UNSUPPORTED_MEDIA_TYPE)
     }
+
+    // Spec: SPEC-SERVER-05
+    @Test
+    fun `uploading audio stores the file and the owner can download it`() {
+        val (_, token) = register("frank", "abcd1234")
+        val bytes = "ID3-fake-audio-content".toByteArray()
+
+        val resource = object : ByteArrayResource(bytes) {
+            override fun getFilename(): String = "song.mp3"
+        }
+        val partHeaders = HttpHeaders().apply { contentType = MediaType.parseMediaType("audio/mpeg") }
+        val body = LinkedMultiValueMap<String, Any>().apply { add("file", HttpEntity(resource, partHeaders)) }
+        val headers = HttpHeaders().apply {
+            contentType = MediaType.MULTIPART_FORM_DATA
+            setBearerAuth(token)
+        }
+
+        val upload = rest.exchange("/api/tracks", HttpMethod.POST, HttpEntity(body, headers), Map::class.java)
+        assertThat(upload.statusCode).isEqualTo(HttpStatus.CREATED)
+        val trackId = (upload.body?.get("id") as Number).toLong()
+
+        val downloadHeaders = HttpHeaders().apply { setBearerAuth(token) }
+        val download = rest.exchange(
+            "/api/tracks/$trackId/file",
+            HttpMethod.GET,
+            HttpEntity<Void>(downloadHeaders),
+            ByteArray::class.java,
+        )
+
+        assertThat(download.statusCode).isEqualTo(HttpStatus.OK)
+        assertThat(download.body).isEqualTo(bytes)
+    }
 }

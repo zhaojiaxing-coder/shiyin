@@ -263,7 +263,7 @@ fun ProfileScreen(
             item {
                 ActionRow(
                     title = "登录 / 注册",
-                    subtitle = "账号只保存在本机；登录后才能导入音频",
+                    subtitle = "本机账号保存在设备；切到服务器后由服务端校验，登录后才能导入音频",
                     onClick = onOpenAuth,
                 )
             }
@@ -271,8 +271,9 @@ fun ProfileScreen(
             item {
                 ActionRow(
                     title = account.username,
-                    subtitle = "已登录 · 本机账号",
-                    onClick = onOpenAuth,
+                    // 已登录时这一行只展示身份，不跳登录页；切换身份走「退出登录」。
+                    subtitle = if (backend == AuthBackend.REMOTE) "已登录 · 服务器账号" else "已登录 · 本机账号",
+                    onClick = {},
                 )
             }
             item {

@@ -9,14 +9,14 @@
 | 1 | 工具链就绪 | `java -version`；`ls ~/Library/Android/sdk/platforms` | JDK 17.0.20.1；platform `android-35`，build-tools `34.0.0/35.0.0` |
 | 2 | 依赖制品可取（15 个 POM） | `curl -o /dev/null -w "%{http_code}" <pom-url>` | 全部 `200`（含 AGP 8.7.3、Kotlin 2.0.21、KSP 2.0.21-1.0.28、Compose BOM 2024.12.01、Media3 1.5.1、Room 2.6.1、Hilt 2.52、Retrofit 2.11.0、Turbine 1.2.0、Robolectric 4.14.1） |
 | 3 | Maven 仓库连通 | `curl https://dl.google.com/...`；`curl https://repo1.maven.org/...` | `200`，耗时 0.25s / 0.75s |
-| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 52 条、被引用 44 条、**未定义引用 0 条**；退出码 0 |
+| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 53 条、被引用 45 条、**未定义引用 0 条**；退出码 0 |
 | 5 | feature 无横向依赖 | `grep -rn 'project(":feature' feature/*/build.gradle.kts` | 无命中 |
 | 6 | feature 不直连 database/network | `grep -rn 'core:database\|core:network\|retrofit2' feature/*/build.gradle.kts` | 无命中 |
 | 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 95 个业务/测试 Kotlin 文件（不含 build-logic），全仓 8510 行 |
 | 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 17 个 Gradle 子项目 + `build-logic`（含独立的 `:server`） |
-| 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 126 个：121 个 JVM/Robolectric/Spring + 5 个仪器/UI |
+| 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 127 个：122 个 JVM/Robolectric/Spring + 5 个仪器/UI |
 
-> 规格追踪覆盖：44/52 有自动化守护；其余 8 条为系统级行为（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务、导入成功路径、导入权限、账号来源切换），见 §3 手工矩阵。
+> 规格追踪覆盖：45/53 有自动化守护；其余 8 条为系统级行为（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务、导入成功路径、导入权限、账号来源切换），见 §3 手工矩阵。
 
 ## 2. 待执行（本机第一次跑，按此顺序）
 
@@ -37,7 +37,16 @@ cd /Users/zhao/shiyin
 ./gradlew :feature:library:connectedDebugAndroidTest :app:connectedDebugAndroidTest
 #    期望：LibraryScreenTest 3 例（Compose）+ LicensesActivityTest 2 例（Espresso）通过
 
-# 2.3 静态检查
+# 2.3 服务端（可选，独立进程；先跑测试再启动）
+./gradlew :server:test
+SHIYIN_JWT_SECRET="至少32字节随机串" ./gradlew :server:bootRun
+curl -s localhost:8080/health          # 期望 {"status":"ok","users":0,"tracks":0}
+# 冒烟：注册 → 登录 → me → 上传 → 列表
+curl -s -X POST localhost:8080/api/auth/register -H 'Content-Type: application/json' \
+  -d '{"username":"alice","password":"abcd1234"}'
+#  期望 201 且返回 token
+
+# 2.4 静态检查
 ./gradlew lintDebug
 #    期望：无 Error；Warning 需逐条确认（重点看 NewApi、MissingPermission）
 

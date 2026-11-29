@@ -14,6 +14,12 @@ keystore.properties
 *.iml
 .DS_Store
 
+# 服务端运行产物（H2 数据库与上传文件），绝不入库
+/data/*.db
+/data/*.trace.db
+/data/uploads/
+/server/data/
+
 # 构建产物
 *.apk
 *.aab

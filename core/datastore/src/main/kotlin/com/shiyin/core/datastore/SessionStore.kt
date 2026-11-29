@@ -46,6 +46,11 @@ class SessionStore @Inject constructor(
         context.settingsDataStore.edit { preferences -> preferences[Keys.TOKEN] = token }
     }
 
+    /** 只清远端令牌：切回本机账号时不应把本地 userId 也一起清掉。 */
+    suspend fun clearToken() = withContext(dispatchers.io) {
+        context.settingsDataStore.edit { preferences -> preferences.remove(Keys.TOKEN) }
+    }
+
     suspend fun clear() = withContext(dispatchers.io) {
         context.settingsDataStore.edit { preferences ->
             preferences.remove(Keys.CURRENT_USER)

@@ -33,7 +33,7 @@
 客户端通过 `AuthBackend` 在设备内账号与远端账号之间切换，默认 `LOCAL`。
 
 **账号与导入**：`:feature:auth` 与 `:feature:profile` 的账号区各自注入 `:core:data` 的 `AuthRepository`，
-互不引用；账号是**设备内账号**（Room `users` 表 + DataStore 会话指针），没有服务端，详见 `specs/100-account.md`。
+互不引用；默认是**设备内账号**（Room `users` 表 + DataStore 会话指针），切到服务器时改由 `server/` 校验，详见 `specs/100-account.md`。
 音频导入走 MediaStore 两阶段写入，曲库仍只有 MediaStore 一个真源（`specs/110-import.md`）。
 
 | 模块 | 类型 | 职责 | 不允许出现的东西 |

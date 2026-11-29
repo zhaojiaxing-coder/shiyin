@@ -13,10 +13,11 @@ dependencies {
 
     implementation(project(":core:common"))
     implementation(project(":core:database"))
-    implementation(project(":core:network"))
+    api(project(":core:network"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.okhttp)
     implementation(libs.androidx.work.runtime)
 
     testImplementation(libs.robolectric)
