@@ -8,12 +8,14 @@ import com.shiyin.core.database.dao.FavoriteDao
 import com.shiyin.core.database.dao.HistoryDao
 import com.shiyin.core.database.dao.LyricDao
 import com.shiyin.core.database.dao.PlaylistDao
+import com.shiyin.core.database.dao.SyncOutboxDao
 import com.shiyin.core.database.dao.UserDao
 import com.shiyin.core.database.entity.FavoriteEntity
 import com.shiyin.core.database.entity.LyricEntity
 import com.shiyin.core.database.entity.PlayHistoryEntity
 import com.shiyin.core.database.entity.PlaylistEntity
 import com.shiyin.core.database.entity.PlaylistSongEntity
+import com.shiyin.core.database.entity.SyncOutboxEntity
 import com.shiyin.core.database.entity.UserEntity
 
 /**
@@ -30,8 +32,9 @@ import com.shiyin.core.database.entity.UserEntity
         PlayHistoryEntity::class,
         LyricEntity::class,
         UserEntity::class,
+        SyncOutboxEntity::class,
     ],
-    version = 2,
+    version = 3,
     exportSchema = true,
 )
 abstract class ShiyinDatabase : RoomDatabase() {
@@ -41,13 +44,14 @@ abstract class ShiyinDatabase : RoomDatabase() {
     abstract fun historyDao(): HistoryDao
     abstract fun lyricDao(): LyricDao
     abstract fun userDao(): UserDao
+    abstract fun syncOutboxDao(): SyncOutboxDao
 
     companion object {
         private const val NAME = "shiyin.db"
 
         fun build(context: Context): ShiyinDatabase =
             Room.databaseBuilder(context, ShiyinDatabase::class.java, NAME)
-                .addMigrations(MIGRATION_1_2)
+                .addMigrations(MIGRATION_1_2, MIGRATION_2_3)
                 .build()
     }
 }

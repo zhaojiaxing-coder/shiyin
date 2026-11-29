@@ -4,9 +4,11 @@
 > 收藏/歌单/播放历史跨设备同步且冲突按合并处理、账号合并并支持邮箱/手机号/找回密码、
 > tracks 扩展为含元数据/歌词/封面的曲库模型、按真实多用户场景设计」。
 >
-> 本轮产出的是**设计 + 可运行骨架**：`server/src/main/resources/db/schema-postgresql.sql`（一次性 DDL）、
-> `server/src/main/resources/application-postgres.yml`（profile）、`docker-compose.yml`（本地 Postgres + MailHog）、
-> 驱动依赖。业务实体/接口实现需待 §9 开放问题确认后再落，避免把未定语义写死在代码里。
+> 交付状态：**设计 + 可运行骨架 + 已落地的实体/接口**。DDL、profile、compose、JPA 实体与仓储、
+> 账号/同步/曲库控制器和客户端 outbox/Retrofit 声明均已实现；剩余工作是把同步结果应用到端侧 UI 与现有 6 张表。
+>
+> 与最初骨架的两处结构微调：`sync_changes.payload` 用 `VARCHAR(8192)` 存 JSON 文本（当前查询不依赖 JSONB 运算符，
+> 跨库 `ddl-auto=validate` 更稳）；`sync_playlists` 增加 `name_updated_at`/`position_updated_at` 支撑字段级 LWW。
 
 ## 1. 规模假设及其对结构的影响
 
@@ -50,6 +52,7 @@ sync_changes ──物化──> sync_favorites / sync_playlists / sync_playlist
 | 分组 | 表 | 用途 | 主键 |
 | --- | --- | --- | --- |
 | 账号 | `users` | 统一身份（本地与服务器账号合并后的主体） | `id` |
+| 账号 | `local_credentials` | 升级时导入的设备内 PBKDF2 参数（不迁明文） | `id`，`UK(user_id)` |
 | 账号 | `user_identities` | 邮箱/手机号登录标识与验证状态 | `id`，`UK(kind,value_hash)` |
 | 账号 | `user_password_history` | 口令散列历史 | `id` |
 | 账号 | `password_reset_tokens` | 找回密码 token（仅散列） | `id`，`UK(token_hash)` |
@@ -76,7 +79,7 @@ sync_changes ──物化──> sync_favorites / sync_playlists / sync_playlist
 | `track_metadata` | `match_key` | 普通索引 | 与端侧 `Song.matchKey`（歌手+标题+秒级时长）对齐，跨设备用稳定键而非 MediaStore id |
 | `track_lyrics` | `raw_lrc`,`has_sync` | 唯一 `(track_id,lang,has_sync)` | 原文入库，解析规则升级无需迁移；有/无时间轴各留一份 |
 | `track_covers` | `rel_path`,`sha256` | 相对路径 + 摘要 | 二进制落盘，避免 bytea 撑大库与备份（PG 社区共识） |
-| `sync_changes` | `op_id`,`seq`,`payload` | `UNIQUE(user_id,op_id)` + 递增 seq + JSONB | 幂等 + 拉取游标 + 灵活载荷 |
+| `sync_changes` | `op_id`,`seq`,`payload` | `UNIQUE(user_id,op_id)` + 递增 seq + JSON 文本 | 幂等 + 拉取游标 + 灵活载荷 |
 | 各合并结果表 | `updated_at`,`removed_at`/`deleted_at` | tombstone | 删除以标记传播，避免离线设备重复拉回已删项 |
 
 ## 4. 索引与约束清单
@@ -123,13 +126,14 @@ sync_changes ──物化──> sync_favorites / sync_playlists / sync_playlist
 用户要求「合并」。合并不是简单的「谁后写谁赢」，按数据类型分别定义，且**不信任客户端时钟**：
 
 **公共因果序**：每个操作带 `op_id = UUID`（幂等）、`device_id`、`logical_ts`。
-`logical_ts = max(本地已知服务端 seq, 本地上次 ts) + 1`，离线时单调递增；服务端接收时以
-`GREATEST(client_ts, 当前全局 seq) + 1` 重新打戳，保证全局单调。冲突裁决用 `(logical_ts, device_id)` 字典序，设备 id 只做确定性打破平局，不承担业务优先级。
+`logical_ts = max(本地已知服务端 seq, outbox 上次 ts) + 1`，离线时单调递增；服务端落库后以
+`sync_changes.seq` 作为最终逻辑时钟（全局 IDENTITY，天然大于客户端时钟），冲突裁决不再依赖设备墙上时间。
+`logical_ts` 仍随请求上报，供删除方声明 `observedSeq`，实现 add-wins。
 
 | 数据类型 | 合并语义 | 并发冲突结果 | 原因 |
 | --- | --- | --- | --- |
 | 收藏 | OR-Set（add-wins） | 一台加、一台删 → **保留**（add 胜） | 用户主动添加意图更强；删除只移除「删除方所见」的 tag |
-| 歌单名/位置 | LWW 寄存器 | 取 `(logical_ts,device_id)` 较大者 | 字段级合并，避免整单覆盖丢失其他字段 |
+| 歌单名/位置 | 字段级 LWW 寄存器 | 分别比较 `name_updated_at`/`position_updated_at`，取较大者 | 避免整单覆盖丢失其他字段 |
 | 歌单内歌曲 | OR-Set + 分数索引 `rank` | 成员并集；`rank` 相同时按 `device_id` 定序 | 不用整数 position，避免并发插入导致整单重排 |
 | 播放次数 | Grow-only counter（增量 delta） | 各设备增量累加，按 `op_id` 去重 | 离线多次播放不丢失；重复提交不重复计数 |
 | 最近播放时间 | Max register | 取 `max(last_played_at)` | 时间只能前进，回拨无效 |
@@ -164,9 +168,10 @@ sync_changes ──物化──> sync_favorites / sync_playlists / sync_playlist
 错误码沿用 `{code,message}`，新增 `invalid_code` / `code_expired` / `too_many_attempts` /
 `token_expired` / `invalid_identifier`；鉴权与越权仍用 `credentials_invalid` / `forbidden`。
 
-**账号合并的边界**：服务端先建立统一的 `users` + `user_identities` 与「本地账号凭据导入」接口
-（把设备内 PBKDF2 散列写入 `password_hash`，不迁移明文，不要求用户改密）。端侧 Room 表结构不动，
-凭据导出/绑定流程如何落地见 §9 开放问题 2。
+**账号合并的边界**：服务端建立统一的 `users` + `user_identities`；`POST /api/auth/local-import`
+在验证当前服务器口令后，把设备内 PBKDF2 参数写入 `local_credentials`（不迁移明文、不覆盖 `password_hash`）。
+登录时先校验服务器口令，失败再用导入参数校验设备内口令；找回密码成功后删除 `local_credentials`，
+避免旧口令绕过重置。端侧只新增 outbox 表与 DataStore 字段，现有 6 张表不动。
 
 ## 9. 部署配置要点
 
@@ -185,7 +190,7 @@ sync_changes ──物化──> sync_favorites / sync_playlists / sync_playlist
 
 | 风险 | 影响 | 缓解/可调整 |
 | --- | --- | --- |
-| 端侧不动但同步需要元数据 | `device_id`/`op_id`/tombstone 无处落盘，无法做到「合并」级同步 | 见 §9 开放问题 1；最小方案是端侧新增一张同步元数据表，不改动现有 6 表 |
+| 端侧「不动」边界放宽 | 新增 outbox 表后仍有端侧 schema 变更成本 | 只加一张表、手写 v2→v3 迁移；现有 6 表零改动，同步结果写回尚未接入 |
 | `song_key` 依赖 `match_key` | 同一首歌不同版本（现场/翻唱）可能被误并 | 在 `match_key` 后追加时长分桶；误并可通过客户端手动拆开（待评估） |
 | 本地账号 PBKDF2 散列迁移 | 端侧实现可能用不同迭代次数/盐编码，导入后登录失败 | 导入时解析参数并保留原算法标识；失败则走邮箱重设，不要求明文 |
 | LWW 有损合并 | 并发改名/改序丢一方编辑 | 冲突证据留 `payload`，UI 可提示「已在其他设备修改」；无损需 CRDT（与端侧不动冲突） |
@@ -193,15 +198,20 @@ sync_changes ──物化──> sync_favorites / sync_playlists / sync_playlist
 | 封面/歌词外链失效 | 图片或歌词缺失 | 存 `sha256` 与 `source_url`，失败时按 `match_key` 重抓；不把外链当唯一真源 |
 | 不做版本化迁移 | 后续改列只能手工 patch DDL | 每轮变更在 `db/` 追加编号 SQL 文件并写清先后顺序（非自动执行），由部署清单人工确认 |
 
-## 11. 仍需确认的开放问题
+## 11. 开放问题：按推荐默认值的结论
 
-1. **端侧「不动」的边界**：是否允许新增一张 Room 同步元数据表（`device_id`、`op_id`、`logical_ts`、待提交队列）和 DataStore 的 device_id？
-   若连这张表也不允许，跨设备「合并」无法落地，只能退化为「全量覆盖 + 最后写入赢」，会丢离线变更。
-2. **账号合并语义**：本地账号与服务器账号是「同一个人两套凭据」还是「本地账号升级为服务器账号」？
-   邮箱/手机号是否必须验证才能登录？旧本地账号无邮箱时如何找回？
-3. **规模数字确认**：10 万注册 / 500 万曲目 / 日上传 1 万 / 日同步 60 万是否认可？若实际低一个数量级，可去掉分区设计、简化合并结果表。
-4. **歌曲稳定键**：跨设备用 `match_key`（歌手+标题+时长）关联，是否接受？是否需要引入 MusicBrainz ID 作为主键？
-5. **找回密码渠道**：本地 MailHog 只验证流程，生产用哪家 SMTP/短信服务？短信是否计费、是否要求手机号验证？
-6. **音频是否跨设备同步**：20MB × 500 万首全量同步不现实，是否只同步元数据/收藏/歌单，音频按需从服务器下载？
-7. **冲突可观测性**：是否需要「冲突记录」界面/接口？若需要，`sync_changes.payload` 要保留双方旧值，体积会增大。
-8. **注销与合规**：账号删除后口令历史、变更日志、合并结果是否一并物理删除？是否需要导出用户数据接口（GDPR 类要求）？
+用户已授权「按你建议的来」。本轮采用的默认值如下，代码中按此实现：
+
+| # | 结论 | 对实现的影响 |
+| --- | --- | --- |
+| 1 | 端侧允许**只新增一张** `sync_outbox` Room 表 + DataStore `device_id`/同步游标；现有 6 表不动 | v2→v3 手写迁移；端侧只做入队/推送/拉取，不写回现有表 |
+| 2 | 本地账号**升级为**服务器账号，绑定邮箱并验证后可用邮箱登录；设备内 PBKDF2 参数导入 `local_credentials` | 未验证标识不能登录；重置密码后导入口令失效 |
+| 3 | 规模数字按 10 万 / 500 万 / 1 万 / 60 万执行 | 先建索引不分区；超过阈值再按 §6 扩展 |
+| 4 | `match_key = 歌手\|标题\|时长秒`；MusicBrainz ID 只作可选外链 | 不把 MBID 当主键；同一首歌多版本可共存 |
+| 5 | 本地只用 MailHog 验证邮件链路；短信服务未选型，手机号验证码暂只在服务端入库不投递 | 生产需补 SMTP/短信配置后再开放手机号登录 |
+| 6 | 音频**不**全量跨设备同步；只同步元数据/收藏/歌单/历史，音频按需下载 | `GET /api/tracks/{id}/file` 保留为按需下载入口 |
+| 7 | 冲突证据留在 `sync_changes.payload`，本轮不做冲突 UI | 后续可基于 payload 做提示，无需改表 |
+| 8 | 注销时按外键级联物理删除全部用户数据；暂不做数据导出接口 | `ON DELETE CASCADE` 已覆盖；合规导出列为后续需求 |
+
+**仍需后续确认（不阻塞本轮代码）**：生产短信服务商与计费、冲突提示的具体交互、是否要求 GDPR 数据导出、
+以及同步结果写回端侧 6 张表时「服务端胜出还是本地未提交操作胜出」的 UI 语义。

@@ -38,7 +38,7 @@
 3. **隐私成本为零**。不登录、不上传，就不需要账号体系、隐私政策与数据合规链路，也不需要向用户解释"你上传了什么"。
 4. **可验证性**。默认不依赖服务端，所有状态都在本机：测试、排障、复现都不需要外部环境；需要远端账号时再启用 `server/`，不影响本地链路。
 
-代价同样明确：没有跨设备同步、没有推荐、没有社交。当这些成为核心需求时，「本地优先」应让位于「同步优先」——推翻条件写在 `docs/adr/0002-mediastore-as-source-of-truth.md`。
+代价同样明确：默认没有跨设备同步、没有推荐、没有社交。`server/` 与 `core/data/sync` 已提供可选的同步骨架（账号合并、outbox、push/pull、合并式冲突处理），但端侧 UI 尚未接入；需要完整同步时，「本地优先」应让位于「同步优先」——推翻条件写在 `docs/adr/0002-mediastore-as-source-of-truth.md`，设计与开放问题结论见 `docs/data-layer-design-2026-11-29.md`。
 
 界面上，主流程用 Compose，同时保留一条完整的 XML/View 链路（关于页统计卡、许可页），用于演示两套体系的双向互操作——这不是历史包袱，是刻意的技术覆盖（见 `docs/tech-coverage.md`）。
 
@@ -108,8 +108,8 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
      └──────────────── tools/spec_check.py 双向校验 ◄──────────────────────────┘
 ```
 
-- 60 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP,ACCOUNT,IMPORT,SERVER,DATA}-nn`；
-- 46 条已有测试守护（129 个 JVM 用例 + 5 个 UI 用例），其余 14 条（含 7 条数据层设计项）为系统级行为或未实现规格，列在 `docs/verification.md` 的手工矩阵；
+- 64 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP,ACCOUNT,IMPORT,SERVER,DATA}-nn`；
+- 54 条已有测试守护（136 个 JVM 用例 + 5 个 UI 用例），其余 10 条（3 条配置/容量设计项 + 7 条系统级行为）列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 
@@ -120,7 +120,7 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
 | 界面（声明式 UI） | `feature/*/…Screen.kt`：Composable、状态提升、`LazyColumn`、Material 3 |
 | 组件与生命周期 | `core/media/PlaybackService.kt`（Service 生命周期）、`MainActivity`（Activity）、`ShiyinApp` 的 `LaunchedEffect` |
 | 权限 | `app/…/permission/MediaPermissions.kt` + `ShiyinApp` 的 launcher + `LibraryScreen` 的拒绝态 |
-| 网络 | `core/network/*`（Retrofit + kotlinx.serialization + OkHttp 拦截器）、`core/data/lyric`（选优与缓存） |
+| 网络 | `core/network/*`（Retrofit + kotlinx.serialization + OkHttp 拦截器）、`core/data/lyric`（选优与缓存）、`core/data/sync`（outbox → push/pull） |
 | 本地存储 | `core/database/*`（Room 实体/DAO/事务/Flow 查询）、`core/datastore/*`（DataStore） |
 | 异步 | `core/common/AppDispatchers.kt`、`PlaybackConnection` 的 `callbackFlow`/轮询、`SearchViewModel` 的 `debounce` |
 | 架构分层 | `docs/architecture.md` + `build-logic` 的依赖注入约定 + 各模块 `build.gradle.kts` |

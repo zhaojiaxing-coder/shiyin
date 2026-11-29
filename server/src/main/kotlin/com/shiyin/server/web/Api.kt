@@ -29,11 +29,47 @@ data class RegisterRequest(
         message = "密码需为 8–64 位，且同时包含字母与数字",
     )
     val password: String,
+
+    /** 可选：注册后为未验证标识，需通过验证码确认才能用于登录。 */
+    val email: String? = null,
+    val phone: String? = null,
 )
 
+/**
+ * 兼容旧客户端的 `username`，同时支持 `identifier`（用户名/邮箱/手机号）。
+ * 两者都不传时由服务层返回 invalid_identifier，而不是 bean validation 的泛化错误。
+ */
 data class LoginRequest(
-    @field:NotBlank(message = "用户名不能为空") val username: String,
+    val username: String? = null,
+    val identifier: String? = null,
     @field:NotBlank(message = "密码不能为空") val password: String,
+)
+
+data class VerifyCodeSendRequest(
+    @field:NotBlank(message = "目标不能为空") val target: String,
+    @field:NotBlank(message = "用途不能为空") val purpose: String,
+)
+
+data class VerifyCodeConfirmRequest(
+    @field:NotBlank val target: String,
+    @field:NotBlank val purpose: String,
+    @field:NotBlank val code: String,
+)
+
+data class PasswordResetRequest(@field:NotBlank(message = "目标不能为空") val target: String)
+
+data class PasswordResetConfirmRequest(
+    @field:NotBlank(message = "token 不能为空") val token: String,
+    @field:NotBlank(message = "新密码不能为空") val newPassword: String,
+)
+
+/** 把设备内 PBKDF2 散列导入服务器；需提供当前服务器口令，避免仅凭 token 改凭据。 */
+data class LocalImportRequest(
+    @field:NotBlank val password: String,
+    @field:NotBlank val salt: String,
+    @field:NotBlank val passwordHash: String,
+    val iterations: Int,
+    val algorithm: String,
 )
 
 data class UserDto(val id: Long, val username: String)
@@ -45,7 +81,104 @@ data class TrackDto(
     val title: String,
     val sizeBytes: Long,
     val createdAt: Long,
+    val contentHash: String? = null,
+    val mimeType: String? = null,
 )
+
+data class DeviceRegisterRequest(
+    @field:NotBlank(message = "deviceId 不能为空")
+    @field:Size(max = 64, message = "deviceId 过长")
+    val deviceId: String,
+    val platform: String? = null,
+)
+
+data class SyncChangeRequest(
+    @field:NotBlank val opId: String,
+    val logicalTs: Long,
+    @field:NotBlank val entity: String,
+    @field:NotBlank val entityKey: String,
+    @field:NotBlank val op: String,
+    val payload: Map<String, Any?> = emptyMap(),
+)
+
+data class SyncPushRequest(
+    @field:NotBlank val deviceId: String,
+    val changes: List<SyncChangeRequest> = emptyList(),
+)
+
+data class SyncPushResult(val opId: String, val seq: Long, val duplicate: Boolean)
+
+data class SyncPushResponse(val results: List<SyncPushResult>, val serverSeq: Long)
+
+data class SyncChangeDto(
+    val seq: Long,
+    val opId: String,
+    val deviceId: String,
+    val entity: String,
+    val entityKey: String,
+    val op: String,
+    val payload: Map<String, Any?>,
+    val updatedAt: Long,
+)
+
+data class SyncPullResponse(
+    val changes: List<SyncChangeDto>,
+    val nextSeq: Long,
+    val hasMore: Boolean,
+)
+
+data class SyncCursorDto(val deviceId: String, val lastSeq: Long)
+
+data class SyncStatusResponse(val serverSeq: Long, val cursors: List<SyncCursorDto>)
+
+data class TrackMetadataDto(
+    val matchKey: String,
+    val artist: String,
+    val album: String?,
+    val durationMs: Int?,
+    val releaseDate: String?,
+    val mbid: String?,
+    val source: String,
+    val updatedAt: Long,
+)
+
+/** PUT 用；releaseDate 用 ISO `yyyy-MM-dd` 字符串，避免客户端猜序列化格式。 */
+data class TrackMetadataWriteRequest(
+    @field:NotBlank val matchKey: String,
+    @field:NotBlank val artist: String,
+    val album: String? = null,
+    val durationMs: Int? = null,
+    val releaseDate: String? = null,
+    val mbid: String? = null,
+    val source: String = "UPLOAD",
+)
+
+data class TrackLyricsDto(
+    val lang: String,
+    val rawLrc: String,
+    val hasSync: Boolean,
+    val sourceUrl: String?,
+    val fetchedAt: Long,
+)
+
+data class TrackLyricsWriteRequest(
+    @field:NotBlank
+    @field:Size(max = 200_000, message = "歌词过长")
+    val rawLrc: String,
+    val lang: String = "zh",
+    val hasSync: Boolean = false,
+    val sourceUrl: String? = null,
+)
+
+data class TrackCoverDto(
+    val mimeType: String,
+    val width: Int?,
+    val height: Int?,
+    val sha256: String,
+    val fetchedAt: Long,
+)
+
+data class AcceptedResponse(val message: String)
 
 data class ApiError(val code: String, val message: String)
 

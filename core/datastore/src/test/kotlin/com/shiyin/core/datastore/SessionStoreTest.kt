@@ -41,4 +41,21 @@ class SessionStoreTest {
         store.clearToken()
         assertThat(store.remoteUser.first()).isNull()
     }
+
+    // Spec: SPEC-DATA-04
+    // Spec: SPEC-DATA-11
+    @Test
+    fun `device id persists while sync cursor resets when token is cleared`() = runTest {
+        val deviceId = store.ensureDeviceId()
+        assertThat(deviceId).isNotEmpty()
+        assertThat(store.ensureDeviceId()).isEqualTo(deviceId)
+        assertThat(store.deviceId.first()).isEqualTo(deviceId)
+
+        store.setSyncCursor(42)
+        assertThat(store.syncCursor.first()).isEqualTo(42)
+
+        store.clearToken()
+        assertThat(store.syncCursor.first()).isEqualTo(0)
+        assertThat(store.deviceId.first()).isEqualTo(deviceId)
+    }
 }

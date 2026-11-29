@@ -48,6 +48,14 @@ class TrackEntity(
 
     @Column(name = "created_at", nullable = false)
     var createdAt: Long = System.currentTimeMillis() / 1000,
+
+    /** 整文件 SHA-256；同一用户重复内容由部分唯一索引做秒传去重。 */
+    @Column(name = "content_hash", length = 64)
+    var contentHash: String? = null,
+
+    /** 由服务端按文件头识别出的真实 MIME，不取客户端声明。 */
+    @Column(name = "mime_type", length = 64)
+    var mimeType: String? = null,
 )
 
 interface UserRepository : JpaRepository<UserEntity, Long> {
@@ -57,4 +65,5 @@ interface UserRepository : JpaRepository<UserEntity, Long> {
 
 interface TrackRepository : JpaRepository<TrackEntity, Long> {
     fun findAllByUserIdOrderByIdDesc(userId: Long): List<TrackEntity>
+    fun findByUserIdAndContentHash(userId: Long, contentHash: String): TrackEntity?
 }

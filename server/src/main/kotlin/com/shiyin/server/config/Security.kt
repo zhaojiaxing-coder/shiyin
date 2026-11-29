@@ -32,6 +32,7 @@ data class ShiyinProperties(
     val jwt: Jwt = Jwt(),
     val uploadDir: String = "./data/uploads",
     val maxUploadBytes: Long = 20L * 1024 * 1024,
+    val maxCoverBytes: Long = 5L * 1024 * 1024,
     val mail: Mail = Mail(),
 ) {
     data class Jwt(
@@ -117,7 +118,14 @@ class SecurityConfig(private val jwtAuthenticationFilter: JwtAuthenticationFilte
             .sessionManagement { it.sessionCreationPolicy(SessionCreationPolicy.STATELESS) }
             .authorizeHttpRequests { registry ->
                 registry
-                    .requestMatchers("/api/auth/register", "/api/auth/login", "/health").permitAll()
+                    .requestMatchers(
+                        "/api/auth/register",
+                        "/api/auth/login",
+                        "/api/auth/verify-code/send",
+                        "/api/auth/password-reset/request",
+                        "/api/auth/password-reset/confirm",
+                        "/health",
+                    ).permitAll()
                     .anyRequest().authenticated()
             }
             .exceptionHandling { handling ->

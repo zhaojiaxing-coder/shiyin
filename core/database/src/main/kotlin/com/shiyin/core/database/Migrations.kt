@@ -28,3 +28,33 @@ val MIGRATION_1_2 = object : Migration(1, 2) {
         )
     }
 }
+
+/**
+ * v2 → v3：新增跨设备同步 outbox。
+ *
+ * 用户明确要求「端侧 SQLite/Room 不动」的边界按最小放宽执行：只加这一张表，
+ * 不改收藏/歌单/历史/歌词的列，也不做 destructive migration。
+ */
+val MIGRATION_2_3 = object : Migration(2, 3) {
+    override fun migrate(db: SupportSQLiteDatabase) {
+        db.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `sync_outbox` (
+                `opId` TEXT NOT NULL,
+                `deviceId` TEXT NOT NULL,
+                `entity` TEXT NOT NULL,
+                `entityKey` TEXT NOT NULL,
+                `op` TEXT NOT NULL,
+                `payload` TEXT NOT NULL,
+                `logicalTs` INTEGER NOT NULL,
+                `updatedAtSec` INTEGER NOT NULL,
+                `syncedAtSec` INTEGER,
+                PRIMARY KEY(`opId`)
+            )
+            """.trimIndent(),
+        )
+        db.execSQL(
+            "CREATE INDEX IF NOT EXISTS `index_sync_outbox_syncedAtSec` ON `sync_outbox` (`syncedAtSec`)",
+        )
+    }
+}

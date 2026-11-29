@@ -2,8 +2,10 @@
 
 ## 目的
 
-在「端侧 SQLite/Room 不动」的前提下，把服务端从单用户上传登记扩展为支持真实多用户的曲库与跨设备同步后端。
-本规格只约束**设计决策与可运行骨架**，具体业务接口实现待 `docs/data-layer-design-2026-11-29.md` §11 开放问题确认后落地。
+在「端侧现有 6 张 Room 表不动」的前提下，把服务端从单用户上传登记扩展为支持真实多用户的曲库与跨设备同步后端。
+开放问题已按推荐默认值确认：允许端侧新增一张 outbox 表与 DataStore `device_id`；本地账号升级为服务器账号并绑定验证邮箱；
+歌曲用带时长分桶的 `match_key`；只同步元数据/歌单/历史，音频按需下载；冲突证据留在 payload。
+本轮已落地实体、接口与合并逻辑，UI 接入仍待后续。
 
 数据库：PostgreSQL 16（本地环境）；无 Flyway/Liquibase，DDL 为一次性脚本 `db/schema-postgresql.sql`，
 由容器首次启动执行，应用以 `ddl-auto=validate` 启动。
@@ -19,10 +21,15 @@
 | SPEC-DATA-05 | 账号合并：邮箱/手机号作为登录标识，散列存储；找回密码 token 一次性、15 分钟过期；请求与重置均防账号枚举 | P1 |
 | SPEC-DATA-06 | 所有跨用户表以 `user_id` 起头做复合主键/索引，用户注销级联清理 | P1 |
 | SPEC-DATA-07 | 设计规模：10 万注册用户、500 万曲目、日上传 1 万、日同步变更 60 万；索引按此取值，分区只在超阈值后启用 | P2 |
+| SPEC-DATA-08 | 邮箱/手机号验证码、标识验证、统一 identifier 登录与一次性找回密码 token；重置后设备内口令失效 | P1 |
+| SPEC-DATA-09 | 设备登记与同步 push/pull/status 接口；op_id 幂等、服务端重新打戳、按类型合并、游标可回放 | P1 |
+| SPEC-DATA-10 | 曲库元数据/歌词/封面读写接口；二进制落盘、DB 存路径与摘要、严格按 userId 隔离 | P2 |
+| SPEC-DATA-11 | 端侧仅新增 `sync_outbox` 一张 Room 表（v2→v3 手写迁移）+ DataStore device_id/同步游标 | P1 |
 
-## 接口（设计，未实现）
+## 接口（已实现，UI 待接入）
 
 见 `docs/data-layer-design-2026-11-29.md` §8。现有 `/api/auth/*`、`/api/tracks*` 保持兼容，新增同步与账号扩展接口。
+错误码追加 `invalid_identifier` / `identifier_taken` / `invalid_code` / `code_expired` / `too_many_attempts` / `token_expired` / `duplicate_track`。
 
 ## 数据处理
 
@@ -34,5 +41,6 @@
 
 ## 当前状态
 
-本轮交付 DDL、profile、compose、驱动依赖与设计文档；业务表尚无 JPA 实体/接口实现，
-`spec_check.py` 的追踪矩阵会显示这些需求**未被测试守护**，属于如实披露，不以空测试冒充覆盖。
+DDL、profile、compose、JPA 实体/仓储、控制器与合并服务均已落地；客户端新增 outbox 表、DataStore 字段、
+Retrofit 接口与最小同步仓库。`SPEC-DATA-01/02/07` 属于配置/规模设计项，仍无自动化守护（`tools/check_schema.py`
+只做结构自检），在验证文档如实披露；其余新增规格有接口级回归测试。

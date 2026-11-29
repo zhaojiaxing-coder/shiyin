@@ -9,8 +9,8 @@
 | --- | --- |
 | 有没有现成 Android 项目可改造 | 没有。lark-cli 检索到的「项目」全部是飞书模板示例；本地唯一 Android 工程是 IM 演示客户端，不适合改造（见 §2） |
 | 最终做了什么 | 新建独立开源项目 **拾音**：本地优先的音乐播放器，Kotlin + Compose + MVVM + 多模块 + SDD |
-| 代码规模 | 17 个 Gradle 子项目（含 `:server`）+ `build-logic`；131 个 Kotlin 文件；约 11602 行 |
-| 规格与测试 | 60 条规格（Gherkin），46 条有自动化守护，134 个用例（129 JVM/Robolectric/Spring + 5 仪器/UI） |
+| 代码规模 | 17 个 Gradle 子项目（含 `:server`）+ `build-logic`；143 个 Kotlin 文件；约 14326 行 |
+| 规格与测试 | 64 条规格（Gherkin），54 条有自动化守护，141 个用例（136 JVM/Robolectric/Spring + 5 仪器/UI） |
 | 状态 | 代码与文档完成；已推送至 Gitee 公开仓库 `have-a-cup-of-java11/shiyin`；**编译/测试未执行成功**（Gradle wrapper 分发下载被本机网络拒绝），静态检查已实测 |
 
 ## 2. 项目盘点与决策
@@ -104,7 +104,7 @@ shiyin/
 
 ## 8. 验证清单（摘要，完整版见 `docs/verification.md`）
 
-**已实测（不需要构建）**：依赖制品 15 个 POM 全 200；仓库连通 0.25/0.75s；JDK 17 + SDK 35 就绪；规格追踪 60 定义 / 46 引用 / 0 未定义；feature 无横向依赖、不直连 database/network；用例 134 个；模块 17 个（含 `:server`）；`git diff --check` 无空白错误。
+**已实测（不需要构建）**：依赖制品 15 个 POM 全 200；仓库连通 0.25/0.75s；JDK 17 + SDK 35 就绪；规格追踪 64 定义 / 54 引用 / 0 未定义；feature 无横向依赖、不直连 database/network；用例 141 个；DDL 结构自检 17 表 / 16 索引；模块 17 个（含 `:server`）；`git diff --check` 无空白错误。
 
 **未执行**：`assembleDebug`、`testDebugUnitTest`、`lintDebug`、`connectedDebugAndroidTest`、真机启动。因此本仓库**不声称构建通过**。
 

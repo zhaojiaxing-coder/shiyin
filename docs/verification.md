@@ -9,21 +9,21 @@
 | 1 | 工具链就绪 | `java -version`；`ls ~/Library/Android/sdk/platforms` | JDK 17.0.20.1；platform `android-35`，build-tools `34.0.0/35.0.0` |
 | 2 | 依赖制品可取（15 个 POM） | `curl -o /dev/null -w "%{http_code}" <pom-url>` | 全部 `200`（含 AGP 8.7.3、Kotlin 2.0.21、KSP 2.0.21-1.0.28、Compose BOM 2024.12.01、Media3 1.5.1、Room 2.6.1、Hilt 2.52、Retrofit 2.11.0、Turbine 1.2.0、Robolectric 4.14.1） |
 | 3 | Maven 仓库连通 | `curl https://dl.google.com/...`；`curl https://repo1.maven.org/...` | `200`，耗时 0.25s / 0.75s |
-| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 60 条、被引用 46 条、**未定义引用 0 条**；退出码 0 |
+| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 64 条、被引用 54 条、**未定义引用 0 条**；退出码 0 |
 | 5 | feature 无横向依赖 | `grep -rn 'project(":feature' feature/*/build.gradle.kts` | 无命中 |
 | 6 | feature 不直连 database/network | `grep -rn 'core:database\|core:network\|retrofit2' feature/*/build.gradle.kts` | 无命中 |
-| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 131 个 Kotlin 文件（不含 build-logic），全仓 11602 行 |
+| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 143 个 Kotlin 文件（不含 build-logic），全仓 14326 行 |
 | 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 17 个 Gradle 子项目 + `build-logic`（含独立的 `:server`） |
-| 9 | 用例数 | `grep -rE --include='*Test.kt' '@Test[[:space:]]*$' . \| wc -l` | 134 个：129 个 JVM/Robolectric/Spring + 5 个仪器/UI |
+| 9 | 用例数 | `grep -rE --include='*Test.kt' '@Test[[:space:]]*$' . \| wc -l` | 141 个：136 个 JVM/Robolectric/Spring + 5 个仪器/UI |
 | 10 | 补丁格式 | `git diff --check` | 无空白错误；退出码 0 |
 | 11 | Gradle 构建 | `./gradlew --version` | **失败**：下载 `gradle-8.11.1-bin.zip` 被网络拒绝（`Connection refused`）；系统 Gradle 9.7.1 离线缺少 `kotlin-dsl` 插件 |
 
-> 规格追踪覆盖：46/60 有自动化守护；其余 14 条中，7 条为系统级行为（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务、导入成功路径、导入权限），
-> 7 条为本轮新增的数据层规格（`SPEC-DATA-01`~`07`）——它们描述设计骨架与容量目标，尚无业务实现与测试守护，如实列示，不以空测试冒充覆盖。
+> 规格追踪覆盖：54/64 有自动化守护；其余 10 条中，7 条为系统级行为（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务、导入成功路径、导入权限），
+> 3 条为配置/容量设计项（`SPEC-DATA-01/02/07`，由 `tools/check_schema.py` 做结构自检但不算测试守护）。`SPEC-DATA-03~06/08~11` 已有接口级回归测试。
 
-| 12 | 数据层 DDL 结构 | `python3 tools/check_schema.py` | 16 张表 / 16 个索引 / 34 条语句；外键目标、索引列、括号与分号、BEGIN/COMMIT 全通过，退出码 0 |
+| 12 | 数据层 DDL 结构 | `python3 tools/check_schema.py` | 17 张表 / 16 个索引 / 35 条语句；外键目标、索引列、括号与分号、BEGIN/COMMIT 全通过，退出码 0 |
 
-> 数据层骨架自检（本轮实测）：`tools/spec_check.py` 输出 60 定义 / 46 引用 / 0 未定义。
+> 数据层骨架自检（本轮实测）：`tools/spec_check.py` 输出 64 定义 / 54 引用 / 0 未定义；`tools/check_schema.py` 输出 17 表 / 16 索引。
 > 本机 Docker daemon 未启动（`docker info` 报 socket 不存在），本机也无 psql / 数据库解析器，
 > 故 DDL 的**实际执行**与 profile 启动未能验证；按 §2.4 在有 Docker 的环境复核。
 
@@ -36,9 +36,9 @@ cd /Users/zhao/shiyin
 ./gradlew :app:assembleDebug --stacktrace
 #    期望：BUILD SUCCESSFUL，产物 app/build/outputs/apk/debug/app-debug.apk
 
-# 2.2 本地单元测试（JVM + Robolectric；与 2.3 的服务端测试合计 129 例）
+# 2.2 本地单元测试（JVM + Robolectric；与 2.3 的服务端测试合计 136 例）
 ./gradlew testDebugUnitTest
-#    期望：全绿；本轮新增 AuthValidator 中文密码拒绝、AccountViewModel 切换清会话两个回归用例
+#    期望：全绿；本轮新增 SessionStore device_id/游标重置回归用例，前轮还有中文密码与切换清会话用例
 
 # 2.2b UI / 仪器测试（需模拟器或真机，共 5 例）
 ./gradlew :feature:library:connectedDebugAndroidTest :app:connectedDebugAndroidTest
@@ -46,6 +46,8 @@ cd /Users/zhao/shiyin
 
 # 2.3 服务端（可选，独立进程；先跑测试再启动）
 ./gradlew :server:test
+#    期望：全绿；DataLayerIntegrationTest 覆盖账号验证/重置、op_id 幂等、
+#          add-wins 删除、播放计数累加、跨用户隔离、元数据/歌词/封面读写
 SHIYIN_JWT_SECRET="至少32字节随机串" ./gradlew :server:bootRun
 curl -s localhost:8080/health          # 期望 {"status":"ok","users":0,"tracks":0}
 # 冒烟：注册 → 登录 → me → 上传 → 列表
@@ -56,11 +58,19 @@ curl -s -X POST localhost:8080/api/auth/register -H 'Content-Type: application/j
 # 2.4 数据层骨架：本地 PostgreSQL（需 Docker daemon）
 docker compose up -d
 docker compose exec -T postgres pg_isready -U shiyin -d shiyin   # 期望 accepting connections
-#  首次启动会自动执行 server/src/main/resources/db/schema-postgresql.sql（16 表 / 16 索引）
+#  首次启动会自动执行 server/src/main/resources/db/schema-postgresql.sql（17 表 / 16 索引）
 SHIYIN_JWT_SECRET="至少32字节随机串" ./gradlew :server:bootRun --args='--spring.profiles.active=postgres'
 curl -s localhost:8080/health          # 期望 {"status":"ok","users":0,"tracks":0}
 #  期望：ddl-auto=validate 通过（DDL 已建表）；MailHog 收件箱 http://localhost:8025
-#  验证幂等/游标等 SQL：见 docs/data-layer-design-2026-11-29.md §7/§8（接口实现待开放问题确认）
+#  接口冒烟（token 取自注册/登录响应）：
+TOKEN=...
+curl -s -X POST localhost:8080/api/devices/register -H "Authorization: Bearer $TOKEN" \
+  -H 'Content-Type: application/json' -d '{"deviceId":"smoke-device","platform":"ANDROID"}'
+curl -s -X POST localhost:8080/api/sync/push -H "Authorization: Bearer $TOKEN" \
+  -H 'Content-Type: application/json' \
+  -d '{"deviceId":"smoke-device","changes":[{"opId":"smoke-1","logicalTs":1,"entity":"FAVORITE","entityKey":"song-A","op":"UPSERT","payload":{"songKey":"song-A"}}]}'
+#  期望：results[0].duplicate=false；再次提交同一 body 时 duplicate=true
+curl -s "localhost:8080/api/sync/pull?deviceId=smoke-device&since=0&limit=50" -H "Authorization: Bearer $TOKEN"
 
 # 2.5 静态检查
 ./gradlew lintDebug
@@ -68,8 +78,8 @@ curl -s localhost:8080/health          # 期望 {"status":"ok","users":0,"tracks
 
 # 2.6 规格追踪（CI 口径，未覆盖即失败）
 python3 tools/spec_check.py --strict
-#    期望：当前会因 14 条未覆盖而退出 1 —— 这是有意的诚实阈值，
-#    待 §3 的手工项与数据层接口实现后再收紧
+#    期望：当前会因 10 条未覆盖而退出 1 —— 这是有意的诚实阈值，
+#    待 §3 的手工项与 3 条配置/容量设计项有守护后再收紧
 
 # 2.7 发布包（需先在根目录创建 keystore.properties）
 ./gradlew :app:bundleRelease
@@ -83,7 +93,8 @@ python3 tools/spec_check.py --strict
 
 ## 3. 手工验收矩阵（UI / 系统级）
 
-> 标 ▲ 的 5 条是**尚无自动化守护**、必须人工确认的；其余行虽已有单测，但 UI 表现仍需肉眼走查。
+> 标 ▲ 的 7 条是**尚无自动化守护**、必须人工确认的；另有 3 条配置/容量设计项（`SPEC-DATA-01/02/07`）
+> 通过 `tools/check_schema.py` 做结构自检但不计入测试守护；其余行虽已有单测，UI 表现仍需肉眼走查。
 
 | SPEC | 步骤 | 期望 |
 | --- | --- | --- |

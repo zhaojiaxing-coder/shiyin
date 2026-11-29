@@ -3,6 +3,7 @@ package com.shiyin.server.web
 import com.shiyin.server.config.ShiyinProperties
 import com.shiyin.server.domain.TrackEntity
 import com.shiyin.server.domain.TrackRepository
+import org.springframework.dao.DataIntegrityViolationException
 import org.springframework.http.HttpStatus
 import org.springframework.http.ResponseEntity
 import org.springframework.security.core.annotation.AuthenticationPrincipal
@@ -19,6 +20,7 @@ import org.springframework.web.bind.annotation.RestController
 import org.springframework.web.multipart.MultipartFile
 import java.io.File
 import java.nio.file.Files
+import java.security.MessageDigest
 import java.util.UUID
 
 @RestController
@@ -68,6 +70,11 @@ class TrackController(
 
         // 不信任客户端声明的 Content-Type：按文件头判定真实格式，并据此决定落盘扩展名。
         val extension = detectAudioExtension(file)
+        val contentHash = sha256Hex(file)
+        // 同一用户重复上传同内容直接返回既有登记（秒传），不产生第二份文件/记录。
+        tracks.findByUserIdAndContentHash(userId, contentHash)?.let { existing ->
+            return ResponseEntity.ok(existing.toDto())
+        }
         val safeName = "${userId}-${UUID.randomUUID()}-${sanitize(displayName)}.$extension"
 
         val directory = try {
@@ -86,9 +93,18 @@ class TrackController(
                     title = displayName,
                     fileName = safeName,
                     sizeBytes = target.length(),
+                    contentHash = contentHash,
+                    mimeType = audioMime(extension),
                 ),
             )
             return ResponseEntity.status(HttpStatus.CREATED).body(saved.toDto())
+        } catch (error: DataIntegrityViolationException) {
+            target.delete()
+            // 并发上传同一内容时唯一索引会挡住第二个请求；返回既有登记即可。
+            tracks.findByUserIdAndContentHash(userId, contentHash)?.let { existing ->
+                return ResponseEntity.ok(existing.toDto())
+            }
+            throw ApiException(HttpStatus.CONFLICT, "duplicate_track", "重复上传冲突")
         } catch (error: Exception) {
             // 落盘或写库失败都要删掉半成品，避免产生无人引用的孤儿文件。
             target.delete()
@@ -157,6 +173,28 @@ class TrackController(
     private fun ByteArray.isMpegAudioFrame(): Boolean =
         size >= 2 && this[0] == 0xFF.toByte() && (this[1].toInt() and 0xE0) == 0xE0
 
+    /** 边读边算摘要，不把整首歌留在内存里。 */
+    private fun sha256Hex(file: MultipartFile): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        file.inputStream.use { input ->
+            val buffer = ByteArray(8192)
+            while (true) {
+                val read = input.read(buffer)
+                if (read < 0) break
+                digest.update(buffer, 0, read)
+            }
+        }
+        return digest.digest().joinToString("") { "%02x".format(it) }
+    }
+
+    private fun audioMime(extension: String): String = when (extension) {
+        "mp3" -> "audio/mpeg"
+        "m4a" -> "audio/mp4"
+        "wav" -> "audio/wav"
+        "ogg" -> "audio/ogg"
+        else -> "audio/flac"
+    }
+
     private companion object {
         const val MAX_TITLE_LENGTH = 200
         const val MAX_SAFE_NAME_LENGTH = 80
@@ -168,6 +206,8 @@ class TrackController(
         title = title,
         sizeBytes = sizeBytes,
         createdAt = createdAt,
+        contentHash = contentHash,
+        mimeType = mimeType,
     )
 }
 

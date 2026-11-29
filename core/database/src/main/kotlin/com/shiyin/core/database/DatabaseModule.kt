@@ -5,6 +5,7 @@ import com.shiyin.core.database.dao.FavoriteDao
 import com.shiyin.core.database.dao.HistoryDao
 import com.shiyin.core.database.dao.LyricDao
 import com.shiyin.core.database.dao.PlaylistDao
+import com.shiyin.core.database.dao.SyncOutboxDao
 import com.shiyin.core.database.dao.UserDao
 import dagger.Module
 import dagger.Provides
@@ -36,4 +37,7 @@ object DatabaseModule {
 
     @Provides
     fun provideUserDao(database: ShiyinDatabase): UserDao = database.userDao()
+
+    @Provides
+    fun provideSyncOutboxDao(database: ShiyinDatabase): SyncOutboxDao = database.syncOutboxDao()
 }
