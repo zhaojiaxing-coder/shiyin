@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      XML 页面需要自己的主题：Compose 页面用的是 ShiyinTheme，两者不共享。
+      继承平台主题可避免为一个页面引入 AppCompat。
+    -->
+    <style name="Theme.Shiyin.Xml" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

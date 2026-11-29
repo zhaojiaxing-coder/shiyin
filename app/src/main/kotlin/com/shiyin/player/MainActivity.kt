@@ -3,6 +3,7 @@ package com.shiyin.player
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.activity.enableEdgeToEdge
 import com.shiyin.core.media.PlaybackConnection
 import dagger.hilt.android.AndroidEntryPoint
@@ -15,6 +16,8 @@ class MainActivity : ComponentActivity() {
     lateinit var playbackConnection: PlaybackConnection
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // 必须在 setContentView 之前安装，闪屏才能被接管。
+        installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 

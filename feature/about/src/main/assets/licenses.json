@@ -1,0 +1,52 @@
+[
+  {
+    "name": "AndroidX / Jetpack",
+    "url": "https://github.com/androidx/androidx",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "Kotlin & kotlinx.coroutines",
+    "url": "https://github.com/Kotlin/kotlinx.coroutines",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "kotlinx.serialization",
+    "url": "https://github.com/Kotlin/kotlinx.serialization",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "Media3",
+    "url": "https://github.com/androidx/media",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "Hilt / Dagger",
+    "url": "https://github.com/google/dagger",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "Retrofit",
+    "url": "https://github.com/square/retrofit",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "OkHttp",
+    "url": "https://github.com/square/okhttp",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "Coil",
+    "url": "https://github.com/coil-kt/coil",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "lrclib",
+    "url": "https://lrclib.net",
+    "license": "公开接口，歌词版权归原作者"
+  },
+  {
+    "name": "iTunes Search API",
+    "url": "https://performance-partners.apple.com/search-api",
+    "license": "公开检索接口，封面版权归各自权利人"
+  }
+]

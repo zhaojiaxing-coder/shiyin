@@ -24,6 +24,9 @@ data object ProfileDestination
 data object PlayerDestination
 
 @Serializable
+data object AboutDestination
+
+@Serializable
 data class PlaylistDetailDestination(val playlistId: Long)
 
 /**

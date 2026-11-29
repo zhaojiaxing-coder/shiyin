@@ -50,6 +50,7 @@ fun ProfileRoute(
     onOpenPlaylist: (Long) -> Unit,
     onOpenFavorites: () -> Unit,
     onOpenRecent: () -> Unit,
+    onOpenAbout: () -> Unit,
     viewModel: ProfileViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
@@ -58,6 +59,7 @@ fun ProfileRoute(
         state = state,
         onOpenFavorites = onOpenFavorites,
         onOpenRecent = onOpenRecent,
+        onOpenAbout = onOpenAbout,
         onPlayFavorite = { song ->
             viewModel.playFavorite(song)
             onOpenPlayer()
@@ -81,6 +83,7 @@ fun ProfileScreen(
     state: ProfileUiState,
     onOpenFavorites: () -> Unit,
     onOpenRecent: () -> Unit,
+    onOpenAbout: () -> Unit,
     onPlayFavorite: (Song) -> Unit,
     onPlayRecent: (Song) -> Unit,
     onOpenPlaylist: (Long) -> Unit,
@@ -208,10 +211,15 @@ fun ProfileScreen(
         }
 
         item {
-            Column(modifier = Modifier.padding(16.dp)) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable(onClick = onOpenAbout)
+                    .padding(16.dp),
+            ) {
                 Text(text = "关于拾音", style = MaterialTheme.typography.titleSmall)
                 Text(
-                    text = "版本 0.1.0 · MIT · 一个用于学习现代 Android 架构的本地音乐播放器",
+                    text = "版本 0.1.0 · MIT · 开源许可、技术栈与本机数据说明",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(top = 4.dp),

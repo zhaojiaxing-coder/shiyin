@@ -10,4 +10,14 @@
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">true</item>
     </style>
+
+    <!--
+      Android 12+ 的系统启动画面；低版本由 core-splashscreen 提供兼容实现。
+      postSplashScreenTheme 指向真正的 App 主题，闪屏结束后自动切换。
+    -->
+    <style name="Theme.Shiyin.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand_indigo</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Shiyin</item>
+    </style>
 </resources>

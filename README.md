@@ -22,7 +22,21 @@
 | 搜索 | 本地即时搜索，300ms 防抖，标题前缀 > 标题 > 歌手 > 专辑的相关度排序 |
 | 歌词 | LRC 解析 + 当前行高亮；来自 lrclib，命中缓存后离线可用 |
 | 封面 | iTunes 公开检索，600×600，内存缓存 |
+| 关于 | 本机统计（曲目/收藏/歌单）、开源许可、技术栈说明；统计卡为 XML 布局嵌入 Compose |
 | 主题 | 三态主题 + Material You 动态取色（Android 12+） |
+
+## 为什么本地优先
+
+这不是一句口号，而是四条可验证的取舍：
+
+1. **数据本来就在设备上**。曲库的唯一真源是 MediaStore，把它复制到云端只增加一致性维护成本（扫描、删除、改名、多端冲突），不增加任何播放能力。
+2. **使用场景决定离线是硬约束**。地铁、电梯、飞机上网络不可靠；如果播放依赖联网，产品在最需要它的时候失效。
+3. **隐私成本为零**。不登录、不上传，就不需要账号体系、隐私政策与数据合规链路，也不需要向用户解释"你上传了什么"。
+4. **可验证性**。没有服务端意味着所有状态都在本机：测试、排障、复现都不依赖外部环境，这对学习项目尤其重要。
+
+代价同样明确：没有跨设备同步、没有推荐、没有社交。当这些成为核心需求时，「本地优先」应让位于「同步优先」——推翻条件写在 `docs/adr/0002-mediastore-as-source-of-truth.md`。
+
+界面上，主流程用 Compose，同时保留一条完整的 XML/View 链路（关于页统计卡、许可页），用于演示两套体系的双向互操作——这不是历史包袱，是刻意的技术覆盖（见 `docs/tech-coverage.md`）。
 
 ## 快速开始
 
@@ -55,8 +69,9 @@ core/
 feature/
   library/              曲库
   search/               搜索
-  profile/              我的 · 歌单详情
+  profile/              我的 · 歌单详情 · 收藏/最近全部
   player/               全屏播放器 · 迷你播放条
+  about/                关于 · 开源许可（XML + ViewBinding + RecyclerView + Espresso）
 build-logic/            5 个约定插件（application/library/feature/hilt/jvm）
 specs/                  SDD 规格（产品 + 7 个能力域）
 docs/                   调研 · 架构 · 验证清单 · 5 份 ADR
@@ -87,8 +102,8 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
      └──────────────── tools/spec_check.py 双向校验 ◄──────────────────────────┘
 ```
 
-- 35 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM}-nn`；
-- 31 条已有测试守护（75 个 JVM 用例 + 3 个 Compose UI 用例），其余 4 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
+- 38 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT}-nn`；
+- 33 条已有测试守护（79 个 JVM 用例 + 5 个 UI 用例），其余 5 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 
@@ -104,11 +119,14 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
 | 异步 | `core/common/AppDispatchers.kt`、`PlaybackConnection` 的 `callbackFlow`/轮询、`SearchViewModel` 的 `debounce` |
 | 架构分层 | `docs/architecture.md` + `build-logic` 的依赖注入约定 + 各模块 `build.gradle.kts` |
 | 测试 | `core/common/src/test`（纯函数）、`core/database/src/test`（Robolectric DAO）、`core/data/src/test`（用例） |
+| 经典 View 体系 | `feature/about`：XML 布局、ViewBinding、RecyclerView + ListAdapter、经典 Activity |
+| 互操作 | `AboutScreen` 的 `AndroidView`（Compose→View）、`activity_licenses.xml` 的 `ComposeView`（View→Compose） |
+| 后台任务 | `core/data/lyric/LyricCacheWorker`（WorkManager 周期任务 + 约束）、`ShiyinApplication` 的调度 |
 | 构建与发布 | `gradle/libs.versions.toml`、`build-logic/convention`、`app/build.gradle.kts`（R8/签名）、`.github/workflows/ci.yml` |
 
 ## 技术栈
 
-Kotlin 2.0.21 · Compose BOM 2024.12.01 · Material 3 · AGP 8.7.3 / Gradle 8.11.1 · Hilt 2.52（KSP）· Room 2.6.1 · DataStore 1.1.1 · Media3 1.5.1 · Retrofit 2.11 + kotlinx.serialization · Coil 2.7 · JUnit4/Truth/Turbine/MockK/Robolectric
+Kotlin 2.0.21 · Compose BOM 2024.12.01 · Material 3 · XML/View + ViewBinding · WorkManager · SplashScreen · Espresso · AGP 8.7.3 / Gradle 8.11.1 · Hilt 2.52（KSP）· Room 2.6.1 · DataStore 1.1.1 · Media3 1.5.1 · Retrofit 2.11 + kotlinx.serialization · Coil 2.7 · JUnit4/Truth/Turbine/MockK/Robolectric
 
 ## 文档
 
@@ -118,6 +136,7 @@ Kotlin 2.0.21 · Compose BOM 2024.12.01 · Material 3 · AGP 8.7.3 / Gradle 8.11
 | `docs/research.md` | 开源项目调研（NIA / UAMP / InnerTune / JetpackMvvm）与可借鉴点、放弃项的理由 |
 | `docs/architecture.md` | 分层、数据流、线程模型、错误策略、测试策略 |
 | `docs/verification.md` | 已实测项、待执行命令、手工验收矩阵、风险登记 |
+| `docs/tech-coverage.md` | Android 技术栈覆盖矩阵：已覆盖 / 本轮新增 / 未覆盖及原因 |
 | `docs/adr/` | 5 份架构决策记录 |
 | `specs/` | 产品与能力规格、任务拆解 |
 

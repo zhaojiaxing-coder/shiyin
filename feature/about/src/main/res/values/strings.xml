@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="licenses_title">开源许可</string>
+    <string name="licenses_subtitle">本应用基于以下开源项目构建</string>
+    <string name="licenses_compose_header">ComposeView 由 Compose 渲染，其余部分是 XML 布局</string>
+    <string name="stats_songs">曲目</string>
+    <string name="stats_favorites">收藏</string>
+    <string name="stats_playlists">歌单</string>
+    <string name="stats_zero">0</string>
+    <string name="stats_footer">统计来自本机曲库与本地数据库，不上传任何数据</string>
+</resources>

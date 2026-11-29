@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+
+        <!--
+          这个 Activity 用 XML + ViewBinding + RecyclerView 实现，
+          与 Compose 页面并存：Manifest、主题、View 体系都是标准写法。
+        -->
+        <activity
+            android:name=".LicensesActivity"
+            android:exported="false"
+            android:label="@string/licenses_title"
+            android:theme="@style/Theme.Shiyin.Xml" />
+
+    </application>
+
+</manifest>

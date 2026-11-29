@@ -31,6 +31,7 @@ import androidx.navigation.compose.rememberNavController
 import com.shiyin.core.datastore.ThemeMode
 import com.shiyin.core.designsystem.theme.ShiyinTheme
 import com.shiyin.core.model.Song
+import com.shiyin.feature.about.AboutRoute
 import com.shiyin.feature.library.LibraryRoute
 import com.shiyin.feature.player.MiniPlayer
 import com.shiyin.feature.player.PlayerRoute
@@ -39,6 +40,7 @@ import com.shiyin.feature.profile.ProfileRoute
 import com.shiyin.feature.profile.SongListRoute
 import com.shiyin.feature.profile.SongListSource
 import com.shiyin.feature.search.SearchRoute
+import com.shiyin.player.navigation.AboutDestination
 import com.shiyin.player.navigation.LibraryDestination
 import com.shiyin.player.navigation.PlaylistDetailDestination
 import com.shiyin.player.navigation.PlayerDestination
@@ -157,6 +159,7 @@ private fun ShiyinNavHost() {
                     onOpenRecent = {
                         navController.navigate(SongListDestination(SongListSource.RECENT.name))
                     },
+                    onOpenAbout = { navController.navigate(AboutDestination) },
                 )
             }
 
@@ -174,6 +177,10 @@ private fun ShiyinNavHost() {
                     onBack = { navController.popBackStack() },
                     onOpenPlayer = { navController.navigate(PlayerDestination) },
                 )
+            }
+
+            composable<AboutDestination> {
+                AboutRoute(onBack = { navController.popBackStack() })
             }
 
             composable<PlayerDestination> {

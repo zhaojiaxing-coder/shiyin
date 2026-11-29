@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  混合页面：标题与列表是 XML + RecyclerView，中间那块 ComposeView 由 Compose 渲染。
+  这是 View -> Compose 的互操作方向（Compose 嵌在既有布局里）。
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="24dp">
+
+    <TextView
+        android:id="@+id/license_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/licenses_title"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/license_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/license_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="24dp"
+        android:scrollbars="vertical" />
+
+</LinearLayout>

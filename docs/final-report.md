@@ -9,8 +9,8 @@
 | --- | --- |
 | 有没有现成 Android 项目可改造 | 没有。lark-cli 检索到的「项目」全部是飞书模板示例；本地唯一 Android 工程是 IM 演示客户端，不适合改造（见 §2） |
 | 最终做了什么 | 新建独立开源项目 **拾音**：本地优先的音乐播放器，Kotlin + Compose + MVVM + 多模块 + SDD |
-| 代码规模 | 14 个 Gradle 子项目 + `build-logic`；79 个业务/测试 Kotlin 文件；约 7400 行（含 build-logic 与测试） |
-| 规格与测试 | 35 条规格（Gherkin），31 条有自动化守护，78 个用例（75 JVM/Robolectric + 3 Compose UI） |
+| 代码规模 | 15 个 Gradle 子项目 + `build-logic`；88 个业务/测试 Kotlin 文件；约 7980 行（含 build-logic 与测试） |
+| 规格与测试 | 38 条规格（Gherkin），33 条有自动化守护，84 个用例（79 JVM/Robolectric + 5 仪器/UI） |
 | 状态 | 代码与文档完成；已推送至 Gitee 公开仓库 `have-a-cup-of-java11/shiyin`；**未编译、未测试、未运行**（按要求） |
 
 ## 2. 项目盘点与决策
@@ -65,6 +65,8 @@ app ──> feature:*（零横向依赖）──> core:*（单向）
 | 6 | 歌词选优：容差内同步优先，容差外取全局最接近 | `core/data/lyric/LyricRepository.kt` | 「同步但错歌」比「没有歌词」更糟 |
 | 7 | 在线补全默认开启、可关闭；关闭后零请求 | `core/data/settings`、`ArtworkRepository` | 离线可用优先，且只用公开接口（ADR-0004） |
 | 8 | 权限按 SDK 分支，永久拒绝跳系统设置 | `app/…/permission/MediaPermissions.kt` | 13+ 用 `READ_MEDIA_AUDIO`，用错会「已授权仍读不到歌」 |
+| 9 | Compose ↔ XML 双向互操作 | `feature/about` | 主流程 Compose；统计卡用 `AndroidView` 挂 XML，许可页用 `ComposeView` 反向嵌入 |
+| 10 | 歌词缓存清理交给 WorkManager | `core/data/lyric/LyricCacheWorker` | 进程被杀后仍能被系统调度；`@EntryPoint` 取依赖，不引入 HiltWorkerFactory |
 
 ## 6. SDD 落地
 
@@ -76,7 +78,7 @@ specs/*.md（35 条 SPEC + Gherkin）──> 实现 ──(// Spec: SPEC-XXX-nn)
 
 - 引用不存在的需求 ID → 脚本退出码 1（防止「测试写了个假规格号」）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`；
-- 当前 31/35 有自动化守护，剩余 4 条为纯系统行为（后台播放、控制手势、队列跳转、冷启动恢复），在 `docs/verification.md` §3 以 ▲ 标注，**不伪装为已覆盖**。
+- 当前 33/38 有自动化守护，剩余 5 条为系统行为（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务），在 `docs/verification.md` §3 以 ▲ 标注，**不伪装为已覆盖**。
 
 ## 7. 项目结构
 
@@ -93,7 +95,7 @@ shiyin/
 │   ├── data/               仓储实现 · 用例 · 映射
 │   ├── media/              MediaSessionService · 连接层 · 快照/队列
 │   └── designsystem/       主题 · 色彩 · 空/错/载组件
-├── feature/                library · search · profile · player
+├── feature/                library · search · profile · player · about
 ├── build-logic/            5 个约定插件
 ├── specs/                  产品 + 7 个能力域 + 任务拆解 + 追踪矩阵
 ├── docs/                   调研 · 架构 · 验证 · 5 份 ADR · 本文
@@ -102,11 +104,11 @@ shiyin/
 
 ## 8. 验证清单（摘要，完整版见 `docs/verification.md`）
 
-**已实测（不需要构建）**：依赖制品 15 个 POM 全 200；仓库连通 0.25/0.75s；JDK 17 + SDK 35 就绪；规格追踪 35 定义 / 31 引用 / 0 未定义；feature 无横向依赖、不直连 database/network；用例 78 个；模块 14 个。
+**已实测（不需要构建）**：依赖制品 15 个 POM 全 200；仓库连通 0.25/0.75s；JDK 17 + SDK 35 就绪；规格追踪 38 定义 / 33 引用 / 0 未定义；feature 无横向依赖、不直连 database/network；用例 84 个；模块 15 个。
 
 **未执行**：`assembleDebug`、`testDebugUnitTest`、`lintDebug`、`connectedDebugAndroidTest`、真机启动。因此本仓库**不声称构建通过**。
 
-**手工矩阵**：17 条，覆盖权限三态、后台/锁屏、拔耳机、队列跳转、冷启动恢复、三主题、断网零请求、加入歌单、歌单重命名、查看全部、搜索历史持久化等。
+**手工矩阵**：20 条，覆盖权限三态、后台/锁屏、拔耳机、队列跳转、冷启动恢复、三主题、断网零请求、加入歌单、歌单重命名、查看全部、搜索历史持久化等。
 
 ## 9. 已知限制
 

@@ -4,6 +4,8 @@
 
 | 需求 ID | 规格文件 | 需求 | 覆盖测试 |
 | --- | --- | --- | --- |
+| SPEC-ABOUT-01 | `080-about.md` | 关于页展示本机统计（曲目 / 收藏 / 歌单），统计卡为 XML 布局经 `AndroidView` 嵌入 | `feature/about/src/test/kotlin/com/shiyin/feature/about/StatsCardLayoutTest.kt` |
+| SPEC-ABOUT-02 | `080-about.md` | 许可清单页为 XML + ViewBinding + RecyclerView，数据来自 `assets/licenses.json`，页内嵌 ComposeView | `app/src/androidTest/kotlin/com/shiyin/player/LicensesActivityTest.kt`<br>`feature/about/src/test/kotlin/com/shiyin/feature/about/LicenseRepositoryTest.kt` |
 | SPEC-COLLECT-01 | `040-collection.md` | 收藏可一键切换，重复点击不会产生脏数据 | `core/database/src/test/kotlin/com/shiyin/core/database/FavoriteDaoTest.kt` |
 | SPEC-COLLECT-02 | `040-collection.md` | 歌单追加歌曲按插入顺序递增 position，同一首不重复入表 | `core/database/src/test/kotlin/com/shiyin/core/database/PlaylistDaoTest.kt` |
 | SPEC-COLLECT-03 | `040-collection.md` | 歌单列表展示歌曲数；删除歌单级联删除关联 | `core/database/src/test/kotlin/com/shiyin/core/database/PlaylistDaoTest.kt` |
@@ -15,6 +17,7 @@
 | SPEC-ENRICH-02 | `050-enrichment.md` | 歌词优先取有时间轴的版本，按时长容差选优 | `core/data/src/test/kotlin/com/shiyin/core/data/lyric/LyricRepositoryTest.kt` |
 | SPEC-ENRICH-03 | `050-enrichment.md` | 封面按时长/标题校验后取 600x600，并做内存缓存 | `core/data/src/test/kotlin/com/shiyin/core/data/artwork/ArtworkRepositoryTest.kt` |
 | SPEC-ENRICH-04 | `050-enrichment.md` | LRC 解析支持多时间戳、1~3 位小数、乱序、元信息标签 | `core/common/src/test/kotlin/com/shiyin/core/common/LrcParserTest.kt` |
+| SPEC-ENRICH-05 | `050-enrichment.md` | 歌词缓存按 60 天保留期由 WorkManager 定期清理（电量不低时执行） | — |
 | SPEC-LIB-01 | `010-library.md` | 通过 MediaStore 读取本机音频，过滤掉时长 < 30s 的提示音/录音 | `feature/library/src/test/kotlin/com/shiyin/feature/library/LibraryViewModelTest.kt` |
 | SPEC-LIB-02 | `010-library.md` | 媒体库变化时自动刷新，不要求用户手动下拉 | `feature/library/src/androidTest/kotlin/com/shiyin/feature/library/LibraryScreenTest.kt`<br>`feature/library/src/test/kotlin/com/shiyin/feature/library/LibraryViewModelTest.kt` |
 | SPEC-LIB-03 | `010-library.md` | 列表头部展示歌曲数与总时长 | `core/common/src/test/kotlin/com/shiyin/core/common/FormattersTest.kt` |

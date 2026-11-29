@@ -1,32 +1,42 @@
 package com.shiyin.player
 
 import android.app.Application
-import com.shiyin.core.data.lyric.LyricCacheCleaner
+import androidx.work.Constraints
+import androidx.work.ExistingPeriodicWorkPolicy
+import androidx.work.PeriodicWorkRequestBuilder
+import androidx.work.WorkManager
+import com.shiyin.core.data.lyric.LyricCacheWorker
 import dagger.hilt.android.HiltAndroidApp
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.launch
-import javax.inject.Inject
+import java.util.concurrent.TimeUnit
 
 @HiltAndroidApp
 class ShiyinApplication : Application() {
 
-    @Inject
-    lateinit var lyricCacheCleaner: LyricCacheCleaner
-
-    /**
-     * 应用级协程作用域：只承载「不随页面消失」的后台任务。
-     * 用 SupervisorJob，避免某个任务失败连带取消其它任务。
-     */
-    private val applicationScope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
-
     override fun onCreate() {
         super.onCreate()
+        scheduleLyricCacheCleanup()
+    }
 
-        // 启动即清理过期歌词缓存：放在后台，不阻塞首帧；失败也不影响任何功能。
-        applicationScope.launch {
-            runCatching { lyricCacheCleaner.runOnce() }
-        }
+    /**
+     * 歌词缓存清理改为 WorkManager 定期任务：
+     * 相比在 Application 里起一个协程，它能在进程被杀后仍被系统调度，
+     * 也能声明「电量不低」这类约束。
+     *
+     * KEEP 策略保证重复冷启动不会堆叠出多个任务。
+     */
+    private fun scheduleLyricCacheCleanup() {
+        val request = PeriodicWorkRequestBuilder<LyricCacheWorker>(1, TimeUnit.DAYS)
+            .setConstraints(
+                Constraints.Builder()
+                    .setRequiresBatteryNotLow(true)
+                    .build(),
+            )
+            .build()
+
+        WorkManager.getInstance(this).enqueueUniquePeriodicWork(
+            LyricCacheWorker.UNIQUE_NAME,
+            ExistingPeriodicWorkPolicy.KEEP,
+            request,
+        )
     }
 }

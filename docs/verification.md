@@ -9,14 +9,14 @@
 | 1 | 工具链就绪 | `java -version`；`ls ~/Library/Android/sdk/platforms` | JDK 17.0.20.1；platform `android-35`，build-tools `34.0.0/35.0.0` |
 | 2 | 依赖制品可取（15 个 POM） | `curl -o /dev/null -w "%{http_code}" <pom-url>` | 全部 `200`（含 AGP 8.7.3、Kotlin 2.0.21、KSP 2.0.21-1.0.28、Compose BOM 2024.12.01、Media3 1.5.1、Room 2.6.1、Hilt 2.52、Retrofit 2.11.0、Turbine 1.2.0、Robolectric 4.14.1） |
 | 3 | Maven 仓库连通 | `curl https://dl.google.com/...`；`curl https://repo1.maven.org/...` | `200`，耗时 0.25s / 0.75s |
-| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 35 条、被引用 31 条、**未定义引用 0 条**；退出码 0 |
+| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 38 条、被引用 33 条、**未定义引用 0 条**；退出码 0 |
 | 5 | feature 无横向依赖 | `grep -rn 'project(":feature' feature/*/build.gradle.kts` | 无命中 |
 | 6 | feature 不直连 database/network | `grep -rn 'core:database\|core:network\|retrofit2' feature/*/build.gradle.kts` | 无命中 |
-| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 79 个业务/测试 Kotlin 文件（不含 build-logic），全仓 7400 行 |
-| 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 14 个 Gradle 子项目 + `build-logic` |
-| 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 78 个：75 个 JVM/Robolectric + 3 个 Compose UI |
+| 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 88 个业务/测试 Kotlin 文件（不含 build-logic），全仓 7981 行 |
+| 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 15 个 Gradle 子项目 + `build-logic` |
+| 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 84 个：79 个 JVM/Robolectric + 5 个仪器/UI |
 
-> 规格追踪覆盖：31/35 有自动化守护；其余 4 条（后台播放、控制手势、队列跳转、冷启动恢复）为纯系统级行为，见 §3 手工矩阵。
+> 规格追踪覆盖：33/38 有自动化守护；其余 5 条（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务）为系统级行为，见 §3 手工矩阵。
 
 ## 2. 待执行（本机第一次跑，按此顺序）
 
@@ -27,15 +27,15 @@ cd /Users/zhao/shiyin
 ./gradlew :app:assembleDebug --stacktrace
 #    期望：BUILD SUCCESSFUL，产物 app/build/outputs/apk/debug/app-debug.apk
 
-# 2.2 单元测试（JVM + Robolectric，共 75 例）
+# 2.2 单元测试（JVM + Robolectric，共 79 例）
 ./gradlew testDebugUnitTest
 #    期望：app(8) core:common(11) core:model(2) core:data(21) core:database(10)
 #          core:datastore(8) core:media(3) feature:library(4) feature:profile(4)
-#          feature:search(4) 全绿
+#          feature:search(4) feature:about(4) 全绿
 
-# 2.2b UI 测试（需模拟器或真机，共 3 例）
-./gradlew :feature:library:connectedDebugAndroidTest
-#    期望：LibraryScreenTest 3 例通过
+# 2.2b UI / 仪器测试（需模拟器或真机，共 5 例）
+./gradlew :feature:library:connectedDebugAndroidTest :app:connectedDebugAndroidTest
+#    期望：LibraryScreenTest 3 例（Compose）+ LicensesActivityTest 2 例（Espresso）通过
 
 # 2.3 静态检查
 ./gradlew lintDebug
@@ -43,7 +43,7 @@ cd /Users/zhao/shiyin
 
 # 2.4 规格追踪（CI 口径，未覆盖即失败）
 python3 tools/spec_check.py --strict
-#    期望：当前会因 4 条未覆盖而退出 1 —— 这是有意的诚实阈值，
+#    期望：当前会因 5 条未覆盖而退出 1 —— 这是有意的诚实阈值，
 #    待 §3 的手工项转为自动化后再收紧
 
 # 2.5 发布包（需先在根目录创建 keystore.properties）
@@ -58,7 +58,7 @@ python3 tools/spec_check.py --strict
 
 ## 3. 手工验收矩阵（UI / 系统级）
 
-> 标 ▲ 的 4 条是**尚无自动化守护**、必须人工确认的；其余行虽已有单测，但 UI 表现仍需肉眼走查。
+> 标 ▲ 的 5 条是**尚无自动化守护**、必须人工确认的；其余行虽已有单测，但 UI 表现仍需肉眼走查。
 
 | SPEC | 步骤 | 期望 |
 | --- | --- | --- |
@@ -80,6 +80,9 @@ python3 tools/spec_check.py --strict
 | SPEC-SETTINGS-02 | API 26 设备打开动态取色 | 使用品牌色，不崩溃 |
 | SPEC-SETTINGS-03 | 关闭联网开关后播放 | 抓包零请求；封面占位、歌词"暂无" |
 | SPEC-SEARCH-04 | 搜索两次后杀掉进程再进入搜索页 | 「最近搜索」顺序保留，重复关键词置顶不重复 |
+| SPEC-ABOUT-01 | 打开「我的 → 关于拾音」 | 统计卡三个数字与曲库/收藏/歌单一致；卡片由 XML 渲染 |
+| SPEC-ABOUT-02 | 点「开源许可」 | 标题、ComposeView 头部、RecyclerView 同时可见；返回正常 |
+| ▲ SPEC-ENRICH-05 | 启动后 `adb shell dumpsys jobscheduler \| grep shiyin` | 存在 `lyric-cache-cleanup` 周期任务，约束为「电量不低」 |
 | SPEC-PERM-01 | Android 14 首次进入，允许媒体 | 曲库 2 秒内出内容 |
 | SPEC-PERM-02 | 拒绝通知权限后播放 | 音频正常，无通知，不反复弹窗 |
 | SPEC-PERM-03 | 勾选"不再询问"后点"去授权" | 跳系统设置；返回后曲库自动刷新 |

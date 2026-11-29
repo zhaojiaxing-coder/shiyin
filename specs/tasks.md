@@ -82,6 +82,18 @@
 | 7.4 | 抽出 `:core:testing`，消除 4 份重复的 MainDispatcherRule | 工程组织 | 完成 |
 | 7.5 | 测试补齐：搜索历史 5 例、查看全部 4 例、搜索提交 1 例 | 追踪矩阵 31/35 | 完成 |
 
+## 阶段 8：双 UI 体系与后台任务（第五轮）
+
+| # | 任务 | 对应规格 | 状态 |
+| --- | --- | --- | --- |
+| 8.1 | 新增 `:feature:about`：关于页（Compose）+ 统计卡（XML，经 AndroidView 嵌入） | ABOUT-01 | 完成 |
+| 8.2 | 许可页：XML + ViewBinding + RecyclerView + ListAdapter，页内嵌 ComposeView | ABOUT-02 | 完成 |
+| 8.3 | 许可数据放 assets + kotlinx.serialization 解析，失败退化为空列表 | ABOUT-02 | 完成 |
+| 8.4 | 歌词缓存清理改为 WorkManager 周期任务（电量约束、唯一任务、EntryPoint 注入） | ENRICH-05 | 完成 |
+| 8.5 | 接入 SplashScreen API（Android 12+ 与低版本兼容） | 体验 | 完成 |
+| 8.6 | 测试：布局契约 2 例、许可解析 2 例、Espresso 2 例 | 追踪矩阵 33/38 | 完成 |
+| 8.7 | 技术栈覆盖盘点与缺口说明 | `docs/tech-coverage.md` | 完成 |
+
 ## 未纳入本期（有意延后）
 
 | 项 | 原因 | 触发条件 |
