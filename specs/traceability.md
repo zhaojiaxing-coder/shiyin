@@ -20,6 +20,13 @@
 | SPEC-COLLECT-05 | `040-collection.md` | 可从曲库/搜索把歌曲加入已有歌单，或新建歌单并加入 | `app/src/test/kotlin/com/shiyin/player/playlist/AddToPlaylistViewModelTest.kt` |
 | SPEC-COLLECT-06 | `040-collection.md` | 歌单可重命名，名称校验与创建一致（去空白、非空、≤40 字） | `core/data/src/test/kotlin/com/shiyin/core/data/collection/CollectionRepositoryTest.kt` |
 | SPEC-COLLECT-07 | `040-collection.md` | 收藏与最近播放支持「查看全部」，顺序与来源一致（收藏时间 / 播放时间倒序） | `feature/profile/src/test/kotlin/com/shiyin/feature/profile/SongListViewModelTest.kt` |
+| SPEC-DATA-01 | `130-data-layer.md` | 服务端采用 PostgreSQL 16，本地由 docker compose 起库；H2 仅保留给 JVM 测试 | — |
+| SPEC-DATA-02 | `130-data-layer.md` | 基线 DDL 兼容现有 `users`/`tracks` 列，`ddl-auto=validate` 可通过；新能力落在独立表 | — |
+| SPEC-DATA-03 | `130-data-layer.md` | 曲库模型覆盖元数据、歌词原文、封面元数据；封面/音频二进制落盘，DB 存路径与摘要 | — |
+| SPEC-DATA-04 | `130-data-layer.md` | 跨设备同步采用变更日志 + 幂等键 + 拉取游标；收藏/歌单歌曲用 OR-Set（add-wins），歌单名用 LWW，播放次数用累加计数，删除用 tombstone | — |
+| SPEC-DATA-05 | `130-data-layer.md` | 账号合并：邮箱/手机号作为登录标识，散列存储；找回密码 token 一次性、15 分钟过期；请求与重置均防账号枚举 | — |
+| SPEC-DATA-06 | `130-data-layer.md` | 所有跨用户表以 `user_id` 起头做复合主键/索引，用户注销级联清理 | — |
+| SPEC-DATA-07 | `130-data-layer.md` | 设计规模：10 万注册用户、500 万曲目、日上传 1 万、日同步变更 60 万；索引按此取值，分区只在超阈值后启用 | — |
 | SPEC-ENRICH-01 | `050-enrichment.md` | 用「歌手+标题+秒级时长」生成稳定匹配键 | `core/model/src/test/kotlin/com/shiyin/core/model/SongTest.kt` |
 | SPEC-ENRICH-02 | `050-enrichment.md` | 歌词优先取有时间轴的版本，按时长容差选优 | `core/data/src/test/kotlin/com/shiyin/core/data/lyric/LyricRepositoryTest.kt` |
 | SPEC-ENRICH-03 | `050-enrichment.md` | 封面按时长/标题校验后取 600x600，并做内存缓存 | `core/data/src/test/kotlin/com/shiyin/core/data/artwork/ArtworkRepositoryTest.kt` |

@@ -32,11 +32,20 @@ data class ShiyinProperties(
     val jwt: Jwt = Jwt(),
     val uploadDir: String = "./data/uploads",
     val maxUploadBytes: Long = 20L * 1024 * 1024,
+    val mail: Mail = Mail(),
 ) {
     data class Jwt(
         val secret: String = "",
         val issuer: String = "shiyin-server",
         val ttlSeconds: Long = 86_400,
+    )
+
+    /** 找回密码发信配置；本地由 MailHog 捕获，默认空 host 表示不启用邮件。 */
+    data class Mail(
+        val host: String = "",
+        val port: Int = 25,
+        val from: String = "no-reply@shiyin.local",
+        val resetBaseUrl: String = "http://localhost:8080/reset-password",
     )
 }
 

@@ -1,0 +1,29 @@
+# 本地 PostgreSQL profile：与默认 H2 配置隔离，不引入 Flyway/Liquibase。
+# 启动前先由 docker compose 执行 schema-postgresql.sql 建表；本 profile 只做 validate。
+spring:
+  datasource:
+    url: ${SHIYIN_DB_URL:jdbc:postgresql://localhost:5432/shiyin}
+    driver-class-name: org.postgresql.Driver
+    username: ${SHIYIN_DB_USER:shiyin}
+    password: ${SHIYIN_DB_PASSWORD:shiyin}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  sql:
+    init:
+      mode: never
+
+shiyin:
+  jwt:
+    secret: ${SHIYIN_JWT_SECRET}
+    issuer: shiyin-server
+    ttl-seconds: 86400
+  upload-dir: ${SHIYIN_UPLOADS:./data/uploads}
+  max-upload-bytes: 20971520
+  mail:
+    # 本地用 MailHog，界面 http://localhost:8025
+    host: ${SHIYIN_MAIL_HOST:localhost}
+    port: ${SHIYIN_MAIL_PORT:1025}
+    from: ${SHIYIN_MAIL_FROM:no-reply@shiyin.local}
+    reset-base-url: ${SHIYIN_RESET_BASE_URL:http://localhost:8080/reset-password}

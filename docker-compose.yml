@@ -1,0 +1,31 @@
+# 本地环境：PostgreSQL 16 + MailHog（找回密码邮件捕获）
+# 启动：docker compose up -d
+# 建表：脚本由 postgres 容器首次启动自动执行（挂载到 docker-entrypoint-initdb.d）
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: shiyin-postgres
+    environment:
+      POSTGRES_DB: shiyin
+      POSTGRES_USER: shiyin
+      POSTGRES_PASSWORD: shiyin
+    ports:
+      - "5432:5432"
+    volumes:
+      - shiyin-pgdata:/var/lib/postgresql/data
+      - ./server/src/main/resources/db/schema-postgresql.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shiyin -d shiyin"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  mailhog:
+    image: mailhog/mailhog:v1.0.1
+    container_name: shiyin-mailhog
+    ports:
+      - "1025:1025"  # SMTP
+      - "8025:8025"  # Web 收件箱
+
+volumes:
+  shiyin-pgdata:
