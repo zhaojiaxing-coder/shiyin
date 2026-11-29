@@ -24,6 +24,7 @@ dependencies {
     implementation(project(":feature:profile"))
     implementation(project(":feature:player"))
     implementation(project(":feature:about"))
+    implementation(project(":feature:auth"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)

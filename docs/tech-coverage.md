@@ -24,7 +24,11 @@
 | 本地存储 | Room（实体/DAO/事务/Flow 查询） | 已有 | `core/database` |
 | 本地存储 | DataStore Preferences（设置 + 搜索历史 JSON） | 已有 | `core/datastore` |
 | 本地存储 | **assets 读取 + JSON 解析** | 本轮新增 | `feature/about/LicenseRepository` |
-| 本地存储 | **SAF 导出/导入（CreateDocument / OpenDocument）+ 流式读写与大小上限** | **本轮新增** | `core/data/backup`、`feature/profile` |
+| 本地存储 | SAF 导出/导入（CreateDocument / OpenDocument）+ 流式读写与大小上限 | 已有 | `core/data/backup`、`feature/profile` |
+| 本地存储 | **Room 迁移 v1→v2（手写 Migration + 唯一索引）** | **本轮新增** | `core/database/Migrations.kt` |
+| 安全 | **口令散列（PBKDF2-HMAC-SHA256 + 随机盐 + 常量时间比较）** | **本轮新增** | `core/data/auth/PasswordHasher.kt` |
+| 安全 | **设备内账号 + 会话持久化 + 准入控制** | **本轮新增** | `core/data/auth`、`core/datastore/SessionStore.kt` |
+| 文件 | **写入 MediaStore（IS_PENDING 两阶段提交 + 同名去重）** | **本轮新增** | `core/data/importer/ImportRepository.kt` |
 | 兼容性 | **文件格式版本化（schemaVersion 校验 + 未知字段容忍）** | **本轮新增** | `core/data/backup/BackupCodec` |
 | 异步 | Coroutines / Flow / 防抖 / 并发拉取 | 已有 | `core/common`、`feature/*` |
 | 异步 | **WorkManager（周期任务 + 约束 + 唯一任务）** | **本轮新增** | `core/data/lyric/LyricCacheWorker`、`ShiyinApplication` |

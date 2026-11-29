@@ -8,7 +8,7 @@
                        └────────────┬─────────────┘
         ┌───────────────┬───────────┼───────────┬───────────────┐
         │               │           │           │               │
- :feature:library  :feature:search  │  :feature:profile  :feature:player  :feature:about
+ :feature:library  :feature:search  │  :feature:profile  :feature:player  :feature:about  :feature:auth
         │               │           │           │               │
         └───────────────┴───────────┼───────────┴───────────────┘
                                     │
@@ -28,6 +28,10 @@
 ```
 
 > 依赖方向只有一个：**上层依赖下层，feature 之间零依赖**。跨 feature 跳转由 `:app` 用 lambda 串联。
+
+**账号与导入**：`:feature:auth` 与 `:feature:profile` 的账号区各自注入 `:core:data` 的 `AuthRepository`，
+互不引用；账号是**设备内账号**（Room `users` 表 + DataStore 会话指针），没有服务端，详见 `specs/100-account.md`。
+音频导入走 MediaStore 两阶段写入，曲库仍只有 MediaStore 一个真源（`specs/110-import.md`）。
 
 | 模块 | 类型 | 职责 | 不允许出现的东西 |
 | --- | --- | --- | --- |

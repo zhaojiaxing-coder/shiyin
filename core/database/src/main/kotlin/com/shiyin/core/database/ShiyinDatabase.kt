@@ -8,11 +8,13 @@ import com.shiyin.core.database.dao.FavoriteDao
 import com.shiyin.core.database.dao.HistoryDao
 import com.shiyin.core.database.dao.LyricDao
 import com.shiyin.core.database.dao.PlaylistDao
+import com.shiyin.core.database.dao.UserDao
 import com.shiyin.core.database.entity.FavoriteEntity
 import com.shiyin.core.database.entity.LyricEntity
 import com.shiyin.core.database.entity.PlayHistoryEntity
 import com.shiyin.core.database.entity.PlaylistEntity
 import com.shiyin.core.database.entity.PlaylistSongEntity
+import com.shiyin.core.database.entity.UserEntity
 
 /**
  * 本地库只承载「用户数据 + 缓存」，不承载曲库本身。
@@ -27,8 +29,9 @@ import com.shiyin.core.database.entity.PlaylistSongEntity
         PlaylistSongEntity::class,
         PlayHistoryEntity::class,
         LyricEntity::class,
+        UserEntity::class,
     ],
-    version = 1,
+    version = 2,
     exportSchema = true,
 )
 abstract class ShiyinDatabase : RoomDatabase() {
@@ -37,11 +40,14 @@ abstract class ShiyinDatabase : RoomDatabase() {
     abstract fun playlistDao(): PlaylistDao
     abstract fun historyDao(): HistoryDao
     abstract fun lyricDao(): LyricDao
+    abstract fun userDao(): UserDao
 
     companion object {
         private const val NAME = "shiyin.db"
 
         fun build(context: Context): ShiyinDatabase =
-            Room.databaseBuilder(context, ShiyinDatabase::class.java, NAME).build()
+            Room.databaseBuilder(context, ShiyinDatabase::class.java, NAME)
+                .addMigrations(MIGRATION_1_2)
+                .build()
     }
 }

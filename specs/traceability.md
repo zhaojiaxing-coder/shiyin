@@ -6,6 +6,10 @@
 | --- | --- | --- | --- |
 | SPEC-ABOUT-01 | `080-about.md` | 关于页展示本机统计（曲目 / 收藏 / 歌单），统计卡为 XML 布局经 `AndroidView` 嵌入 | `feature/about/src/test/kotlin/com/shiyin/feature/about/StatsCardLayoutTest.kt` |
 | SPEC-ABOUT-02 | `080-about.md` | 许可清单页为 XML + ViewBinding + RecyclerView，数据来自 `assets/licenses.json`，页内嵌 ComposeView | `app/src/androidTest/kotlin/com/shiyin/player/LicensesActivityTest.kt`<br>`feature/about/src/test/kotlin/com/shiyin/feature/about/LicenseRepositoryTest.kt` |
+| SPEC-ACCOUNT-01 | `100-account.md` | 注册/登录表单校验：用户名 3–20 位（中文/字母/数字/下划线）、密码 ≥8 位且含字母与数字、两次密码一致 | `core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthRepositoryTest.kt`<br>`core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthValidatorTest.kt` |
+| SPEC-ACCOUNT-02 | `100-account.md` | 口令以 PBKDF2-HMAC-SHA256（10 万次迭代 + 16 字节随机盐）存储，任何界面与数据库都不出现明文 | `core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthRepositoryTest.kt`<br>`core/data/src/test/kotlin/com/shiyin/core/data/auth/PasswordHasherTest.kt` |
+| SPEC-ACCOUNT-03 | `100-account.md` | 登录失败统一提示「用户名或密码错误」，不区分用户是否存在；重复用户名提示已被占用 | `core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthRepositoryTest.kt` |
+| SPEC-ACCOUNT-04 | `100-account.md` | 会话持久化：登录后重启应用仍保持登录，退出登录清除会话 | `core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthRepositoryTest.kt` |
 | SPEC-BACKUP-01 | `090-backup.md` | 通过 SAF 把收藏与歌单导出为单个 JSON 文件（`application/json`，不需要存储权限） | `core/data/src/test/kotlin/com/shiyin/core/data/backup/BackupCodecTest.kt` |
 | SPEC-BACKUP-02 | `090-backup.md` | 导入前完整校验：空内容、结构损坏、版本不支持、空歌单名一律拒绝，且不产生部分写入 | `core/data/src/test/kotlin/com/shiyin/core/data/backup/BackupCodecTest.kt` |
 | SPEC-BACKUP-03 | `090-backup.md` | 恢复时的冲突处理：重名歌单追加「（导入）」，重复歌曲去重，已存在的收藏不重复切换 | `core/data/src/test/kotlin/com/shiyin/core/data/backup/BackupNamingTest.kt` |
@@ -21,6 +25,9 @@
 | SPEC-ENRICH-03 | `050-enrichment.md` | 封面按时长/标题校验后取 600x600，并做内存缓存 | `core/data/src/test/kotlin/com/shiyin/core/data/artwork/ArtworkRepositoryTest.kt` |
 | SPEC-ENRICH-04 | `050-enrichment.md` | LRC 解析支持多时间戳、1~3 位小数、乱序、元信息标签 | `core/common/src/test/kotlin/com/shiyin/core/common/LrcParserTest.kt` |
 | SPEC-ENRICH-05 | `050-enrichment.md` | 歌词缓存按 60 天保留期由 WorkManager 定期清理（电量不低时执行） | — |
+| SPEC-IMPORT-01 | `110-import.md` | 通过 SAF 选择音频（`audio/*`），复制进 `Music/Shiyin` 并写入 MediaStore，完成后曲库自动出现该曲 | — |
+| SPEC-IMPORT-02 | `110-import.md` | 导入前校验类型与大小：非音频、空文件、超过 100MB 直接拒绝；同名文件追加序号不覆盖；失败给出可读原因 | `core/data/src/test/kotlin/com/shiyin/core/data/importer/ImportValidatorTest.kt` |
+| SPEC-IMPORT-03 | `110-import.md` | 准入控制：未登录不允许导入；Android 9 及以下缺写入权限时提示授权 | — |
 | SPEC-LIB-01 | `010-library.md` | 通过 MediaStore 读取本机音频，过滤掉时长 < 30s 的提示音/录音 | `feature/library/src/test/kotlin/com/shiyin/feature/library/LibraryViewModelTest.kt` |
 | SPEC-LIB-02 | `010-library.md` | 媒体库变化时自动刷新，不要求用户手动下拉 | `feature/library/src/androidTest/kotlin/com/shiyin/feature/library/LibraryScreenTest.kt`<br>`feature/library/src/test/kotlin/com/shiyin/feature/library/LibraryViewModelTest.kt` |
 | SPEC-LIB-03 | `010-library.md` | 列表头部展示歌曲数与总时长 | `core/common/src/test/kotlin/com/shiyin/core/common/FormattersTest.kt` |

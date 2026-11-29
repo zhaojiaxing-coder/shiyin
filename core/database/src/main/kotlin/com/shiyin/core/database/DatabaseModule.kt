@@ -5,6 +5,7 @@ import com.shiyin.core.database.dao.FavoriteDao
 import com.shiyin.core.database.dao.HistoryDao
 import com.shiyin.core.database.dao.LyricDao
 import com.shiyin.core.database.dao.PlaylistDao
+import com.shiyin.core.database.dao.UserDao
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -32,4 +33,7 @@ object DatabaseModule {
 
     @Provides
     fun provideLyricDao(database: ShiyinDatabase): LyricDao = database.lyricDao()
+
+    @Provides
+    fun provideUserDao(database: ShiyinDatabase): UserDao = database.userDao()
 }

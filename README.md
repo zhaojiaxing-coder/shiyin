@@ -22,6 +22,8 @@
 | 搜索 | 本地即时搜索，300ms 防抖，标题前缀 > 标题 > 歌手 > 专辑的相关度排序 |
 | 歌词 | LRC 解析 + 当前行高亮；来自 lrclib，命中缓存后离线可用 |
 | 封面 | iTunes 公开检索，600×600，内存缓存 |
+| 账号 | 设备内注册/登录（Room + PBKDF2-HMAC-SHA256，10 万次迭代 + 随机盐），会话持久化 |
+| 导入 | 登录后把本地音频导入系统媒体库（MediaStore，10+ 免存储权限），曲库自动刷新 |
 | 备份 | 收藏与歌单导出为 JSON（SAF，无需存储权限）；导入前完整校验，重名歌单自动改名 |
 | 关于 | 本机统计（曲目/收藏/歌单）、开源许可、技术栈说明；统计卡为 XML 布局嵌入 Compose |
 | 主题 | 三态主题 + Material You 动态取色（Android 12+） |
@@ -73,6 +75,7 @@ feature/
   profile/              我的 · 歌单详情 · 收藏/最近全部
   player/               全屏播放器 · 迷你播放条
   about/                关于 · 开源许可（XML + ViewBinding + RecyclerView + Espresso）
+  auth/                 登录 / 注册（设备内账号，PBKDF2 存储）
 build-logic/            5 个约定插件（application/library/feature/hilt/jvm）
 specs/                  SDD 规格（产品 + 7 个能力域）
 docs/                   调研 · 架构 · 验证清单 · 5 份 ADR
@@ -103,8 +106,8 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
      └──────────────── tools/spec_check.py 双向校验 ◄──────────────────────────┘
 ```
 
-- 41 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP}-nn`；
-- 36 条已有测试守护（94 个 JVM 用例 + 5 个 UI 用例），其余 5 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
+- 48 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP,ACCOUNT,IMPORT}-nn`；
+- 41 条已有测试守护（114 个 JVM 用例 + 5 个 UI 用例），其余 7 条为系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 

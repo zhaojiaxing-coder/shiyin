@@ -45,6 +45,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.shiyin.core.common.formatDuration
 import com.shiyin.core.designsystem.component.SectionHeader
 import com.shiyin.core.designsystem.component.ShiyinDivider
+import com.shiyin.core.data.auth.Account
 import com.shiyin.core.datastore.ThemeMode
 import com.shiyin.core.model.Playlist
 import com.shiyin.core.model.Song
@@ -56,8 +57,10 @@ fun ProfileRoute(
     onOpenFavorites: () -> Unit,
     onOpenRecent: () -> Unit,
     onOpenAbout: () -> Unit,
+    onOpenAuth: () -> Unit,
     viewModel: ProfileViewModel = hiltViewModel(),
     backupViewModel: BackupViewModel = hiltViewModel(),
+    accountViewModel: AccountViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val context = LocalContext.current
@@ -70,6 +73,24 @@ fun ProfileRoute(
     val importLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.OpenDocument(),
     ) { uri -> uri?.let(backupViewModel::import) }
+
+    val account by accountViewModel.account.collectAsStateWithLifecycle()
+
+    // 音频导入：OpenDocument 只筛音频，Android 10+ 写媒体库不需要存储权限。
+    val audioImportLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument(),
+    ) { uri -> uri?.let(accountViewModel::import) }
+
+    val accountEvent by accountViewModel.event.collectAsStateWithLifecycle()
+    LaunchedEffect(accountEvent) {
+        val event = accountEvent ?: return@LaunchedEffect
+        val text = when (event) {
+            is AccountEvent.Imported -> "已导入：${event.displayName}"
+            is AccountEvent.Message -> event.text
+        }
+        Toast.makeText(context, text, Toast.LENGTH_LONG).show()
+        accountViewModel.consumeEvent()
+    }
 
     val backupEvent by backupViewModel.event.collectAsStateWithLifecycle()
     LaunchedEffect(backupEvent) {
@@ -84,6 +105,10 @@ fun ProfileRoute(
 
     ProfileScreen(
         state = state,
+        account = account,
+        onOpenAuth = onOpenAuth,
+        onLogout = accountViewModel::logout,
+        onImportAudio = { audioImportLauncher.launch(arrayOf(AUDIO_MIME_TYPE)) },
         onOpenFavorites = onOpenFavorites,
         onOpenRecent = onOpenRecent,
         onOpenAbout = onOpenAbout,
@@ -110,6 +135,10 @@ fun ProfileRoute(
 @Composable
 fun ProfileScreen(
     state: ProfileUiState,
+    account: Account?,
+    onOpenAuth: () -> Unit,
+    onLogout: () -> Unit,
+    onImportAudio: () -> Unit,
     onOpenFavorites: () -> Unit,
     onOpenRecent: () -> Unit,
     onOpenAbout: () -> Unit,
@@ -205,6 +234,43 @@ fun ProfileScreen(
         }
 
         item { ShiyinDivider(modifier = Modifier.padding(vertical = 8.dp)) }
+        item { SectionHeader(title = "账号") }
+        if (account == null) {
+            item {
+                ActionRow(
+                    title = "登录 / 注册",
+                    subtitle = "账号只保存在本机；登录后才能导入音频",
+                    onClick = onOpenAuth,
+                )
+            }
+        } else {
+            item {
+                ActionRow(
+                    title = account.username,
+                    subtitle = "已登录 · 本机账号",
+                    onClick = onOpenAuth,
+                )
+            }
+            item {
+                ActionRow(
+                    title = "退出登录",
+                    subtitle = "歌单与收藏仍保留在本机",
+                    onClick = onLogout,
+                )
+            }
+        }
+        item {
+            ActionRow(
+                title = "导入音频",
+                subtitle = if (account == null) {
+                    "需要先登录；支持 mp3 / m4a / flac / ogg / wav"
+                } else {
+                    "把本地音频复制进系统媒体库，曲库会自动刷新"
+                },
+                onClick = onImportAudio,
+            )
+        }
+
         item { SectionHeader(title = "数据备份") }
         item {
             ActionRow(
@@ -503,6 +569,7 @@ private fun ThemeMode.label(): String = when (this) {
 
 private const val SECTION_PREVIEW = 5
 private const val BACKUP_MIME_TYPE = "application/json"
+private const val AUDIO_MIME_TYPE = "audio/*"
 
 /** 默认文件名带日期，避免用户多次导出时互相覆盖（SAF 不覆盖已有文件）。 */
 private fun defaultBackupFileName(): String =
