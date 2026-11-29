@@ -15,6 +15,9 @@ import java.io.IOException
 import javax.inject.Inject
 import javax.inject.Singleton
 
+/** 远端账号的本地快照：服务端暂时不可达时仍可展示已登录身份。 */
+data class StoredRemoteUser(val id: Long, val username: String)
+
 /**
  * 当前登录会话。
  *
@@ -46,20 +49,44 @@ class SessionStore @Inject constructor(
         context.settingsDataStore.edit { preferences -> preferences[Keys.TOKEN] = token }
     }
 
-    /** 只清远端令牌：切回本机账号时不应把本地 userId 也一起清掉。 */
+    /** 最近一次成功校验的远端身份；仅在有 token 时才有意义。 */
+    val remoteUser: Flow<StoredRemoteUser?> = context.settingsDataStore.data
+        .catch { throwable -> if (throwable is IOException) emit(emptyPreferences()) else throw throwable }
+        .map { preferences ->
+            val id = preferences[Keys.REMOTE_USER_ID]?.takeIf { it > 0 } ?: return@map null
+            val username = preferences[Keys.REMOTE_USERNAME]?.takeIf { it.isNotBlank() } ?: return@map null
+            StoredRemoteUser(id, username)
+        }
+
+    suspend fun setRemoteUser(user: StoredRemoteUser) = withContext(dispatchers.io) {
+        context.settingsDataStore.edit { preferences ->
+            preferences[Keys.REMOTE_USER_ID] = user.id
+            preferences[Keys.REMOTE_USERNAME] = user.username
+        }
+    }
+
+    /** 只清远端登录态：令牌失效时连身份快照一起清，切回本机账号不碰本地 userId。 */
     suspend fun clearToken() = withContext(dispatchers.io) {
-        context.settingsDataStore.edit { preferences -> preferences.remove(Keys.TOKEN) }
+        context.settingsDataStore.edit { preferences ->
+            preferences.remove(Keys.TOKEN)
+            preferences.remove(Keys.REMOTE_USER_ID)
+            preferences.remove(Keys.REMOTE_USERNAME)
+        }
     }
 
     suspend fun clear() = withContext(dispatchers.io) {
         context.settingsDataStore.edit { preferences ->
             preferences.remove(Keys.CURRENT_USER)
             preferences.remove(Keys.TOKEN)
+            preferences.remove(Keys.REMOTE_USER_ID)
+            preferences.remove(Keys.REMOTE_USERNAME)
         }
     }
 
     private object Keys {
         val CURRENT_USER = longPreferencesKey("current_user_id")
         val TOKEN = stringPreferencesKey("server_token")
+        val REMOTE_USER_ID = longPreferencesKey("remote_user_id")
+        val REMOTE_USERNAME = stringPreferencesKey("remote_username")
     }
 }

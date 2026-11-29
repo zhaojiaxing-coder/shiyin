@@ -65,7 +65,13 @@ class PlaybackConnection @Inject constructor(
     private val playerListener = object : Player.Listener {
 
         override fun onIsPlayingChanged(isPlaying: Boolean) {
-            if (isPlaying) startTicker() else stopTicker()
+            if (isPlaying) {
+                // 同一首歌重试成功后不会触发切歌回调，这里补一次错误清除。
+                _snapshot.update { it.copy(errorMessage = null) }
+                startTicker()
+            } else {
+                stopTicker()
+            }
             publish()
         }
 

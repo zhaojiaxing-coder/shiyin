@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | SPEC-ABOUT-01 | `080-about.md` | 关于页展示本机统计（曲目 / 收藏 / 歌单），统计卡为 XML 布局经 `AndroidView` 嵌入 | `feature/about/src/test/kotlin/com/shiyin/feature/about/StatsCardLayoutTest.kt` |
 | SPEC-ABOUT-02 | `080-about.md` | 许可清单页为 XML + ViewBinding + RecyclerView，数据来自 `assets/licenses.json`，页内嵌 ComposeView | `app/src/androidTest/kotlin/com/shiyin/player/LicensesActivityTest.kt`<br>`feature/about/src/test/kotlin/com/shiyin/feature/about/LicenseRepositoryTest.kt` |
-| SPEC-ACCOUNT-01 | `100-account.md` | 注册/登录表单校验：用户名 3–20 位（中文/字母/数字/下划线）、密码 ≥8 位且含字母与数字、两次密码一致 | `core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthRepositoryTest.kt`<br>`core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthValidatorTest.kt` |
+| SPEC-ACCOUNT-01 | `100-account.md` | 注册/登录表单校验：用户名 3–20 位（中文/字母/数字/下划线）、密码 8–64 位且含 ASCII 字母与数字、两次密码一致 | `core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthRepositoryTest.kt`<br>`core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthValidatorTest.kt` |
 | SPEC-ACCOUNT-02 | `100-account.md` | 口令以 PBKDF2-HMAC-SHA256（10 万次迭代 + 16 字节随机盐）存储，任何界面与数据库都不出现明文 | `core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthRepositoryTest.kt`<br>`core/data/src/test/kotlin/com/shiyin/core/data/auth/PasswordHasherTest.kt` |
 | SPEC-ACCOUNT-03 | `100-account.md` | 登录失败统一提示「用户名或密码错误」，不区分用户是否存在；重复用户名提示已被占用 | `core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthRepositoryTest.kt` |
 | SPEC-ACCOUNT-04 | `100-account.md` | 会话持久化：登录后重启应用仍保持登录，退出登录清除会话 | `core/data/src/test/kotlin/com/shiyin/core/data/auth/AuthRepositoryTest.kt` |
@@ -50,9 +50,9 @@
 | SPEC-SEARCH-03 | `030-search.md` | 多关键词为「与」语义；拉丁字母大小写不敏感 | `core/data/src/test/kotlin/com/shiyin/core/data/usecase/SearchSongsUseCaseTest.kt`<br>`feature/search/src/test/kotlin/com/shiyin/feature/search/SearchViewModelTest.kt` |
 | SPEC-SEARCH-04 | `030-search.md` | 搜索历史持久化：去空白、置顶、大小写去重、最多 6 条、可清空 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SearchHistoryStoreTest.kt`<br>`feature/search/src/test/kotlin/com/shiyin/feature/search/SearchViewModelTest.kt` |
 | SPEC-SERVER-01 | `120-server.md` | `POST /api/auth/register`、`POST /api/auth/login` 返回 JWT；`GET /api/auth/me` 凭 Bearer token 返回当前用户 | `server/src/test/kotlin/com/shiyin/server/ApiIntegrationTest.kt` |
-| SPEC-SERVER-02 | `120-server.md` | 校验与错误码：用户名 3–20 位中文/字母/数字/下划线、密码 8–64 位含字母数字；重复用户名 409、密码错 401（不区分用户是否存在） | `server/src/test/kotlin/com/shiyin/server/ApiIntegrationTest.kt` |
+| SPEC-SERVER-02 | `120-server.md` | 校验与错误码：用户名 3–20 位中文/字母/数字/下划线、密码 8–64 位含字母数字；重复用户名 409、密码错 401（不区分用户是否存在） | `server/src/test/kotlin/com/shiyin/server/ApiIntegrationTest.kt`<br>`server/src/test/kotlin/com/shiyin/server/web/AuthControllerTest.kt` |
 | SPEC-SERVER-03 | `120-server.md` | 鉴权与上传：无 token 访问受保护接口 401；`POST /api/tracks` 仅接受 `audio/*`、≤20MB，非音频 415 | `server/src/test/kotlin/com/shiyin/server/ApiIntegrationTest.kt` |
-| SPEC-SERVER-04 | `120-server.md` | 客户端账号来源可切换（LOCAL ↔ REMOTE），切换后需重新登录；REMOTE 模式下展示「上传到服务器」入口 | — |
+| SPEC-SERVER-04 | `120-server.md` | 客户端账号来源可切换（LOCAL ↔ REMOTE），切换时清除两个来源的会话并要求重新登录；REMOTE 模式下展示「上传到服务器」入口 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SessionStoreTest.kt`<br>`feature/profile/src/test/kotlin/com/shiyin/feature/profile/AccountViewModelTest.kt` |
 | SPEC-SERVER-05 | `120-server.md` | 上传的文件可按 id 下载，且仅本人可访问（越权返回 403） | `server/src/test/kotlin/com/shiyin/server/ApiIntegrationTest.kt` |
 | SPEC-SETTINGS-01 | `060-settings.md` | 主题三态：跟随系统 / 浅色 / 深色 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |
 | SPEC-SETTINGS-02 | `060-settings.md` | 动态取色开关（Android 12+ 生效，低版本自动忽略） | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |

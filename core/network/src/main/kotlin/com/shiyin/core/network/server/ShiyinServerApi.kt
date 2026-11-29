@@ -6,6 +6,7 @@ import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.MultipartBody
 import okhttp3.OkHttpClient
 import okhttp3.RequestBody
+import okhttp3.ResponseBody
 import retrofit2.Retrofit
 import retrofit2.converter.kotlinx.serialization.asConverterFactory
 import retrofit2.http.Body
@@ -14,6 +15,8 @@ import retrofit2.http.Header
 import retrofit2.http.Multipart
 import retrofit2.http.POST
 import retrofit2.http.Part
+import retrofit2.http.Path
+import retrofit2.http.Streaming
 import java.util.concurrent.TimeUnit
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -66,6 +69,14 @@ interface ShiyinServerApi {
 
     @GET("api/tracks")
     suspend fun tracks(@Header("Authorization") authorization: String): List<ServerTrackDto>
+
+    /** 按 id 下载自己的上传；服务端已做 userId 隔离，越权返回 403。 */
+    @Streaming
+    @GET("api/tracks/{id}/file")
+    suspend fun download(
+        @Header("Authorization") authorization: String,
+        @Path("id") id: Long,
+    ): ResponseBody
 }
 
 /**

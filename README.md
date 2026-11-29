@@ -109,7 +109,7 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
 ```
 
 - 53 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP,ACCOUNT,IMPORT,SERVER}-nn`；
-- 45 条已有测试守护（122 个 JVM 用例 + 5 个 UI 用例），其余 8 条为系统级行为，列在 `docs/verification.md` 的手工矩阵；
+- 46 条已有测试守护（129 个 JVM 用例 + 5 个 UI 用例），其余 7 条为系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 

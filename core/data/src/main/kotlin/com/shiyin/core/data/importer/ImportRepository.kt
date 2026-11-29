@@ -102,8 +102,9 @@ class DefaultImportRepository @Inject constructor(
 
     private fun copyToMediaStore(uri: Uri, name: String, mime: String): ImportedTrack {
         val resolver = context.contentResolver
+        val finalName = uniqueName(name)
         val values = ContentValues().apply {
-            put(MediaStore.Audio.Media.DISPLAY_NAME, uniqueName(name))
+            put(MediaStore.Audio.Media.DISPLAY_NAME, finalName)
             put(MediaStore.Audio.Media.MIME_TYPE, mime)
             put(MediaStore.Audio.Media.RELATIVE_PATH, "${Environment.DIRECTORY_MUSIC}/$FOLDER")
             put(MediaStore.Audio.Media.IS_PENDING, 1)
@@ -118,14 +119,14 @@ class DefaultImportRepository @Inject constructor(
             val output = resolver.openOutputStream(target)
                 ?: throw ImportException(ImportError.FAILED, "无法写入媒体库")
 
-            input.use { source -> output.use { sink -> source.copyTo(sink) } }
+            val copiedBytes = input.use { source -> output.use { sink -> source.copyTo(sink) } }
 
             // 只有落盘完成才把 IS_PENDING 清零，避免曲库扫到半截文件。
             values.clear()
             values.put(MediaStore.Audio.Media.IS_PENDING, 0)
             resolver.update(target, values, null, null)
 
-            return ImportedTrack(uri = target, displayName = name, sizeBytes = 0L)
+            return ImportedTrack(uri = target, displayName = finalName, sizeBytes = copiedBytes)
         } catch (error: Exception) {
             resolver.delete(target, null, null)
             throw error

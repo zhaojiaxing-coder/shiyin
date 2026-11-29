@@ -20,8 +20,8 @@ spring:
 
 shiyin:
   jwt:
-    # 生产必须通过环境变量覆盖；默认值只用于本地开发。
-    secret: ${SHIYIN_JWT_SECRET:dev-only-secret-change-me-please-32bytes}
+    # 必填且至少 32 字节：不再提供公开默认密钥，缺失时直接拒绝启动。
+    secret: ${SHIYIN_JWT_SECRET}
     issuer: shiyin-server
     ttl-seconds: 86400
   upload-dir: ${SHIYIN_UPLOADS:./data/uploads}

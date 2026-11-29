@@ -9,9 +9,9 @@
 | --- | --- |
 | 有没有现成 Android 项目可改造 | 没有。lark-cli 检索到的「项目」全部是飞书模板示例；本地唯一 Android 工程是 IM 演示客户端，不适合改造（见 §2） |
 | 最终做了什么 | 新建独立开源项目 **拾音**：本地优先的音乐播放器，Kotlin + Compose + MVVM + 多模块 + SDD |
-| 代码规模 | 17 个 Gradle 子项目（含 `:server`）+ `build-logic`；122 个 Kotlin 文件；约 11115 行 |
-| 规格与测试 | 53 条规格（Gherkin），45 条有自动化守护，127 个用例（122 JVM/Robolectric/Spring + 5 仪器/UI） |
-| 状态 | 代码与文档完成；已推送至 Gitee 公开仓库 `have-a-cup-of-java11/shiyin`；**未编译、未测试、未运行**（按要求） |
+| 代码规模 | 17 个 Gradle 子项目（含 `:server`）+ `build-logic`；131 个 Kotlin 文件；约 11602 行 |
+| 规格与测试 | 53 条规格（Gherkin），46 条有自动化守护，134 个用例（129 JVM/Robolectric/Spring + 5 仪器/UI） |
+| 状态 | 代码与文档完成；已推送至 Gitee 公开仓库 `have-a-cup-of-java11/shiyin`；**编译/测试未执行成功**（Gradle wrapper 分发下载被本机网络拒绝），静态检查已实测 |
 
 ## 2. 项目盘点与决策
 
@@ -78,7 +78,7 @@ specs/*.md（35 条 SPEC + Gherkin）──> 实现 ──(// Spec: SPEC-XXX-nn)
 
 - 引用不存在的需求 ID → 脚本退出码 1（防止「测试写了个假规格号」）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`；
-- 当前 45/53 有自动化守护，剩余 5 条为系统行为（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务），在 `docs/verification.md` §3 以 ▲ 标注，**不伪装为已覆盖**。
+- 当前 46/53 有自动化守护，剩余 7 条为系统行为（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务、导入成功路径、导入权限），在 `docs/verification.md` §3 以 ▲ 标注，**不伪装为已覆盖**。
 
 ## 7. 项目结构
 
@@ -104,7 +104,7 @@ shiyin/
 
 ## 8. 验证清单（摘要，完整版见 `docs/verification.md`）
 
-**已实测（不需要构建）**：依赖制品 15 个 POM 全 200；仓库连通 0.25/0.75s；JDK 17 + SDK 35 就绪；规格追踪 41 定义 / 36 引用 / 0 未定义；feature 无横向依赖、不直连 database/network；用例 127 个；模块 17 个（含 `:server`）。
+**已实测（不需要构建）**：依赖制品 15 个 POM 全 200；仓库连通 0.25/0.75s；JDK 17 + SDK 35 就绪；规格追踪 53 定义 / 46 引用 / 0 未定义；feature 无横向依赖、不直连 database/network；用例 134 个；模块 17 个（含 `:server`）；`git diff --check` 无空白错误。
 
 **未执行**：`assembleDebug`、`testDebugUnitTest`、`lintDebug`、`connectedDebugAndroidTest`、真机启动。因此本仓库**不声称构建通过**。
 

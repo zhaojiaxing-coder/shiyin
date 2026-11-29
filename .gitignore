@@ -9,10 +9,12 @@ keystore.properties
 *.jks
 *.keystore
 
-# IDE
+# IDE / Python 工具缓存
 .idea/
 *.iml
 .DS_Store
+__pycache__/
+*.pyc
 
 # 服务端运行产物（H2 数据库与上传文件），绝不入库
 /data/*.db

@@ -4,9 +4,11 @@ import android.content.Context
 import android.net.Uri
 import android.provider.OpenableColumns
 import com.shiyin.core.common.AppDispatchers
+import com.shiyin.core.common.runCatchingCancellable
 import com.shiyin.core.datastore.AuthBackend
 import com.shiyin.core.datastore.BackendStore
 import com.shiyin.core.datastore.SessionStore
+import com.shiyin.core.datastore.StoredRemoteUser
 import com.shiyin.core.network.server.ServerApiProvider
 import com.shiyin.core.network.server.ServerErrorDto
 import com.shiyin.core.network.server.ServerLoginRequest
@@ -25,11 +27,11 @@ import okhttp3.MediaType
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.RequestBody
 import okio.BufferedSink
-import okio.source
 import java.io.InputStream
 import okhttp3.MultipartBody
 import okhttp3.RequestBody.Companion.toRequestBody
 import retrofit2.HttpException
+import java.io.IOException
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -67,15 +69,22 @@ class RemoteAuthRepository @Inject constructor(
     override val currentAccount: Flow<Account?> = sessionStore.token
         .map { token ->
             if (token.isNullOrBlank()) return@map null
-            runCatching {
+            val cached = sessionStore.remoteUser.first()
+            var unauthorized = false
+            runCatchingCancellable {
                 val user = apiProvider.api(backendStore.baseUrl.first()).me("Bearer $token")
+                sessionStore.setRemoteUser(StoredRemoteUser(user.id, user.username))
                 Account(id = user.id, username = user.username)
             }.onFailure { throwable ->
                 // 令牌过期/被吊销：清掉本地令牌，避免每次重组都拿废 token 重试。
                 if (throwable is HttpException && throwable.code() == 401) {
+                    unauthorized = true
                     sessionStore.clearToken()
                 }
-            }.getOrNull()
+            }.getOrElse {
+                // 服务端不可达不代表已登出：保留上次成功校验的账号快照，本地导入不受影响。
+                if (unauthorized) null else cached?.let { Account(it.id, it.username) }
+            }
         }
         .flowOn(dispatchers.io)
 
@@ -91,13 +100,14 @@ class RemoteAuthRepository @Inject constructor(
                 return@withContext AuthResult.Failure(AuthError.PASSWORD_MISMATCH)
             }
 
-            runCatching {
+            runCatchingCancellable {
                 apiProvider.api(backendStore.baseUrl.first()).register(
                     ServerRegisterRequest(AuthValidator.normalizeUsername(username), password),
                 )
             }.fold(
                 onSuccess = { response ->
                     sessionStore.setToken(response.token)
+                    sessionStore.setRemoteUser(StoredRemoteUser(response.user.id, response.user.username))
                     AuthResult.Success(Account(response.user.id, response.user.username))
                 },
                 onFailure = { AuthResult.Failure(it.toAuthError()) },
@@ -106,13 +116,14 @@ class RemoteAuthRepository @Inject constructor(
 
     override suspend fun login(username: String, password: String): AuthResult =
         withContext(dispatchers.io) {
-            runCatching {
+            runCatchingCancellable {
                 apiProvider.api(backendStore.baseUrl.first()).login(
                     ServerLoginRequest(AuthValidator.normalizeUsername(username), password),
                 )
             }.fold(
                 onSuccess = { response ->
                     sessionStore.setToken(response.token)
+                    sessionStore.setRemoteUser(StoredRemoteUser(response.user.id, response.user.username))
                     AuthResult.Success(Account(response.user.id, response.user.username))
                 },
                 onFailure = { AuthResult.Failure(it.toAuthError()) },
@@ -201,10 +212,12 @@ class DefaultServerUploadRepository @Inject constructor(
 ) : ServerUploadRepository {
 
     override suspend fun upload(uri: Uri): Result<String> = withContext(dispatchers.io) {
-        runCatching {
+        runCatchingCancellable {
             val token = sessionStore.token.first() ?: error("请先登录服务器账号")
             val meta = queryMeta(uri)
-            require(meta.size in 1..MAX_BYTES) { "文件需小于 ${MAX_BYTES / 1024 / 1024}MB" }
+            // MediaStore 的 SIZE 可能为 0 或不准确：声明值只用于提前拒绝明显超限的文件，
+            // 真实长度在 writeTo 时逐字节统计。
+            require(meta.size <= MAX_BYTES) { "文件需小于 ${MAX_BYTES / 1024 / 1024}MB" }
 
             val mime = context.contentResolver.getType(uri) ?: "audio/mpeg"
             require(mime.startsWith("audio/")) { "只支持音频文件" }
@@ -213,7 +226,11 @@ class DefaultServerUploadRepository @Inject constructor(
             val part = MultipartBody.Part.createFormData(
                 "file",
                 meta.name,
-                InputStreamRequestBody(mime.toMediaType(), meta.size) {
+                InputStreamRequestBody(
+                    mediaType = mime.toMediaType(),
+                    length = if (meta.size > 0) meta.size else -1L,
+                    maxBytes = MAX_BYTES,
+                ) {
                     context.contentResolver.openInputStream(uri) ?: error("无法读取所选文件")
                 },
             )
@@ -253,12 +270,25 @@ class DefaultServerUploadRepository @Inject constructor(
     private class InputStreamRequestBody(
         private val mediaType: MediaType?,
         private val length: Long,
+        private val maxBytes: Long,
         private val open: () -> InputStream,
     ) : RequestBody() {
         override fun contentType(): MediaType? = mediaType
         override fun contentLength(): Long = length
+
         override fun writeTo(sink: BufferedSink) {
-            open().use { input -> sink.writeAll(input.source()) }
+            open().use { input ->
+                val buffer = ByteArray(8 * 1024)
+                var total = 0L
+                while (true) {
+                    val read = input.read(buffer)
+                    if (read < 0) break
+                    total += read
+                    if (total > maxBytes) throw IOException("文件需小于 ${maxBytes / 1024 / 1024}MB")
+                    sink.write(buffer, 0, read)
+                }
+                if (total == 0L) throw IOException("文件为空")
+            }
         }
     }
 

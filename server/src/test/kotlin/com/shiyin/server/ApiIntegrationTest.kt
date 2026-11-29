@@ -11,12 +11,13 @@ import org.springframework.http.HttpHeaders
 import org.springframework.http.HttpMethod
 import org.springframework.http.HttpStatus
 import org.springframework.http.MediaType
+import org.springframework.http.ResponseEntity
 import org.springframework.test.context.TestPropertySource
 import org.springframework.util.LinkedMultiValueMap
 
 /**
  * 接口级集成测试：真实启动 Web 容器 + Spring Security 过滤链 + JPA（H2 内存）。
- * 覆盖注册、重复注册、登录失败、鉴权拦截与上传类型校验。
+ * 覆盖注册、登录、鉴权拦截、上传类型/大小/标题校验与本人下载。
  */
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 @TestPropertySource(
@@ -42,6 +43,29 @@ class ApiIntegrationTest @Autowired constructor(
         )
         val token = (response.body?.get("token") as? String)
         return response.statusCode to token
+    }
+
+    private fun multipartHeaders(token: String) = HttpHeaders().apply {
+        contentType = MediaType.MULTIPART_FORM_DATA
+        setBearerAuth(token)
+    }
+
+    private fun uploadAudio(
+        token: String,
+        bytes: ByteArray,
+        filename: String = "song.mp3",
+        title: String? = null,
+        contentType: String = "audio/mpeg",
+    ): ResponseEntity<Map<*, *>> {
+        val resource = object : ByteArrayResource(bytes) {
+            override fun getFilename(): String = filename
+        }
+        val partHeaders = HttpHeaders().apply { contentType = MediaType.parseMediaType(contentType) }
+        val body = LinkedMultiValueMap<String, Any>().apply {
+            add("file", HttpEntity(resource, partHeaders))
+            title?.let { add("title", it) }
+        }
+        return rest.exchange("/api/tracks", HttpMethod.POST, HttpEntity(body, multipartHeaders(token)), Map::class.java)
     }
 
     // Spec: SPEC-SERVER-01
@@ -78,6 +102,23 @@ class ApiIntegrationTest @Autowired constructor(
 
     // Spec: SPEC-SERVER-02
     @Test
+    fun `weak password error code is invalid_password`() {
+        val response = rest.exchange(
+            "/api/auth/register",
+            HttpMethod.POST,
+            HttpEntity(
+                mapOf("username" to "carol2", "password" to "abcdefgh"),
+                HttpHeaders().apply { contentType = MediaType.APPLICATION_JSON },
+            ),
+            Map::class.java,
+        )
+
+        assertThat(response.statusCode).isEqualTo(HttpStatus.BAD_REQUEST)
+        assertThat(response.body?.get("code")).isEqualTo("invalid_password")
+    }
+
+    // Spec: SPEC-SERVER-02
+    @Test
     fun `login with wrong password returns 401 and does not reveal the reason`() {
         register("dave", "abcd1234")
         val headers = HttpHeaders().apply { contentType = MediaType.APPLICATION_JSON }
@@ -104,22 +145,55 @@ class ApiIntegrationTest @Autowired constructor(
     @Test
     fun `uploading a non audio file is rejected with 415`() {
         val (_, token) = register("erin", "abcd1234")
-
-        val body = LinkedMultiValueMap<String, Any>().apply {
-            add(
-                "file",
-                object : ByteArrayResource("not audio".toByteArray()) {
-                    override fun getFilename(): String = "note.txt"
-                },
-            )
-        }
-        val headers = HttpHeaders().apply {
-            contentType = MediaType.MULTIPART_FORM_DATA
-            setBearerAuth(token)
-        }
-        val response = rest.exchange("/api/tracks", HttpMethod.POST, HttpEntity(body, headers), Map::class.java)
+        val response = uploadAudio(token, "not audio".toByteArray(), filename = "note.txt", contentType = "text/plain")
 
         assertThat(response.statusCode).isEqualTo(HttpStatus.UNSUPPORTED_MEDIA_TYPE)
+    }
+
+    // Spec: SPEC-SERVER-03
+    @Test
+    fun `declaring audio content type does not bypass content sniffing`() {
+        val (_, token) = register("erin2", "abcd1234")
+        val response = uploadAudio(token, "MZfake-executable".toByteArray(), filename = "payload.exe")
+
+        assertThat(response.statusCode).isEqualTo(HttpStatus.UNSUPPORTED_MEDIA_TYPE)
+    }
+
+    // Spec: SPEC-SERVER-03
+    @Test
+    fun `title longer than the database column returns 400 before writing a file`() {
+        val (_, token) = register("erin3", "abcd1234")
+        val response = uploadAudio(token, "ID3-fake-audio-content".toByteArray(), title = "a".repeat(201))
+
+        assertThat(response.statusCode).isEqualTo(HttpStatus.BAD_REQUEST)
+        assertThat(response.body?.get("code")).isEqualTo("invalid_request")
+
+        val headers = HttpHeaders().apply { setBearerAuth(token) }
+        val tracks = rest.exchange("/api/tracks", HttpMethod.GET, HttpEntity<Void>(headers), List::class.java)
+        assertThat(tracks.body).isEmpty()
+    }
+
+    // Spec: SPEC-SERVER-02
+    @Test
+    fun `malformed json and missing multipart part return 400 not 500`() {
+        val malformed = rest.exchange(
+            "/api/auth/login",
+            HttpMethod.POST,
+            HttpEntity("{bad", HttpHeaders().apply { contentType = MediaType.APPLICATION_JSON }),
+            Map::class.java,
+        )
+        assertThat(malformed.statusCode).isEqualTo(HttpStatus.BAD_REQUEST)
+        assertThat(malformed.body?.get("code")).isEqualTo("invalid_request")
+
+        val (_, token) = register("erin4", "abcd1234")
+        val missingPart = rest.exchange(
+            "/api/tracks",
+            HttpMethod.POST,
+            HttpEntity(LinkedMultiValueMap<String, Any>(), multipartHeaders(token)),
+            Map::class.java,
+        )
+        assertThat(missingPart.statusCode).isEqualTo(HttpStatus.BAD_REQUEST)
+        assertThat(missingPart.body?.get("code")).isEqualTo("invalid_request")
     }
 
     // Spec: SPEC-SERVER-05
@@ -128,17 +202,7 @@ class ApiIntegrationTest @Autowired constructor(
         val (_, token) = register("frank", "abcd1234")
         val bytes = "ID3-fake-audio-content".toByteArray()
 
-        val resource = object : ByteArrayResource(bytes) {
-            override fun getFilename(): String = "song.mp3"
-        }
-        val partHeaders = HttpHeaders().apply { contentType = MediaType.parseMediaType("audio/mpeg") }
-        val body = LinkedMultiValueMap<String, Any>().apply { add("file", HttpEntity(resource, partHeaders)) }
-        val headers = HttpHeaders().apply {
-            contentType = MediaType.MULTIPART_FORM_DATA
-            setBearerAuth(token)
-        }
-
-        val upload = rest.exchange("/api/tracks", HttpMethod.POST, HttpEntity(body, headers), Map::class.java)
+        val upload = uploadAudio(token, bytes)
         assertThat(upload.statusCode).isEqualTo(HttpStatus.CREATED)
         val trackId = (upload.body?.get("id") as Number).toLong()
 
@@ -152,5 +216,24 @@ class ApiIntegrationTest @Autowired constructor(
 
         assertThat(download.statusCode).isEqualTo(HttpStatus.OK)
         assertThat(download.body).isEqualTo(bytes)
+    }
+
+    // Spec: SPEC-SERVER-05
+    @Test
+    fun `another user cannot download the file`() {
+        val (_, ownerToken) = register("grace", "abcd1234")
+        val (_, otherToken) = register("heidi", "abcd1234")
+        val upload = uploadAudio(ownerToken, "ID3-private-audio".toByteArray())
+        val trackId = (upload.body?.get("id") as Number).toLong()
+
+        val response = rest.exchange(
+            "/api/tracks/$trackId/file",
+            HttpMethod.GET,
+            HttpEntity<Void>(HttpHeaders().apply { setBearerAuth(otherToken) }),
+            Map::class.java,
+        )
+
+        assertThat(response.statusCode).isEqualTo(HttpStatus.FORBIDDEN)
+        assertThat(response.body?.get("code")).isEqualTo("forbidden")
     }
 }

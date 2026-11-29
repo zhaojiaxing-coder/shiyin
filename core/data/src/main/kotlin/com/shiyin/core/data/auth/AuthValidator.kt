@@ -31,7 +31,8 @@ object AuthValidator {
         raw.length < MIN_PASSWORD -> "密码至少 $MIN_PASSWORD 位"
         raw.length > MAX_PASSWORD -> "密码最多 $MAX_PASSWORD 位"
         raw.none { it.isDigit() } -> "密码需要包含数字"
-        raw.none { it.isLetter() } -> "密码需要包含字母"
+        // 与服务端正则 [A-Za-z] 对齐，避免本地允许中文密码、远端却拒绝。
+        raw.none { it in 'a'..'z' || it in 'A'..'Z' } -> "密码需要包含字母"
         else -> null
     }
 

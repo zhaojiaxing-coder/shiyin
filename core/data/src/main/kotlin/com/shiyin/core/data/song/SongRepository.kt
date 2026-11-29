@@ -14,6 +14,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.withContext
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -53,9 +54,10 @@ class MediaStoreSongRepository @Inject constructor(
         .map { loadSongs() }
         .flowOn(dispatchers.io)
 
-    override suspend fun getSong(songId: Long): Song? =
+    override suspend fun getSong(songId: Long): Song? = withContext(dispatchers.io) {
         loadSongs(selection = "${MediaStore.Audio.Media._ID} = ?", selectionArgs = arrayOf(songId.toString()))
             .firstOrNull()
+    }
 
     private fun loadSongs(
         selection: String? = null,

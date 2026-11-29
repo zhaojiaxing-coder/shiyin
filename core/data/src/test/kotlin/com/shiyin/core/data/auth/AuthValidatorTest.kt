@@ -29,6 +29,7 @@ class AuthValidatorTest {
         assertThat(AuthValidator.passwordError("abcd123")).isNotNull()      // 太短
         assertThat(AuthValidator.passwordError("abcdefgh")).isNotNull()     // 无数字
         assertThat(AuthValidator.passwordError("12345678")).isNotNull()     // 无字母
+        assertThat(AuthValidator.passwordError("密码123456")).isNotNull()   // 中文不算字母，与服务端一致
         assertThat(AuthValidator.passwordError("a".repeat(65))).isNotNull() // 超长
     }
 

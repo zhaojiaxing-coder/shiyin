@@ -5,10 +5,14 @@ import jakarta.validation.constraints.Pattern
 import jakarta.validation.constraints.Size
 import org.springframework.http.HttpStatus
 import org.springframework.http.ResponseEntity
+import org.springframework.http.converter.HttpMessageNotReadableException
 import org.springframework.web.bind.MethodArgumentNotValidException
+import org.springframework.web.bind.MissingServletRequestParameterException
 import org.springframework.web.bind.annotation.ExceptionHandler
 import org.springframework.web.bind.annotation.RestControllerAdvice
+import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException
 import org.springframework.web.multipart.MaxUploadSizeExceededException
+import org.springframework.web.multipart.support.MissingServletRequestPartException
 
 data class RegisterRequest(
     @field:NotBlank(message = "用户名不能为空")
@@ -63,12 +67,24 @@ class GlobalExceptionHandler {
     fun handleApi(error: ApiException): ResponseEntity<ApiError> =
         ResponseEntity.status(error.status).body(ApiError(error.code, error.message))
 
-    /** 参数校验失败：取第一条字段错误，避免把 Jackson 的整段报错抛给客户端。 */
+    /** 参数校验失败：取第一条字段错误，并按字段给稳定错误码，客户端才能映射到正确提示。 */
     @ExceptionHandler(MethodArgumentNotValidException::class)
     fun handleValidation(error: MethodArgumentNotValidException): ResponseEntity<ApiError> {
-        val message = error.bindingResult.fieldErrors.firstOrNull()?.defaultMessage ?: "请求参数不合法"
-        return ResponseEntity.badRequest().body(ApiError("invalid_request", message))
+        val fieldError = error.bindingResult.fieldErrors.firstOrNull()
+        val message = fieldError?.defaultMessage ?: "请求参数不合法"
+        val code = if (fieldError?.field == "password") "invalid_password" else "invalid_request"
+        return ResponseEntity.badRequest().body(ApiError(code, message))
     }
+
+    /** Spring MVC 的「请求本身不合法」也应返回 400，不能落进 500 兜底。 */
+    @ExceptionHandler(
+        MissingServletRequestPartException::class,
+        MissingServletRequestParameterException::class,
+        HttpMessageNotReadableException::class,
+        MethodArgumentTypeMismatchException::class,
+    )
+    fun handleBadRequest(error: Exception): ResponseEntity<ApiError> =
+        ResponseEntity.badRequest().body(ApiError("invalid_request", "请求参数不合法"))
 
     @ExceptionHandler(MaxUploadSizeExceededException::class)
     fun handleUploadSize(error: MaxUploadSizeExceededException): ResponseEntity<ApiError> =

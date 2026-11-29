@@ -43,10 +43,10 @@ class AccountViewModel @Inject constructor(
 
     fun switchBackend(target: AuthBackend) {
         viewModelScope.launch {
+            // 切换来源先清登录态：否则切回时会复用上一个来源的会话，违反「切换后需重新登录」。
+            authRepository.logout()
             backendRepository.setBackend(target)
-            _event.value = AccountEvent.Message(
-                if (target == AuthBackend.REMOTE) "已切换到服务器账号，请重新登录" else "已切换回本机账号",
-            )
+            _event.value = AccountEvent.Message("已切换账号来源，请重新登录")
         }
     }
 
