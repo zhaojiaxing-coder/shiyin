@@ -117,6 +117,18 @@
 | 10.7 | 准入控制：未登录禁止导入；低版本写入权限声明 | IMPORT-03 | 完成 |
 | 10.8 | 测试：校验 5 例、散列 5 例、仓储 6 例、导入校验 4 例 | 追踪矩阵 41/48 | 完成 |
 
+## 阶段 11：服务端（第八轮）
+
+| # | 任务 | 对应规格 | 状态 |
+| --- | --- | --- | --- |
+| 11.1 | 调研选型（Spring Boot vs Ktor vs BaaS）并记录取舍 | `docs/research-server.md` | 完成 |
+| 11.2 | `server/` 模块：Spring Boot 3.5 + JPA + H2 + Security 过滤链 | SERVER-01 | 完成 |
+| 11.3 | 注册/登录/me：JWT 签发与校验、PBKDF2 口令、统一错误码 | SERVER-01/02 | 完成 |
+| 11.4 | 上传与列表：multipart、类型/大小校验、落盘脱敏、按用户隔离 | SERVER-03 | 完成 |
+| 11.5 | 客户端：`RemoteAuthRepository` + `SwitchingAuthRepository` + 账号来源开关 | SERVER-04 | 完成 |
+| 11.6 | 客户端上传入口（远端模式）+ 服务端地址可配 | SERVER-04 | 完成 |
+| 11.7 | 集成测试：SpringBootTest 6 例 | 追踪矩阵 44/52 | 完成 |
+
 ## 未纳入本期（有意延后）
 
 | 项 | 原因 | 触发条件 |

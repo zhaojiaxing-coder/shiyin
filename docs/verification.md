@@ -9,14 +9,14 @@
 | 1 | 工具链就绪 | `java -version`；`ls ~/Library/Android/sdk/platforms` | JDK 17.0.20.1；platform `android-35`，build-tools `34.0.0/35.0.0` |
 | 2 | 依赖制品可取（15 个 POM） | `curl -o /dev/null -w "%{http_code}" <pom-url>` | 全部 `200`（含 AGP 8.7.3、Kotlin 2.0.21、KSP 2.0.21-1.0.28、Compose BOM 2024.12.01、Media3 1.5.1、Room 2.6.1、Hilt 2.52、Retrofit 2.11.0、Turbine 1.2.0、Robolectric 4.14.1） |
 | 3 | Maven 仓库连通 | `curl https://dl.google.com/...`；`curl https://repo1.maven.org/...` | `200`，耗时 0.25s / 0.75s |
-| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 48 条、被引用 41 条、**未定义引用 0 条**；退出码 0 |
+| 4 | 规格↔测试双向追踪 | `python3 tools/spec_check.py` | 定义 52 条、被引用 44 条、**未定义引用 0 条**；退出码 0 |
 | 5 | feature 无横向依赖 | `grep -rn 'project(":feature' feature/*/build.gradle.kts` | 无命中 |
 | 6 | feature 不直连 database/network | `grep -rn 'core:database\|core:network\|retrofit2' feature/*/build.gradle.kts` | 无命中 |
 | 7 | 代码规模 | `find . -name "*.kt" \| xargs wc -l` | 95 个业务/测试 Kotlin 文件（不含 build-logic），全仓 8510 行 |
-| 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 16 个 Gradle 子项目 + `build-logic` |
-| 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 119 个：114 个 JVM/Robolectric + 5 个仪器/UI |
+| 8 | 模块数 | `grep -c '^include' settings.gradle.kts` | 17 个 Gradle 子项目 + `build-logic`（含独立的 `:server`） |
+| 9 | 用例数 | `grep -rc '@Test' --include='*Test.kt' .` | 126 个：121 个 JVM/Robolectric/Spring + 5 个仪器/UI |
 
-> 规格追踪覆盖：41/48 有自动化守护；其余 7 条（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务、导入成功路径、导入权限）为系统级行为，见 §3 手工矩阵。
+> 规格追踪覆盖：44/52 有自动化守护；其余 8 条为系统级行为（后台播放、控制手势、队列跳转、冷启动恢复、WorkManager 周期任务、导入成功路径、导入权限、账号来源切换），见 §3 手工矩阵。
 
 ## 2. 待执行（本机第一次跑，按此顺序）
 
@@ -85,6 +85,7 @@ python3 tools/spec_check.py --strict
 | SPEC-BACKUP-01 | 我的 → 导出备份 → 选保存位置 | 生成 JSON；提示「收藏 X · 歌单 Y · 歌曲 Z」与实际一致 |
 | SPEC-BACKUP-03 | 导出后新建同名歌单，再导入 | 出现「（导入）」副本，原歌单内容不变；重复歌曲不重复入表 |
 | SPEC-ACCOUNT-01 | 注册页输入「ab」、无数字密码、两次不一致 | 三处行内提示各自出现，不发起注册 |
+| ▲ SPEC-SERVER-04 | 我的 → 账号 → 切换到「服务器」并注册 | 登录后显示服务器用户名；切回「本机」显示本地账号，数据不丢 |
 | SPEC-ACCOUNT-04 | 登录后杀进程重进「我的」；再点退出 | 仍显示用户名；退出后回到「登录 / 注册」，收藏歌单仍在 |
 | ▲ SPEC-IMPORT-01 | 登录后导入一个 mp3 | 提示「已导入：<文件名>」，返回曲库可见并可播放 |
 | ▲ SPEC-IMPORT-02 | 选 txt 与 150MB 文件 | 分别提示「只支持音频文件」「超过 100MB」，媒体库无新增 |

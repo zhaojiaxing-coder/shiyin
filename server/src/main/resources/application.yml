@@ -1,0 +1,33 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  datasource:
+    # H2 文件模式：`./gradlew :server:bootRun` 即可跑，无需先装数据库。
+    # 换成 PostgreSQL 只需改这里与驱动依赖。
+    url: jdbc:h2:file:${SHIYIN_DB:./data/shiyin};AUTO_SERVER=TRUE;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 21MB
+
+shiyin:
+  jwt:
+    # 生产必须通过环境变量覆盖；默认值只用于本地开发。
+    secret: ${SHIYIN_JWT_SECRET:dev-only-secret-change-me-please-32bytes}
+    issuer: shiyin-server
+    ttl-seconds: 86400
+  upload-dir: ${SHIYIN_UPLOADS:./data/uploads}
+  max-upload-bytes: 20971520
+
+logging:
+  level:
+    root: info
+    com.shiyin.server: info

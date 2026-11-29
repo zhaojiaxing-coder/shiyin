@@ -5,7 +5,10 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.shiyin.core.data.auth.Account
 import com.shiyin.core.data.auth.AuthRepository
+import com.shiyin.core.data.auth.BackendRepository
+import com.shiyin.core.data.auth.ServerUploadRepository
 import com.shiyin.core.data.importer.ImportRepository
+import com.shiyin.core.datastore.AuthBackend
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -17,6 +20,7 @@ import javax.inject.Inject
 
 sealed interface AccountEvent {
     data class Imported(val displayName: String) : AccountEvent
+    data class Uploaded(val title: String) : AccountEvent
     data class Message(val text: String) : AccountEvent
 }
 
@@ -30,7 +34,35 @@ sealed interface AccountEvent {
 class AccountViewModel @Inject constructor(
     private val authRepository: AuthRepository,
     private val importRepository: ImportRepository,
+    private val backendRepository: BackendRepository,
+    private val serverUploadRepository: ServerUploadRepository,
 ) : ViewModel() {
+
+    val backend: StateFlow<AuthBackend> = backendRepository.backend
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), AuthBackend.LOCAL)
+
+    fun switchBackend(target: AuthBackend) {
+        viewModelScope.launch {
+            backendRepository.setBackend(target)
+            _event.value = AccountEvent.Message(
+                if (target == AuthBackend.REMOTE) "已切换到服务器账号，请重新登录" else "已切换回本机账号",
+            )
+        }
+    }
+
+    /** 上传到服务端：与本地导入互不影响，失败不写本地媒体库。 */
+    fun uploadToServer(uri: Uri) {
+        viewModelScope.launch {
+            if (backend.value != AuthBackend.REMOTE) {
+                _event.value = AccountEvent.Message("请先切换到服务器账号并登录")
+                return@launch
+            }
+            serverUploadRepository.upload(uri).fold(
+                onSuccess = { title -> _event.value = AccountEvent.Uploaded(title) },
+                onFailure = { throwable -> _event.value = AccountEvent.Message(throwable.message ?: "上传失败") },
+            )
+        }
+    }
 
     val account: StateFlow<Account?> = authRepository.currentAccount
         .stateIn(

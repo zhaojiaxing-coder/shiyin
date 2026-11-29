@@ -46,6 +46,7 @@ import com.shiyin.core.common.formatDuration
 import com.shiyin.core.designsystem.component.SectionHeader
 import com.shiyin.core.designsystem.component.ShiyinDivider
 import com.shiyin.core.data.auth.Account
+import com.shiyin.core.datastore.AuthBackend
 import com.shiyin.core.datastore.ThemeMode
 import com.shiyin.core.model.Playlist
 import com.shiyin.core.model.Song
@@ -75,6 +76,11 @@ fun ProfileRoute(
     ) { uri -> uri?.let(backupViewModel::import) }
 
     val account by accountViewModel.account.collectAsStateWithLifecycle()
+    val backend by accountViewModel.backend.collectAsStateWithLifecycle()
+
+    val serverUploadLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument(),
+    ) { uri -> uri?.let(accountViewModel::uploadToServer) }
 
     // 音频导入：OpenDocument 只筛音频，Android 10+ 写媒体库不需要存储权限。
     val audioImportLauncher = rememberLauncherForActivityResult(
@@ -86,6 +92,7 @@ fun ProfileRoute(
         val event = accountEvent ?: return@LaunchedEffect
         val text = when (event) {
             is AccountEvent.Imported -> "已导入：${event.displayName}"
+            is AccountEvent.Uploaded -> "已上传到服务器：${event.title}"
             is AccountEvent.Message -> event.text
         }
         Toast.makeText(context, text, Toast.LENGTH_LONG).show()
@@ -106,7 +113,14 @@ fun ProfileRoute(
     ProfileScreen(
         state = state,
         account = account,
+        backend = backend,
         onOpenAuth = onOpenAuth,
+        onSwitchBackend = {
+            accountViewModel.switchBackend(
+                if (backend == AuthBackend.REMOTE) AuthBackend.LOCAL else AuthBackend.REMOTE,
+            )
+        },
+        onUploadToServer = { serverUploadLauncher.launch(arrayOf(AUDIO_MIME_TYPE)) },
         onLogout = accountViewModel::logout,
         onImportAudio = { audioImportLauncher.launch(arrayOf(AUDIO_MIME_TYPE)) },
         onOpenFavorites = onOpenFavorites,
@@ -136,7 +150,10 @@ fun ProfileRoute(
 fun ProfileScreen(
     state: ProfileUiState,
     account: Account?,
+    backend: AuthBackend,
     onOpenAuth: () -> Unit,
+    onSwitchBackend: () -> Unit,
+    onUploadToServer: () -> Unit,
     onLogout: () -> Unit,
     onImportAudio: () -> Unit,
     onOpenFavorites: () -> Unit,
@@ -235,6 +252,13 @@ fun ProfileScreen(
 
         item { ShiyinDivider(modifier = Modifier.padding(vertical = 8.dp)) }
         item { SectionHeader(title = "账号") }
+        item {
+            ActionRow(
+                title = if (backend == AuthBackend.REMOTE) "账号来源：服务器" else "账号来源：本机",
+                subtitle = "点击切换；切换后需要重新登录对应来源",
+                onClick = onSwitchBackend,
+            )
+        }
         if (account == null) {
             item {
                 ActionRow(
@@ -256,6 +280,15 @@ fun ProfileScreen(
                     title = "退出登录",
                     subtitle = "歌单与收藏仍保留在本机",
                     onClick = onLogout,
+                )
+            }
+        }
+        if (backend == AuthBackend.REMOTE) {
+            item {
+                ActionRow(
+                    title = "上传到服务器",
+                    subtitle = "把音频通过 multipart 发到已配置的服务端（需先登录服务器账号）",
+                    onClick = onUploadToServer,
                 )
             }
         }

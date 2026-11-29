@@ -21,6 +21,9 @@
 | 导航 | Navigation Compose + 类型安全路由 | 已有 | `app/navigation` |
 | 权限 | 运行时权限、按 SDK 分支、永久拒绝引导 | 已有 | `app/permission` |
 | 网络 | Retrofit + OkHttp + kotlinx.serialization + 超时与 UA | 已有 | `core/network` |
+| 服务端 | **Spring Boot 3.5 + Spring Security(JWT) + JPA + H2** | **本轮新增** | `server/` |
+| 服务端 | **multipart 上传（大小/类型校验 + 落盘脱敏）** | **本轮新增** | `server/…/TrackController.kt` |
+| 联调 | **可切换账号来源（LOCAL/REMOTE）+ Retrofit Bearer 客户端** | **本轮新增** | `core/data/auth/RemoteAuth.kt` |
 | 本地存储 | Room（实体/DAO/事务/Flow 查询） | 已有 | `core/database` |
 | 本地存储 | DataStore Preferences（设置 + 搜索历史 JSON） | 已有 | `core/datastore` |
 | 本地存储 | **assets 读取 + JSON 解析** | 本轮新增 | `feature/about/LicenseRepository` |

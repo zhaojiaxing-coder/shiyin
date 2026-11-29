@@ -22,7 +22,8 @@
 | 搜索 | 本地即时搜索，300ms 防抖，标题前缀 > 标题 > 歌手 > 专辑的相关度排序 |
 | 歌词 | LRC 解析 + 当前行高亮；来自 lrclib，命中缓存后离线可用 |
 | 封面 | iTunes 公开检索，600×600，内存缓存 |
-| 账号 | 设备内注册/登录（Room + PBKDF2-HMAC-SHA256，10 万次迭代 + 随机盐），会话持久化 |
+| 账号 | 默认设备内账号（Room + PBKDF2）；可切到 Spring Boot 服务端账号（JWT），切换开关在「我的 → 账号」 |
+| 上传 | 远端模式下把音频 multipart 上传到服务端（≤20MB）；本地导入仍写媒体库 |
 | 导入 | 登录后把本地音频导入系统媒体库（MediaStore，10+ 免存储权限），曲库自动刷新 |
 | 备份 | 收藏与歌单导出为 JSON（SAF，无需存储权限）；导入前完整校验，重名歌单自动改名 |
 | 关于 | 本机统计（曲目/收藏/歌单）、开源许可、技术栈说明；统计卡为 XML 布局嵌入 Compose |
@@ -79,6 +80,7 @@ feature/
 build-logic/            5 个约定插件（application/library/feature/hilt/jvm）
 specs/                  SDD 规格（产品 + 7 个能力域）
 docs/                   调研 · 架构 · 验证清单 · 5 份 ADR
+server/                 Spring Boot 服务端（JWT + PBKDF2 + H2 + multipart 上传）
 tools/spec_check.py     规格↔测试双向追踪校验
 ```
 
@@ -106,8 +108,8 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
      └──────────────── tools/spec_check.py 双向校验 ◄──────────────────────────┘
 ```
 
-- 48 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP,ACCOUNT,IMPORT}-nn`；
-- 41 条已有测试守护（114 个 JVM 用例 + 5 个 UI 用例），其余 7 条为系统级行为，列在 `docs/verification.md` 的手工矩阵；
+- 52 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP,ACCOUNT,IMPORT,SERVER}-nn`；
+- 44 条已有测试守护（121 个 JVM 用例 + 5 个 UI 用例），其余 8 条为系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 
@@ -144,6 +146,7 @@ Kotlin 2.0.21 · Compose BOM 2024.12.01 · Material 3 · XML/View + ViewBinding 
 | `docs/tech-coverage.md` | Android 技术栈覆盖矩阵：已覆盖 / 本轮新增 / 未覆盖及原因 |
 | `docs/research-backup.md` | 备份落盘方式调研：SAF vs MediaStore vs 应用目录，关键接口约束与风险 |
 | `docs/review-2026-11-29.md` | 代码审查记录：6 项缺陷的原因/复现/影响/修复，3 项记录不改的理由 |
+| `docs/research-server.md` | 服务端选型调研：Spring Boot vs Ktor，JWT/PBKDF2/上传的取舍与风险 |
 | `docs/adr/` | 5 份架构决策记录 |
 | `specs/` | 产品与能力规格、任务拆解 |
 

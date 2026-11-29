@@ -29,6 +29,9 @@
 
 > 依赖方向只有一个：**上层依赖下层，feature 之间零依赖**。跨 feature 跳转由 `:app` 用 lambda 串联。
 
+**服务端**：仓库内另有 `server/`（Spring Boot 3.5 + JWT + H2），与 Android 构建完全隔离；
+客户端通过 `AuthBackend` 在设备内账号与远端账号之间切换，默认 `LOCAL`。
+
 **账号与导入**：`:feature:auth` 与 `:feature:profile` 的账号区各自注入 `:core:data` 的 `AuthRepository`，
 互不引用；账号是**设备内账号**（Room `users` 表 + DataStore 会话指针），没有服务端，详见 `specs/100-account.md`。
 音频导入走 MediaStore 两阶段写入，曲库仍只有 MediaStore 一个真源（`specs/110-import.md`）。

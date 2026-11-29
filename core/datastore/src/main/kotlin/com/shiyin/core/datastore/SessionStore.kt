@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.longPreferencesKey
+import androidx.datastore.preferences.core.stringPreferencesKey
 import com.shiyin.core.common.AppDispatchers
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.Flow
@@ -36,11 +37,24 @@ class SessionStore @Inject constructor(
         }
     }
 
+    /** 远端账号的 JWT；本地账号模式下始终为 null。 */
+    val token: Flow<String?> = context.settingsDataStore.data
+        .catch { throwable -> if (throwable is IOException) emit(emptyPreferences()) else throw throwable }
+        .map { preferences -> preferences[Keys.TOKEN]?.takeIf { it.isNotBlank() } }
+
+    suspend fun setToken(token: String) = withContext(dispatchers.io) {
+        context.settingsDataStore.edit { preferences -> preferences[Keys.TOKEN] = token }
+    }
+
     suspend fun clear() = withContext(dispatchers.io) {
-        context.settingsDataStore.edit { preferences -> preferences.remove(Keys.CURRENT_USER) }
+        context.settingsDataStore.edit { preferences ->
+            preferences.remove(Keys.CURRENT_USER)
+            preferences.remove(Keys.TOKEN)
+        }
     }
 
     private object Keys {
         val CURRENT_USER = longPreferencesKey("current_user_id")
+        val TOKEN = stringPreferencesKey("server_token")
     }
 }

@@ -49,6 +49,10 @@
 | SPEC-SEARCH-02 | `030-search.md` | 结果按相关度排序：标题前缀 > 标题包含 > 歌手 > 专辑 | `core/data/src/test/kotlin/com/shiyin/core/data/usecase/SearchSongsUseCaseTest.kt` |
 | SPEC-SEARCH-03 | `030-search.md` | 多关键词为「与」语义；拉丁字母大小写不敏感 | `core/data/src/test/kotlin/com/shiyin/core/data/usecase/SearchSongsUseCaseTest.kt`<br>`feature/search/src/test/kotlin/com/shiyin/feature/search/SearchViewModelTest.kt` |
 | SPEC-SEARCH-04 | `030-search.md` | 搜索历史持久化：去空白、置顶、大小写去重、最多 6 条、可清空 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SearchHistoryStoreTest.kt`<br>`feature/search/src/test/kotlin/com/shiyin/feature/search/SearchViewModelTest.kt` |
+| SPEC-SERVER-01 | `120-server.md` | `POST /api/auth/register`、`POST /api/auth/login` 返回 JWT；`GET /api/auth/me` 凭 Bearer token 返回当前用户 | `server/src/test/kotlin/com/shiyin/server/ApiIntegrationTest.kt` |
+| SPEC-SERVER-02 | `120-server.md` | 校验与错误码：用户名 3–20 位中文/字母/数字/下划线、密码 8–64 位含字母数字；重复用户名 409、密码错 401（不区分用户是否存在） | `server/src/test/kotlin/com/shiyin/server/ApiIntegrationTest.kt` |
+| SPEC-SERVER-03 | `120-server.md` | 鉴权与上传：无 token 访问受保护接口 401；`POST /api/tracks` 仅接受 `audio/*`、≤20MB，非音频 415 | `server/src/test/kotlin/com/shiyin/server/ApiIntegrationTest.kt` |
+| SPEC-SERVER-04 | `120-server.md` | 客户端账号来源可切换（LOCAL ↔ REMOTE），切换后需重新登录；REMOTE 模式下展示「上传到服务器」入口 | — |
 | SPEC-SETTINGS-01 | `060-settings.md` | 主题三态：跟随系统 / 浅色 / 深色 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |
 | SPEC-SETTINGS-02 | `060-settings.md` | 动态取色开关（Android 12+ 生效，低版本自动忽略） | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |
 | SPEC-SETTINGS-03 | `060-settings.md` | 在线补全开关，关闭后不发任何网络请求 | `core/datastore/src/test/kotlin/com/shiyin/core/datastore/SettingsDataStoreTest.kt` |

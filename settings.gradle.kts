@@ -43,3 +43,6 @@ include(":feature:profile")
 include(":feature:player")
 include(":feature:about")
 include(":feature:auth")
+
+// 可独立运行的 Ktor 服务端（不含 Android 依赖）
+include(":server")

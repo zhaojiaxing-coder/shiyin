@@ -5,7 +5,12 @@ import com.shiyin.core.common.DefaultAppDispatchers
 import com.shiyin.core.common.TimeSource
 import com.shiyin.core.data.artwork.ArtworkRepository
 import com.shiyin.core.data.auth.AuthRepository
+import com.shiyin.core.data.auth.BackendRepository
 import com.shiyin.core.data.auth.DefaultAuthRepository
+import com.shiyin.core.data.auth.DefaultBackendRepository
+import com.shiyin.core.data.auth.DefaultServerUploadRepository
+import com.shiyin.core.data.auth.ServerUploadRepository
+import com.shiyin.core.data.auth.SwitchingAuthRepository
 import com.shiyin.core.data.importer.DefaultImportRepository
 import com.shiyin.core.data.importer.ImportRepository
 import com.shiyin.core.data.backup.BackupRepository
@@ -59,7 +64,13 @@ abstract class DataModule {
     abstract fun bindBackupRepository(impl: DefaultBackupRepository): BackupRepository
 
     @Binds
-    abstract fun bindAuthRepository(impl: DefaultAuthRepository): AuthRepository
+    abstract fun bindAuthRepository(impl: SwitchingAuthRepository): AuthRepository
+
+    @Binds
+    abstract fun bindBackendRepository(impl: DefaultBackendRepository): BackendRepository
+
+    @Binds
+    abstract fun bindServerUploadRepository(impl: DefaultServerUploadRepository): ServerUploadRepository
 
     @Binds
     abstract fun bindImportRepository(impl: DefaultImportRepository): ImportRepository
