@@ -56,6 +56,12 @@ class PlaybackConnection @Inject constructor(
     private var controller: MediaController? = null
     private var ticker: Job? = null
 
+    /** 冷启动时 controller 可能还没连上，先把恢复请求挂起，连上后再执行。 */
+    private var pendingRestore: Song? = null
+
+    /** 恢复上次播放不是「用户播放」，必须跳过这一次历史记录，否则每次冷启动都会加一次播放次数。 */
+    private var suppressNextHistoryRecord = false
+
     private val playerListener = object : Player.Listener {
 
         override fun onIsPlayingChanged(isPlaying: Boolean) {
@@ -70,9 +76,17 @@ class PlaybackConnection @Inject constructor(
         }
 
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
+            if (reason != Player.MEDIA_ITEM_TRANSITION_REASON_SEEK) {
+                // 真正的切歌意味着上一个错误已经过去，这里才是清空错误的时机。
+                _snapshot.update { it.copy(errorMessage = null) }
+            }
             publish()
             publishQueue()
             if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_SEEK) return
+            if (suppressNextHistoryRecord) {
+                suppressNextHistoryRecord = false
+                return
+            }
             val songId = mediaItem?.mediaId?.toLongOrNull() ?: return
             // 切歌即记一次播放：副作用放在连接层，UI 与 Service 都不需要知道「历史」这件事。
             scope.launch {
@@ -109,6 +123,12 @@ class PlaybackConnection @Inject constructor(
                 connected?.addListener(playerListener)
                 publishQueue()
                 publish()
+                connected?.let { ready ->
+                    pendingRestore?.let { song ->
+                        pendingRestore = null
+                        applyRestore(ready, song)
+                    }
+                }
             },
             // MediaController 必须在主线程创建与访问。
             ContextCompat.getMainExecutor(context),
@@ -119,6 +139,7 @@ class PlaybackConnection @Inject constructor(
         val controller = controller ?: return
         if (queue.isEmpty) return
 
+        suppressNextHistoryRecord = false
         controller.setMediaItems(queue.songs.map { it.toMediaItem() }, queue.startIndex, 0L)
         controller.prepare()
         controller.play()
@@ -143,6 +164,7 @@ class PlaybackConnection @Inject constructor(
     fun playItemAt(index: Int) {
         val controller = controller ?: return
         if (index !in 0 until controller.mediaItemCount) return
+        suppressNextHistoryRecord = false
         controller.seekToDefaultPosition(index)
         controller.play()
     }
@@ -155,8 +177,18 @@ class PlaybackConnection @Inject constructor(
      * 2) 冷启动不自动出声，恢复的是「上次听到哪」，不是「开机就放」。
      */
     fun restoreLastSong(song: Song) {
-        val controller = controller ?: return
+        val controller = controller
+        if (controller == null) {
+            // MediaController 是异步连接的，冷启动时这里通常还没就绪。
+            pendingRestore = song
+            return
+        }
+        applyRestore(controller, song)
+    }
+
+    private fun applyRestore(controller: MediaController, song: Song) {
         if (controller.mediaItemCount > 0) return
+        suppressNextHistoryRecord = true
         controller.setMediaItem(song.toMediaItem())
         controller.prepare()
     }
@@ -246,7 +278,6 @@ class PlaybackConnection @Inject constructor(
                 queueIndex = controller.currentMediaItemIndex.takeIf { it >= 0 } ?: -1,
                 repeatMode = PlaybackSnapshot.repeatModeOf(controller.repeatMode),
                 shuffleEnabled = controller.shuffleModeEnabled,
-                errorMessage = null,
             )
         }
     }

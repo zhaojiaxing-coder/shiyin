@@ -76,7 +76,7 @@ class DefaultCollectionRepository @Inject constructor(
     override suspend fun createPlaylist(name: String): Long = withContext(dispatchers.io) {
         val trimmed = name.trim()
         require(trimmed.isNotEmpty()) { "歌单名不能为空" }
-        require(trimmed.length <= MAX_PLAYLIST_NAME) { "歌单名最长 $MAX_PLAYLIST_NAME 个字符" }
+        require(trimmed.length <= MAX_PLAYLIST_NAME_LENGTH) { "歌单名最长 $MAX_PLAYLIST_NAME_LENGTH 个字符" }
         playlistDao.insertPlaylist(
             PlaylistEntity(name = trimmed, createdAtSec = timeSource.nowMillis() / 1000),
         )
@@ -85,7 +85,7 @@ class DefaultCollectionRepository @Inject constructor(
     override suspend fun renamePlaylist(playlistId: Long, name: String) = withContext(dispatchers.io) {
         val trimmed = name.trim()
         require(trimmed.isNotEmpty()) { "歌单名不能为空" }
-        require(trimmed.length <= MAX_PLAYLIST_NAME) { "歌单名最长 $MAX_PLAYLIST_NAME 个字符" }
+        require(trimmed.length <= MAX_PLAYLIST_NAME_LENGTH) { "歌单名最长 $MAX_PLAYLIST_NAME_LENGTH 个字符" }
         playlistDao.rename(playlistId, trimmed)
     }
 
@@ -101,7 +101,4 @@ class DefaultCollectionRepository @Inject constructor(
         playlistDao.removeSong(playlistId, songId)
     }
 
-    private companion object {
-        const val MAX_PLAYLIST_NAME = 40
-    }
 }

@@ -29,6 +29,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -52,12 +53,18 @@ import com.shiyin.core.model.SongSort
 
 @Composable
 fun LibraryRoute(
+    hasAudioPermission: Boolean,
     onRequestPermission: () -> Unit,
     onOpenPlayer: () -> Unit,
     onAddToPlaylist: (Song) -> Unit,
     viewModel: LibraryViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+
+    // 授权状态由 false 变 true（含从系统设置返回）时重新订阅：失败过的 Flow 不会自己重连。
+    LaunchedEffect(hasAudioPermission) {
+        if (hasAudioPermission) viewModel.refresh()
+    }
 
     LibraryScreen(
         state = state,

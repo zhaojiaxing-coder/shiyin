@@ -19,6 +19,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavDestination
 import androidx.navigation.NavDestination.Companion.hasRoute
@@ -82,6 +84,11 @@ private fun ShiyinNavHost() {
         hasAudioPermission = MediaPermissions.hasAudio(context)
     }
 
+    // 从系统设置返回时重新读一次权限：否则「已授权」会一直停留在失败态。
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+        hasAudioPermission = MediaPermissions.hasAudio(context)
+    }
+
     val requestPermission: () -> Unit = remember(permissionLauncher) {
         { permissionLauncher.launch(MediaPermissions.requestable()) }
     }
@@ -134,6 +141,7 @@ private fun ShiyinNavHost() {
         ) {
             composable<LibraryDestination> {
                 LibraryRoute(
+                    hasAudioPermission = hasAudioPermission,
                     onRequestPermission = requestPermission,
                     onOpenPlayer = { navController.navigate(PlayerDestination) },
                     onAddToPlaylist = { song -> songForPlaylist = song },

@@ -70,6 +70,17 @@ class BackupCodecTest {
 
     // Spec: SPEC-BACKUP-02
     @Test
+    fun `playlist name longer than the storage limit is rejected`() {
+        val payload = BackupPayload(
+            playlists = listOf(BackupPlaylist(name = "名".repeat(41))),
+        )
+
+        assertThat(BackupCodec.decode(BackupCodec.encode(payload)).exceptionOrNull())
+            .isInstanceOf(BackupFormatException::class.java)
+    }
+
+    // Spec: SPEC-BACKUP-02
+    @Test
     fun `unknown fields are tolerated for forward compatibility`() {
         val raw = """{"schemaVersion":1,"exportedAtSec":1,"favorites":[7],"playlists":[],"futureField":"x"}"""
 

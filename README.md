@@ -104,7 +104,7 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
 ```
 
 - 41 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP}-nn`；
-- 36 条已有测试守护（90 个 JVM 用例 + 5 个 UI 用例），其余 5 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
+- 36 条已有测试守护（94 个 JVM 用例 + 5 个 UI 用例），其余 5 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 
@@ -140,6 +140,7 @@ Kotlin 2.0.21 · Compose BOM 2024.12.01 · Material 3 · XML/View + ViewBinding 
 | `docs/verification.md` | 已实测项、待执行命令、手工验收矩阵、风险登记 |
 | `docs/tech-coverage.md` | Android 技术栈覆盖矩阵：已覆盖 / 本轮新增 / 未覆盖及原因 |
 | `docs/research-backup.md` | 备份落盘方式调研：SAF vs MediaStore vs 应用目录，关键接口约束与风险 |
+| `docs/review-2026-11-29.md` | 代码审查记录：6 项缺陷的原因/复现/影响/修复，3 项记录不改的理由 |
 | `docs/adr/` | 5 份架构决策记录 |
 | `specs/` | 产品与能力规格、任务拆解 |
 

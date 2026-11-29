@@ -1,5 +1,6 @@
 package com.shiyin.core.data.backup
 
+import com.shiyin.core.data.collection.MAX_PLAYLIST_NAME_LENGTH
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
@@ -41,6 +42,15 @@ object BackupCodec {
 
         if (payload.playlists.any { it.name.isBlank() }) {
             return Result.failure(BackupFormatException("备份中存在空歌单名"))
+        }
+
+        // 长度必须在写库前校验：否则导入到第 N 个歌单时才被仓储 require 拦下，
+        // 前面已写入的收藏与歌单就成了「半套数据」。
+        val tooLong = payload.playlists.firstOrNull { it.name.length > MAX_PLAYLIST_NAME_LENGTH }
+        if (tooLong != null) {
+            return Result.failure(
+                BackupFormatException("备份中的歌单名超过 $MAX_PLAYLIST_NAME_LENGTH 个字符"),
+            )
         }
 
         return Result.success(payload)

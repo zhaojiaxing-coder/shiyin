@@ -75,6 +75,32 @@ class LibraryViewModelTest {
         assertThat((state as LibraryUiState.Failed).kind).isEqualTo(ErrorKind.PERMISSION)
     }
 
+    // Spec: SPEC-LIB-02
+    @Test
+    fun `refresh after permission grant recovers from failed state`() = runTest(mainDispatcherRule.testDispatcher) {
+        var granted = false
+        val repository = object : SongRepository {
+            override fun observeSongs(): Flow<List<Song>> = flow {
+                if (!granted) throw SecurityException("denied")
+                emit(listOf(song(1, "晴天", "周杰伦")))
+            }
+
+            override suspend fun getSong(songId: Long): Song? = null
+        }
+        val viewModel = viewModel(repository)
+
+        backgroundScope.launch { viewModel.uiState.collect {} }
+        runCurrent()
+        assertThat(viewModel.uiState.value).isInstanceOf(LibraryUiState.Failed::class.java)
+
+        // 用户去系统设置授权后返回
+        granted = true
+        viewModel.refresh()
+        runCurrent()
+
+        assertThat(viewModel.uiState.value).isInstanceOf(LibraryUiState.Content::class.java)
+    }
+
     // Spec: SPEC-LIB-04
     @Test
     fun `title sort is case insensitive`() = runTest(mainDispatcherRule.testDispatcher) {

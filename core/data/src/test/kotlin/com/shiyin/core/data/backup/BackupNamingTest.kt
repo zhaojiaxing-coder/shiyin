@@ -33,4 +33,27 @@ class BackupNamingTest {
 
         assertThat(BackupNaming.uniqueName("深夜", existing)).isEqualTo("深夜（导入 4）")
     }
+
+    // Spec: SPEC-BACKUP-03
+    @Test
+    fun `long name is truncated so that suffix keeps the length limit`() {
+        val base = "名".repeat(40)
+
+        val renamed = BackupNaming.uniqueName(base, setOf(base))
+
+        assertThat(renamed.length).isAtMost(40)
+        assertThat(renamed).endsWith("（导入）")
+    }
+
+    // Spec: SPEC-BACKUP-03
+    @Test
+    fun `indexed suffix also respects the length limit`() {
+        val base = "名".repeat(40)
+        val first = BackupNaming.uniqueName(base, setOf(base))
+
+        val second = BackupNaming.uniqueName(base, setOf(base, first))
+
+        assertThat(second.length).isAtMost(40)
+        assertThat(second).endsWith("（导入 2）")
+    }
 }
