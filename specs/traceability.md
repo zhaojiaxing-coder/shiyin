@@ -6,6 +6,9 @@
 | --- | --- | --- | --- |
 | SPEC-ABOUT-01 | `080-about.md` | 关于页展示本机统计（曲目 / 收藏 / 歌单），统计卡为 XML 布局经 `AndroidView` 嵌入 | `feature/about/src/test/kotlin/com/shiyin/feature/about/StatsCardLayoutTest.kt` |
 | SPEC-ABOUT-02 | `080-about.md` | 许可清单页为 XML + ViewBinding + RecyclerView，数据来自 `assets/licenses.json`，页内嵌 ComposeView | `app/src/androidTest/kotlin/com/shiyin/player/LicensesActivityTest.kt`<br>`feature/about/src/test/kotlin/com/shiyin/feature/about/LicenseRepositoryTest.kt` |
+| SPEC-BACKUP-01 | `090-backup.md` | 通过 SAF 把收藏与歌单导出为单个 JSON 文件（`application/json`，不需要存储权限） | `core/data/src/test/kotlin/com/shiyin/core/data/backup/BackupCodecTest.kt` |
+| SPEC-BACKUP-02 | `090-backup.md` | 导入前完整校验：空内容、结构损坏、版本不支持、空歌单名一律拒绝，且不产生部分写入 | `core/data/src/test/kotlin/com/shiyin/core/data/backup/BackupCodecTest.kt` |
+| SPEC-BACKUP-03 | `090-backup.md` | 恢复时的冲突处理：重名歌单追加「（导入）」，重复歌曲去重，已存在的收藏不重复切换 | `core/data/src/test/kotlin/com/shiyin/core/data/backup/BackupNamingTest.kt` |
 | SPEC-COLLECT-01 | `040-collection.md` | 收藏可一键切换，重复点击不会产生脏数据 | `core/database/src/test/kotlin/com/shiyin/core/database/FavoriteDaoTest.kt` |
 | SPEC-COLLECT-02 | `040-collection.md` | 歌单追加歌曲按插入顺序递增 position，同一首不重复入表 | `core/database/src/test/kotlin/com/shiyin/core/database/PlaylistDaoTest.kt` |
 | SPEC-COLLECT-03 | `040-collection.md` | 歌单列表展示歌曲数；删除歌单级联删除关联 | `core/database/src/test/kotlin/com/shiyin/core/database/PlaylistDaoTest.kt` |

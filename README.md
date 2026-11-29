@@ -22,6 +22,7 @@
 | 搜索 | 本地即时搜索，300ms 防抖，标题前缀 > 标题 > 歌手 > 专辑的相关度排序 |
 | 歌词 | LRC 解析 + 当前行高亮；来自 lrclib，命中缓存后离线可用 |
 | 封面 | iTunes 公开检索，600×600，内存缓存 |
+| 备份 | 收藏与歌单导出为 JSON（SAF，无需存储权限）；导入前完整校验，重名歌单自动改名 |
 | 关于 | 本机统计（曲目/收藏/歌单）、开源许可、技术栈说明；统计卡为 XML 布局嵌入 Compose |
 | 主题 | 三态主题 + Material You 动态取色（Android 12+） |
 
@@ -102,8 +103,8 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
      └──────────────── tools/spec_check.py 双向校验 ◄──────────────────────────┘
 ```
 
-- 38 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT}-nn`；
-- 33 条已有测试守护（79 个 JVM 用例 + 5 个 UI 用例），其余 5 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
+- 41 条需求，编号 `SPEC-{LIB,PLAYER,SEARCH,COLLECT,ENRICH,SETTINGS,PERM,ABOUT,BACKUP}-nn`；
+- 36 条已有测试守护（90 个 JVM 用例 + 5 个 UI 用例），其余 5 条为纯系统级行为，列在 `docs/verification.md` 的手工矩阵；
 - 任一测试引用了不存在的需求 ID → 校验脚本直接失败（防止"测试写了个假的规格号"）；
 - 追踪矩阵由脚本生成：`specs/traceability.md`。
 
@@ -122,6 +123,7 @@ specs/*.md  ──(需求 ID + GIVEN/WHEN/THEN)──> 实现  ──(// Spec: S
 | 经典 View 体系 | `feature/about`：XML 布局、ViewBinding、RecyclerView + ListAdapter、经典 Activity |
 | 互操作 | `AboutScreen` 的 `AndroidView`（Compose→View）、`activity_licenses.xml` 的 `ComposeView`（View→Compose） |
 | 后台任务 | `core/data/lyric/LyricCacheWorker`（WorkManager 周期任务 + 约束）、`ShiyinApplication` 的调度 |
+| 文件与权限 | SAF：`CreateDocument` / `OpenDocument`、Uri 授权模型、流式读写与 1 MiB 上限（`core/data/backup`、`feature/profile`） |
 | 构建与发布 | `gradle/libs.versions.toml`、`build-logic/convention`、`app/build.gradle.kts`（R8/签名）、`.github/workflows/ci.yml` |
 
 ## 技术栈
@@ -137,6 +139,7 @@ Kotlin 2.0.21 · Compose BOM 2024.12.01 · Material 3 · XML/View + ViewBinding 
 | `docs/architecture.md` | 分层、数据流、线程模型、错误策略、测试策略 |
 | `docs/verification.md` | 已实测项、待执行命令、手工验收矩阵、风险登记 |
 | `docs/tech-coverage.md` | Android 技术栈覆盖矩阵：已覆盖 / 本轮新增 / 未覆盖及原因 |
+| `docs/research-backup.md` | 备份落盘方式调研：SAF vs MediaStore vs 应用目录，关键接口约束与风险 |
 | `docs/adr/` | 5 份架构决策记录 |
 | `specs/` | 产品与能力规格、任务拆解 |
 

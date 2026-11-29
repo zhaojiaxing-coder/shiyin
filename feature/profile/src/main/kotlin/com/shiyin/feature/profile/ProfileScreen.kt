@@ -1,5 +1,8 @@
 package com.shiyin.feature.profile
 
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -27,12 +30,14 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
@@ -52,14 +57,38 @@ fun ProfileRoute(
     onOpenRecent: () -> Unit,
     onOpenAbout: () -> Unit,
     viewModel: ProfileViewModel = hiltViewModel(),
+    backupViewModel: BackupViewModel = hiltViewModel(),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val context = LocalContext.current
+
+    // SAF：不需要任何存储权限，用户自己选位置（含云盘）。
+    val exportLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument(BACKUP_MIME_TYPE),
+    ) { uri -> uri?.let(backupViewModel::export) }
+
+    val importLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument(),
+    ) { uri -> uri?.let(backupViewModel::import) }
+
+    val backupEvent by backupViewModel.event.collectAsStateWithLifecycle()
+    LaunchedEffect(backupEvent) {
+        val event = backupEvent ?: return@LaunchedEffect
+        val text = when (event) {
+            is BackupEvent.Done -> event.message
+            is BackupEvent.Failed -> event.message
+        }
+        Toast.makeText(context, text, Toast.LENGTH_LONG).show()
+        backupViewModel.consumeEvent()
+    }
 
     ProfileScreen(
         state = state,
         onOpenFavorites = onOpenFavorites,
         onOpenRecent = onOpenRecent,
         onOpenAbout = onOpenAbout,
+        onExportBackup = { exportLauncher.launch(defaultBackupFileName()) },
+        onImportBackup = { importLauncher.launch(arrayOf(BACKUP_MIME_TYPE)) },
         onPlayFavorite = { song ->
             viewModel.playFavorite(song)
             onOpenPlayer()
@@ -84,6 +113,8 @@ fun ProfileScreen(
     onOpenFavorites: () -> Unit,
     onOpenRecent: () -> Unit,
     onOpenAbout: () -> Unit,
+    onExportBackup: () -> Unit,
+    onImportBackup: () -> Unit,
     onPlayFavorite: (Song) -> Unit,
     onPlayRecent: (Song) -> Unit,
     onOpenPlaylist: (Long) -> Unit,
@@ -174,6 +205,22 @@ fun ProfileScreen(
         }
 
         item { ShiyinDivider(modifier = Modifier.padding(vertical = 8.dp)) }
+        item { SectionHeader(title = "数据备份") }
+        item {
+            ActionRow(
+                title = "导出备份",
+                subtitle = "把收藏与歌单写入一个 JSON 文件，不需要存储权限",
+                onClick = onExportBackup,
+            )
+        }
+        item {
+            ActionRow(
+                title = "导入备份",
+                subtitle = "从 JSON 文件恢复；重名歌单会追加「（导入）」，不覆盖原歌单",
+                onClick = onImportBackup,
+            )
+        }
+
         item { SectionHeader(title = "外观") }
         item {
             Row(
@@ -368,6 +415,27 @@ private fun PlaylistRow(
 }
 
 @Composable
+private fun ActionRow(
+    title: String,
+    subtitle: String,
+    onClick: () -> Unit,
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 10.dp),
+    ) {
+        Text(text = title, style = MaterialTheme.typography.bodyLarge)
+        Text(
+            text = subtitle,
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+}
+
+@Composable
 private fun SettingSwitchRow(
     title: String,
     subtitle: String,
@@ -434,4 +502,9 @@ private fun ThemeMode.label(): String = when (this) {
 }
 
 private const val SECTION_PREVIEW = 5
+private const val BACKUP_MIME_TYPE = "application/json"
+
+/** 默认文件名带日期，避免用户多次导出时互相覆盖（SAF 不覆盖已有文件）。 */
+private fun defaultBackupFileName(): String =
+    "shiyin-backup-${java.time.LocalDate.now()}.json"
 private const val MAX_NAME_LENGTH = 40

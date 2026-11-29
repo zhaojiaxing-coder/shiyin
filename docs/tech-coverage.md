@@ -5,7 +5,7 @@
 ## 1. 结论
 
 - 主链路（数据 → 播放 → 界面 → 构建）已形成闭环；
-- 本轮补齐 7 项工程上高频、教学价值高的内容：XML/View 体系、ViewBinding、RecyclerView、经典 Activity、Compose↔View 双向互操作、WorkManager、SplashScreen；
+- 已补齐 11 项工程高频内容：XML/View 体系、ViewBinding、RecyclerView、经典 Activity、Compose↔View 双向互操作、WorkManager、SplashScreen、SAF 文件读写、JSON 格式版本化、Espresso、assets 读取；
 - 仍有 6 项未做，其中 3 项属于「需要真机/性能基线才能验证」，2 项属于「引入后维护成本高于收益」，1 项是明确的工程债（字符串未资源化）。
 
 ## 2. 覆盖矩阵
@@ -23,7 +23,9 @@
 | 网络 | Retrofit + OkHttp + kotlinx.serialization + 超时与 UA | 已有 | `core/network` |
 | 本地存储 | Room（实体/DAO/事务/Flow 查询） | 已有 | `core/database` |
 | 本地存储 | DataStore Preferences（设置 + 搜索历史 JSON） | 已有 | `core/datastore` |
-| 本地存储 | **assets 读取 + JSON 解析** | **本轮新增** | `feature/about/LicenseRepository` |
+| 本地存储 | **assets 读取 + JSON 解析** | 本轮新增 | `feature/about/LicenseRepository` |
+| 本地存储 | **SAF 导出/导入（CreateDocument / OpenDocument）+ 流式读写与大小上限** | **本轮新增** | `core/data/backup`、`feature/profile` |
+| 兼容性 | **文件格式版本化（schemaVersion 校验 + 未知字段容忍）** | **本轮新增** | `core/data/backup/BackupCodec` |
 | 异步 | Coroutines / Flow / 防抖 / 并发拉取 | 已有 | `core/common`、`feature/*` |
 | 异步 | **WorkManager（周期任务 + 约束 + 唯一任务）** | **本轮新增** | `core/data/lyric/LyricCacheWorker`、`ShiyinApplication` |
 | 后台媒体 | ExoPlayer、MediaSession、前台服务类型、通知控制 | 已有 | `core/media` |

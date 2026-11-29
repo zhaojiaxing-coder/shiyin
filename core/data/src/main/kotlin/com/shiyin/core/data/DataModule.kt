@@ -4,6 +4,8 @@ import com.shiyin.core.common.AppDispatchers
 import com.shiyin.core.common.DefaultAppDispatchers
 import com.shiyin.core.common.TimeSource
 import com.shiyin.core.data.artwork.ArtworkRepository
+import com.shiyin.core.data.backup.BackupRepository
+import com.shiyin.core.data.backup.DefaultBackupRepository
 import com.shiyin.core.data.artwork.DefaultArtworkRepository
 import com.shiyin.core.data.collection.CollectionRepository
 import com.shiyin.core.data.collection.DefaultCollectionRepository
@@ -48,6 +50,9 @@ abstract class DataModule {
 
     @Binds
     abstract fun bindSearchHistoryRepository(impl: DefaultSearchHistoryRepository): SearchHistoryRepository
+
+    @Binds
+    abstract fun bindBackupRepository(impl: DefaultBackupRepository): BackupRepository
 
     companion object {
 
