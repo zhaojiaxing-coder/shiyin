@@ -39,6 +39,8 @@ CI 的执行入口在 `.github/workflows/ci.yml`；`tools/spec_check.py --write`
 只读与本次任务相关的分支。需求先在 `specs/` 定义，再由测试上的 `// Spec: SPEC-XXX-nn`
 关联；引用存在不等于行为已验收，仍需对应测试结果或 `docs/verification.md` 的手工记录。
 
+架构治理或时间源变更：先读 `docs/governance/PROGRESS.md` 与 `docs/governance/TASKS.md`，再按需读对应 ADR；未运行的测试与构建状态保留为未验证。
+
 ## 改动边界
 
 - feature 的跨页装配由 `:app` 负责；领域模型放 `core:model`，不带 Android 类型。

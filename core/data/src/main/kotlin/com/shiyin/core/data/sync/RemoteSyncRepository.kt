@@ -1,6 +1,7 @@
 package com.shiyin.core.data.sync
 
 import com.shiyin.core.common.AppDispatchers
+import com.shiyin.core.common.TimeSource
 import com.shiyin.core.database.dao.SyncOutboxDao
 import com.shiyin.core.database.entity.SyncOutboxEntity
 import com.shiyin.core.datastore.BackendStore
@@ -39,6 +40,7 @@ class RemoteSyncRepository @Inject constructor(
     private val outboxDao: SyncOutboxDao,
     private val dispatchers: AppDispatchers,
     private val json: Json,
+    private val timeSource: TimeSource,
 ) {
 
     suspend fun ensureDevice(): String = withContext(dispatchers.io) {
@@ -72,7 +74,7 @@ class RemoteSyncRepository @Inject constructor(
                     op = op,
                     payload = payload.toString(),
                     logicalTs = logicalTs,
-                    updatedAtSec = System.currentTimeMillis() / 1000,
+                    updatedAtSec = timeSource.nowMillis() / 1000,
                 ),
             ),
         )
@@ -98,7 +100,7 @@ class RemoteSyncRepository @Inject constructor(
             },
         )
         val response = apiProvider.api(backendStore.baseUrl.first()).pushSync(bearer(token), request)
-        outboxDao.markSynced(pending.map { it.opId }, System.currentTimeMillis() / 1000)
+        outboxDao.markSynced(pending.map { it.opId }, timeSource.nowMillis() / 1000)
         response
     }
 
@@ -117,7 +119,7 @@ class RemoteSyncRepository @Inject constructor(
     }
 
     suspend fun pruneSynced(retentionSec: Long = 7 * 24 * 3600L) = withContext(dispatchers.io) {
-        outboxDao.pruneSynced(System.currentTimeMillis() / 1000 - retentionSec)
+        outboxDao.pruneSynced(timeSource.nowMillis() / 1000 - retentionSec)
     }
 
     private suspend fun requireToken(): String =
