@@ -43,7 +43,7 @@ class ApiIntegrationTest @Autowired constructor(
         )
         val token = response.body?.get("token") as? String
             ?: error("register 未返回 token：${response.statusCode}")
-        return response.statusCode to token
+        return HttpStatus.valueOf(response.statusCode.value()) to token
     }
 
     private fun multipartHeaders(token: String) = HttpHeaders().apply {
@@ -61,7 +61,8 @@ class ApiIntegrationTest @Autowired constructor(
         val resource = object : ByteArrayResource(bytes) {
             override fun getFilename(): String = filename
         }
-        val partHeaders = HttpHeaders().apply { contentType = MediaType.parseMediaType(contentType) }
+        val mediaType = MediaType.parseMediaType(contentType)
+        val partHeaders = HttpHeaders().apply { this.contentType = mediaType }
         val body = LinkedMultiValueMap<String, Any>().apply {
             add("file", HttpEntity(resource, partHeaders))
             title?.let { add("title", it) }
