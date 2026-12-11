@@ -1,6 +1,7 @@
 plugins {
     id("shiyin.android.library")
     id("shiyin.android.hilt")
+    id("org.jetbrains.kotlin.plugin.serialization")
 }
 
 android {

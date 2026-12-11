@@ -104,12 +104,12 @@ class DataLayerIntegrationTest @Autowired constructor(
     // Spec: SPEC-DATA-08
     @Test
     fun `email must be verified before login and reset token is single use`() {
-        val email = "data-identity@example.com"
+        val email = "data_identity@example.com"
         val token = register("data_identity", "abcd1234", email)
         assertThat(token).isNotBlank()
         assertThat(login(email, "abcd1234")).isEqualTo(HttpStatus.UNAUTHORIZED)
 
-        val user = users.findByUsername("data-identity")!!
+        val user = users.findByUsername("data_identity")!!
         codes.save(
             VerificationCodeEntity(
                 targetHash = hmac("EMAIL", email),
@@ -147,7 +147,7 @@ class DataLayerIntegrationTest @Autowired constructor(
             "/api/auth/password-reset/request",
             HttpMethod.POST,
             HttpEntity(
-                mapOf("target" to "data-identity@example.com"),
+                mapOf("target" to "data_identity@example.com"),
                 HttpHeaders().apply { contentType = MediaType.APPLICATION_JSON },
             ),
             Map::class.java,
@@ -195,7 +195,7 @@ class DataLayerIntegrationTest @Autowired constructor(
             listOf(favoriteChange("op-del-1", "song-A", op = "DELETE", observedSeq = 0)),
         )
         assertThat(staleDelete.statusCode).isEqualTo(HttpStatus.OK)
-        assertThat(favorites.findAllByUserIdAndSongKey(users.findByUsername("data-sync")!!.id!!, "song-A"))
+        assertThat(favorites.findAllByUserIdAndSongKey(users.findByUsername("data_sync")!!.id!!, "song-A"))
             .hasSize(1)
             .allSatisfy { assertThat(it.removedAt).isNull() }
 
@@ -205,8 +205,10 @@ class DataLayerIntegrationTest @Autowired constructor(
             HttpEntity<Void>(auth(token)),
             Map::class.java,
         )
-        assertThat((pull.body!!["changes"] as List<*>)).hasSize(2) // 重复 op 不产生新变更
-        assertThat(pull.body!!["nextSeq"]).isEqualTo(2L)
+        val pulled = pull.body!!["changes"] as List<*>
+        assertThat(pulled).hasSize(2) // 重复 op 不产生新变更
+        // seq 是全局自增，会夹入其他测试的变更；nextSeq 应等于本批最后一条的 seq。
+        assertThat(pull.body!!["nextSeq"]).isEqualTo((pulled.last() as Map<*, *>)["seq"])
     }
 
     // Spec: SPEC-DATA-04
@@ -233,7 +235,7 @@ class DataLayerIntegrationTest @Autowired constructor(
                     ("payload" to mapOf("songKey" to "song-B", "playCountDelta" to 3, "lastPlayedAt" to 100)),
             ),
         )
-        val row = history.findByUserIdAndSongKey(users.findByUsername("data-history")!!.id!!, "song-B")!!
+        val row = history.findByUserIdAndSongKey(users.findByUsername("data_history")!!.id!!, "song-B")!!
         assertThat(row.playCount).isEqualTo(5)
         assertThat(row.lastPlayedAt).isEqualTo(500)
     }
