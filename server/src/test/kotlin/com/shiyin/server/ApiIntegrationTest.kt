@@ -32,7 +32,7 @@ class ApiIntegrationTest @Autowired constructor(
     private val rest: TestRestTemplate,
 ) {
 
-    private fun register(username: String, password: String): Pair<HttpStatus, String?> {
+    private fun register(username: String, password: String): Pair<HttpStatus, String> {
         val headers = HttpHeaders().apply { contentType = MediaType.APPLICATION_JSON }
         val body = mapOf("username" to username, "password" to password)
         val response = rest.exchange(
@@ -41,7 +41,8 @@ class ApiIntegrationTest @Autowired constructor(
             HttpEntity(body, headers),
             Map::class.java,
         )
-        val token = (response.body?.get("token") as? String)
+        val token = response.body?.get("token") as? String
+            ?: error("register 未返回 token：${response.statusCode}")
         return response.statusCode to token
     }
 
