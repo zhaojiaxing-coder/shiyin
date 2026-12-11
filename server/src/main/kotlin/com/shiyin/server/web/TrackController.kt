@@ -3,6 +3,7 @@ package com.shiyin.server.web
 import com.shiyin.server.config.ShiyinProperties
 import com.shiyin.server.domain.TrackEntity
 import com.shiyin.server.domain.TrackRepository
+import com.shiyin.server.domain.UserRepository
 import org.springframework.dao.DataIntegrityViolationException
 import org.springframework.http.HttpStatus
 import org.springframework.http.ResponseEntity
