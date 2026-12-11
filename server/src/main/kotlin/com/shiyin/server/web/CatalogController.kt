@@ -73,7 +73,7 @@ class CatalogController(
             }
         }
         val now = nowSec()
-        val entity = metadata.findByTrackId(track.id!!) ?: TrackMetadataEntity(trackId = track.id, updatedAt = now)
+        val entity = metadata.findByTrackId(trackId) ?: TrackMetadataEntity(trackId = trackId, updatedAt = now)
         entity.matchKey = request.matchKey
         entity.artist = request.artist
         entity.album = request.album
@@ -114,9 +114,9 @@ class CatalogController(
             throw ApiException(HttpStatus.BAD_REQUEST, "invalid_request", "歌词字段不合法")
         }
         val now = nowSec()
-        val entity = lyrics.findByTrackIdAndLangAndHasSync(track.id!!, request.lang, request.hasSync)
+        val entity = lyrics.findByTrackIdAndLangAndHasSync(trackId, request.lang, request.hasSync)
             ?: TrackLyricsEntity(
-                trackId = track.id,
+                trackId = trackId,
                 lang = request.lang,
                 hasSync = request.hasSync,
                 fetchedAt = now,
@@ -156,10 +156,10 @@ class CatalogController(
         try {
             target.writeBytes(bytes)
             val now = nowSec()
-            val existing = covers.findByTrackId(track.id!!)
+            val existing = covers.findByTrackId(trackId)
             val oldRelative = existing?.relPath
             val entity = existing ?: TrackCoverEntity(
-                trackId = track.id,
+                trackId = trackId,
                 relPath = relative,
                 mimeType = mimeOf(extension),
                 sha256 = sha,
