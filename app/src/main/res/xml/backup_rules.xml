@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  API 30 及以下的自动备份规则。
+  收藏、歌单、播放历史在 Room 里，继续参与备份；
+  Preferences DataStore 里含远端登录 JWT，不能随云备份离开设备。
+-->
+<full-backup-content>
+    <exclude domain="file" path="datastore/settings.preferences_pb" />
+</full-backup-content>

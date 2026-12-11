@@ -54,6 +54,7 @@ class PlaybackConnection @Inject constructor(
     val queue: StateFlow<List<QueueEntry>> = _queue.asStateFlow()
 
     private var controller: MediaController? = null
+    private var connecting = false
     private var ticker: Job? = null
 
     /** 冷启动时 controller 可能还没连上，先把恢复请求挂起，连上后再执行。 */
@@ -61,6 +62,20 @@ class PlaybackConnection @Inject constructor(
 
     /** 恢复上次播放不是「用户播放」，必须跳过这一次历史记录，否则每次冷启动都会加一次播放次数。 */
     private var suppressNextHistoryRecord = false
+
+    /**
+     * 服务被回收（例如划掉最近任务且未在播放）时 controller 会断开。
+     * 必须清掉引用，否则下一次 connect() 看到 controller != null 就直接返回，
+     * 播放控制会一直作用在一个已断开的会话上。
+     */
+    private val controllerListener = object : MediaController.Listener {
+        override fun onDisconnected(controller: MediaController) {
+            if (this@PlaybackConnection.controller !== controller) return
+            this@PlaybackConnection.controller = null
+            stopTicker()
+            _snapshot.update { it.copy(connected = false, isPlaying = false) }
+        }
+    }
 
     private val playerListener = object : Player.Listener {
 
@@ -119,11 +134,15 @@ class PlaybackConnection @Inject constructor(
     }
 
     fun connect() {
-        if (controller != null) return
+        if (controller != null || connecting) return
+        connecting = true
 
-        val future = MediaController.Builder(context, sessionToken).buildAsync()
+        val future = MediaController.Builder(context, sessionToken)
+            .setListener(controllerListener)
+            .buildAsync()
         future.addListener(
             {
+                connecting = false
                 val connected = runCatching { future.get() }.getOrNull()
                 controller = connected
                 connected?.addListener(playerListener)

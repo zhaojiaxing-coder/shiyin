@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Debug 构建允许明文 HTTP：本地调试服务端常用 http://10.0.2.2:8080（模拟器）
+  或局域网 IP。Release 不声明该属性，默认只允许 HTTPS。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application android:usesCleartextTraffic="true" />
+
+</manifest>
