@@ -105,7 +105,7 @@ class DataLayerIntegrationTest @Autowired constructor(
     @Test
     fun `email must be verified before login and reset token is single use`() {
         val email = "data-identity@example.com"
-        val token = register("data-identity", "abcd1234", email)
+        val token = register("data_identity", "abcd1234", email)
         assertThat(token).isNotBlank()
         assertThat(login(email, "abcd1234")).isEqualTo(HttpStatus.UNAUTHORIZED)
 
@@ -170,7 +170,7 @@ class DataLayerIntegrationTest @Autowired constructor(
     // Spec: SPEC-DATA-09
     @Test
     fun `duplicate op_id is idempotent and delete cannot remove an unseen add`() {
-        val token = register("data-sync", "abcd1234")!!
+        val token = register("data_sync", "abcd1234")!!
         rest.exchange(
             "/api/devices/register",
             HttpMethod.POST,
@@ -213,7 +213,7 @@ class DataLayerIntegrationTest @Autowired constructor(
     // Spec: SPEC-DATA-09
     @Test
     fun `play counts accumulate and last played time never goes backwards`() {
-        val token = register("data-history", "abcd1234")!!
+        val token = register("data_history", "abcd1234")!!
         val base = mapOf(
             "entity" to "PLAY_HISTORY",
             "entityKey" to "song-B",
@@ -242,8 +242,8 @@ class DataLayerIntegrationTest @Autowired constructor(
     // Spec: SPEC-DATA-09
     @Test
     fun `another user cannot pull sync changes or read catalog data`() {
-        val ownerToken = register("data-owner", "abcd1234")!!
-        val otherToken = register("data-other", "abcd1234")!!
+        val ownerToken = register("data_owner", "abcd1234")!!
+        val otherToken = register("data_other", "abcd1234")!!
         push(ownerToken, "device-owner", listOf(favoriteChange("op-private", "private-song")))
 
         val otherPull = rest.exchange(
@@ -268,7 +268,7 @@ class DataLayerIntegrationTest @Autowired constructor(
     // Spec: SPEC-DATA-10
     @Test
     fun `metadata lyrics and cover are owned and readable by the uploader`() {
-        val token = register("data-catalog", "abcd1234")!!
+        val token = register("data_catalog", "abcd1234")!!
         val trackId = upload(token)
 
         val metadata = rest.exchange(
