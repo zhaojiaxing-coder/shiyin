@@ -6,6 +6,16 @@ plugins {
     id("io.spring.dependency-management") version "1.1.7"
 }
 
+// Gradle 插件类路径里的 commons-compress 版本较旧，与 Spring Boot bootJar 使用的
+// ZipArchiveOutputStream 方法签名不兼容；强制升到新版本。
+buildscript {
+    configurations.classpath {
+        resolutionStrategy {
+            force("org.apache.commons:commons-compress:1.27.1")
+        }
+    }
+}
+
 group = "com.shiyin"
 version = "0.1.0"
 
