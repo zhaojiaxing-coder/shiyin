@@ -8,7 +8,6 @@ import com.shiyin.core.testing.MainDispatcherRule
 import io.mockk.Ordering
 import io.mockk.coJustRun
 import io.mockk.coVerify
-import io.mockk.any
 import io.mockk.every
 import io.mockk.mockk
 import kotlinx.coroutines.ExperimentalCoroutinesApi

@@ -34,8 +34,8 @@ class SearchHistoryStoreTest {
         SearchHistoryStore(ApplicationProvider.getApplicationContext<Context>(), testDispatchers)
 
     @Before
-    fun resetHistory() = runBlocking {
-        store().clear()
+    fun resetHistory() {
+        runBlocking { store().clear() }
     }
 
     // Spec: SPEC-SEARCH-04
