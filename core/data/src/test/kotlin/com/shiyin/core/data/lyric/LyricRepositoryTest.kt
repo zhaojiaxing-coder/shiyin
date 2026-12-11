@@ -136,7 +136,7 @@ class LyricRepositoryTest {
         }
     }
 
-    private class FakeLyricDao : LyricDao() {
+    private class FakeLyricDao : LyricDao {
         private val rows = mutableMapOf<String, LyricEntity>()
 
         override suspend fun find(matchKey: String): LyricEntity? = rows[matchKey]

@@ -88,18 +88,26 @@ class ApiIntegrationTest @Autowired constructor(
     // Spec: SPEC-SERVER-02
     @Test
     fun `duplicate username is rejected with 409`() {
-        register("bob", "abcd1234")
-        val (status, _) = register("bob", "abcd1234")
+        val headers = HttpHeaders().apply { contentType = MediaType.APPLICATION_JSON }
+        val body = mapOf("username" to "bob", "password" to "abcd1234")
+        rest.exchange("/api/auth/register", HttpMethod.POST, HttpEntity(body, headers), Map::class.java)
+        val second = rest.exchange(
+            "/api/auth/register", HttpMethod.POST, HttpEntity(body, headers), Map::class.java,
+        )
 
-        assertThat(status).isEqualTo(HttpStatus.CONFLICT)
+        assertThat(second.statusCode).isEqualTo(HttpStatus.CONFLICT)
     }
 
     // Spec: SPEC-SERVER-02
     @Test
     fun `weak password is rejected with 400`() {
-        val (status, _) = register("carol", "abcdefgh")
+        val headers = HttpHeaders().apply { contentType = MediaType.APPLICATION_JSON }
+        val body = mapOf("username" to "carol", "password" to "abcdefgh")
+        val response = rest.exchange(
+            "/api/auth/register", HttpMethod.POST, HttpEntity(body, headers), Map::class.java,
+        )
 
-        assertThat(status).isEqualTo(HttpStatus.BAD_REQUEST)
+        assertThat(response.statusCode).isEqualTo(HttpStatus.BAD_REQUEST)
     }
 
     // Spec: SPEC-SERVER-02
