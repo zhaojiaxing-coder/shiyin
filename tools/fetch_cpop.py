@@ -24,7 +24,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 API = "https://musicbrainz.org/ws/2/recording"
-USER_AGENT = "ShiyinDatasetBot/1.0 (+https://gitee.com/have-a-cup-of-java11/shiyin)"
+USER_AGENT = "ShiyinDatasetBot/1.0 (+https://github.com/zhaojiaxing-coder/shiyin)"
 MIN_DELAY_SEC = 1.5
 MIN_DURATION_MS = 60_000
 MAX_DURATION_MS = 600_000

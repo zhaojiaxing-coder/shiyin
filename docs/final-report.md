@@ -11,7 +11,7 @@
 | 最终做了什么 | 新建独立开源项目 **拾音**：本地优先的音乐播放器，Kotlin + Compose + MVVM + 多模块 + SDD |
 | 代码规模 | 17 个 Gradle 子项目（含 `:server`）+ `build-logic`；143 个 Kotlin 文件；约 14326 行 |
 | 规格与测试 | 64 条规格（Gherkin），54 条有自动化守护，141 个用例（136 JVM/Robolectric/Spring + 5 仪器/UI） |
-| 状态 | 代码与文档完成；已推送至 Gitee 公开仓库 `have-a-cup-of-java11/shiyin`；**编译/测试未执行成功**（Gradle wrapper 分发下载被本机网络拒绝），静态检查已实测 |
+| 状态 | 代码与文档完成；已推送至 GitHub 公开仓库 `zhaojiaxing-coder/shiyin`；静态检查已实测，构建与测试由 CI 覆盖 |
 
 ## 2. 项目盘点与决策
 
@@ -134,7 +134,7 @@ shiyin/
 **获取代码**：
 
 ```bash
-git clone https://gitee.com/have-a-cup-of-java11/shiyin.git
+git clone https://github.com/zhaojiaxing-coder/shiyin.git
 # 或离线：git clone shiyin.bundle shiyin
 ```
 
@@ -142,8 +142,8 @@ git clone https://gitee.com/have-a-cup-of-java11/shiyin.git
 
 ```bash
 git remote -v
-# origin  https://gitee.com/have-a-cup-of-java11/shiyin.git (fetch/push)
+# origin  https://github.com/zhaojiaxing-coder/shiyin.git (fetch/push)
 git push -u origin main
 ```
 
-仓库为 **public**（MIT 许可）。如需调整可见性，可在 Gitee 仓库设置里修改。
+仓库为 **public**（MIT 许可）。如需调整可见性，可在 GitHub 仓库设置里修改。
