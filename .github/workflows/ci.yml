@@ -61,5 +61,5 @@ jobs:
             ~/.gradle/wrapper
           key: gradle-server-${{ hashFiles('**/*.gradle.kts', 'gradle/libs.versions.toml') }}
 
-      - name: Server tests and boot jar
-        run: ./gradlew :server:test :server:bootJar --stacktrace
+      - name: Server tests and jar
+        run: ./gradlew :server:test :server:jar --stacktrace

@@ -37,10 +37,10 @@ class PlaybackService : MediaSessionService() {
             .setHandleAudioBecomingNoisy(true)
             .build()
 
-        mediaSession = MediaSession.Builder(this, player)
-            // 没有 sessionActivity 时 Media3 生成的通知没有内容 Intent，点按不会有反应。
-            .setSessionActivity(launchIntent())
-            .build()
+        val sessionBuilder = MediaSession.Builder(this, player)
+        // 没有 sessionActivity 时 Media3 生成的通知没有内容 Intent，点按不会有反应。
+        launchIntent()?.let(sessionBuilder::setSessionActivity)
+        mediaSession = sessionBuilder.build()
     }
 
     private fun launchIntent(): PendingIntent? {
