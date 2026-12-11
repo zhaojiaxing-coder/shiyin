@@ -1,0 +1,48 @@
+# Shiyin（拾音）
+
+> 本地优先的 Android 音乐播放器：曲库、播放、收藏、歌单与备份全部在设备内完成，默认不登录、不上传，联网只用于可关闭的封面与歌词补全。
+
+## 基本信息
+
+- 平台：Android（minSdk 24，targetSdk 35）
+- 语言 / UI：Kotlin 2.0.21、Jetpack Compose、Material 3
+- 架构：MVVM + 单向数据流（UDF）、多模块、Hilt
+- 播放：Media3 ExoPlayer + MediaSessionService
+- 存储：MediaStore（曲库唯一真源）、Room、DataStore、SAF
+- 构建：AGP 8.7.3、Gradle 8.11.1、Gradle 约定插件
+- 许可证：MIT
+
+## 核心概念
+
+- **本地优先（local-first）**：所有状态在本机，离线可播放；联网能力可完全关闭。
+- **MediaStore 为曲库唯一真源**：不复制曲库到应用数据库，只对用户数据（收藏、歌单、历史）用 Room。
+- **规格驱动开发（SDD）**：`specs/` 中的需求带 `SPEC-XXX-nn` 编号，测试引用编号，`tools/spec_check.py` 双向校验。
+- **模块边界**：`app → feature:* → core:*`；feature 之间零依赖；feature 不直接访问 database/network。
+- **双链路**：主流程 Compose；「关于」页保留 XML/View 链路并演示双向互操作。
+
+## 关键路径
+
+- 曲库发现：`core/data` 的 MediaStore 仓储 → `feature:library`
+- 播放：`feature:player` → `PlaybackConnection` → MediaController → `core:media` 的 MediaSessionService → ExoPlayer
+- 搜索：本地即时搜索（300ms 防抖，标题前缀 > 标题 > 歌手 > 专辑）
+- 在线补全：`core:network` 的 lrclib（歌词）与 iTunes（封面），可关闭
+- 备份：SAF JSON 导出/导入，导入前完整校验，重名歌单自动改名
+- 可选服务端：`server/`（Spring Boot，JWT + PBKDF2）
+
+## 常见问题
+
+- 为什么不云同步？默认场景的曲库本来就在本机；同步骨架已存在但端侧未接入。
+- 必须联网吗？不。歌词与封面可关闭，关闭后完全离线。
+- 服务端必需吗？不。默认设备内账号。
+- 支持多少首歌？当前全量加载，超过 2000 首建议 Paging 3（Roadmap）。
+
+## 文档索引
+
+- [README](../README.md)：完整介绍、架构、快速开始、FAQ、边界
+- [架构](architecture.md)：分层、数据流、线程模型、错误策略
+- [设计决策（ADR）](adr/)：模块化、MediaStore 真源、播放内核、在线补全、权限时机
+- [技术覆盖矩阵](tech-coverage.md)
+- [验证记录](verification.md)
+- [贡献指南](../CONTRIBUTING.md)
+- [安全策略](../SECURITY.md)
+- [更新日志](../CHANGELOG.md)
