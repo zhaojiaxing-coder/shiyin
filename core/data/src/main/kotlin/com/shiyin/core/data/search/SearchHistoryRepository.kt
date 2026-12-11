@@ -24,5 +24,7 @@ class DefaultSearchHistoryRepository @Inject constructor(
 
     override suspend fun add(query: String) = store.add(query)
 
-    override suspend fun clear() = store.clear()
+    override suspend fun clear() {
+        store.clear()
+    }
 }

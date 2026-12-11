@@ -48,8 +48,13 @@ class DefaultBackendRepository @Inject constructor(
 ) : BackendRepository {
     override val backend: Flow<AuthBackend> = store.backend
     override val baseUrl: Flow<String> = store.baseUrl
-    override suspend fun setBackend(backend: AuthBackend) = store.setBackend(backend)
-    override suspend fun setBaseUrl(url: String) = store.setBaseUrl(url)
+    override suspend fun setBackend(backend: AuthBackend) {
+        store.setBackend(backend)
+    }
+
+    override suspend fun setBaseUrl(url: String) {
+        store.setBaseUrl(url)
+    }
 }
 
 /**
@@ -130,7 +135,9 @@ class RemoteAuthRepository @Inject constructor(
             )
         }
 
-    override suspend fun logout() = sessionStore.clear()
+    override suspend fun logout() {
+        sessionStore.clear()
+    }
 
     /**
      * 先按状态码映射，400 再读 `code` 区分「用户名不合法」与「密码太弱」；

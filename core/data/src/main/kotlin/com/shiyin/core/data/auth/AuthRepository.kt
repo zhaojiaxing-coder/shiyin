@@ -118,7 +118,9 @@ class DefaultAuthRepository @Inject constructor(
             AuthResult.Success(user.toAccount())
         }
 
-    override suspend fun logout() = sessionStore.clear()
+    override suspend fun logout() {
+        sessionStore.clear()
+    }
 
     private fun UserEntity.toAccount() = Account(id = id, username = username)
 }
