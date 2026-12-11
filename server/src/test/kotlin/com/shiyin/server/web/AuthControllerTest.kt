@@ -4,8 +4,8 @@ import com.shiyin.server.domain.UserEntity
 import com.shiyin.server.domain.UserRepository
 import com.shiyin.server.service.IdentityService
 import org.assertj.core.api.Assertions.assertThat
-import org.assertj.core.api.Assertions.assertThatThrownBy
 import org.junit.jupiter.api.Test
+import org.junit.jupiter.api.assertThrows
 import org.mockito.ArgumentMatchers.any
 import org.mockito.Mockito.`when`
 import org.mockito.Mockito.mock
@@ -26,12 +26,10 @@ class AuthControllerTest {
         `when`(identityService.encodePassword("abcd1234")).thenReturn("stored-hash")
         `when`(users.saveAndFlush(any(UserEntity::class.java))).thenThrow(DataIntegrityViolationException("duplicate"))
 
-        assertThatThrownBy { controller.register(RegisterRequest("race", "abcd1234")) }
-            .isInstanceOf(ApiException::class.java)
-            .satisfies { thrown ->
-                val error = thrown as ApiException
-                assertThat(error.status).isEqualTo(HttpStatus.CONFLICT)
-                assertThat(error.code).isEqualTo("username_taken")
-            }
+        val error = assertThrows<ApiException> {
+            controller.register(RegisterRequest("race", "abcd1234"))
+        }
+        assertThat(error.status).isEqualTo(HttpStatus.CONFLICT)
+        assertThat(error.code).isEqualTo("username_taken")
     }
 }

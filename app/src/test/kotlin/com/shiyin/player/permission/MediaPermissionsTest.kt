@@ -38,7 +38,7 @@ class MediaPermissionsTest {
     @Test
     fun `notification permission is not requested below 33`() {
         assertThat(MediaPermissions.notificationPermission()).isNull()
-        assertThat(MediaPermissions.requestable()).containsExactly(Manifest.permission.READ_EXTERNAL_STORAGE)
+        assertThat(MediaPermissions.requestable()).asList().containsExactly(Manifest.permission.READ_EXTERNAL_STORAGE)
     }
 
     // Spec: SPEC-PERM-02
@@ -47,6 +47,7 @@ class MediaPermissionsTest {
     fun `notification permission is requested from 33`() {
         assertThat(MediaPermissions.notificationPermission()).isEqualTo(Manifest.permission.POST_NOTIFICATIONS)
         assertThat(MediaPermissions.requestable())
+            .asList()
             .containsExactly(
                 Manifest.permission.READ_MEDIA_AUDIO,
                 Manifest.permission.POST_NOTIFICATIONS,
