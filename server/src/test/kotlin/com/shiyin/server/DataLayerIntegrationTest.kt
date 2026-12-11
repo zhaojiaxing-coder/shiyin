@@ -65,15 +65,18 @@ class DataLayerIntegrationTest @Autowired constructor(
         setBearerAuth(token)
     }
 
-    private fun login(identifier: String, password: String): HttpStatus = rest.exchange(
-        "/api/auth/login",
-        HttpMethod.POST,
-        HttpEntity(
-            mapOf("identifier" to identifier, "password" to password),
-            HttpHeaders().apply { contentType = MediaType.APPLICATION_JSON },
-        ),
-        Map::class.java,
-    ).statusCode
+    private fun login(identifier: String, password: String): HttpStatus {
+        val status = rest.exchange(
+            "/api/auth/login",
+            HttpMethod.POST,
+            HttpEntity(
+                mapOf("identifier" to identifier, "password" to password),
+                HttpHeaders().apply { contentType = MediaType.APPLICATION_JSON },
+            ),
+            Map::class.java,
+        ).statusCode
+        return HttpStatus.valueOf(status.value())
+    }
 
     private fun push(token: String, deviceId: String, changes: List<Map<String, Any>>): ResponseEntity<Map<*, *>> =
         rest.exchange(
@@ -117,14 +120,15 @@ class DataLayerIntegrationTest @Autowired constructor(
             ),
         )
         identityService.consumeCode(email, "REGISTER", "123456")
-        identityService.markVerified(user.id!!, email)
+        val userId = user.id!!
+        identityService.markVerified(userId, email)
         assertThat(login(email, "abcd1234")).isEqualTo(HttpStatus.OK)
 
         // 散列查找使用 HMAC，测试侧直接构造 token 记录，避免依赖邮件投递。
         val rawToken = "reset-token-for-test"
         resetTokens.save(
             PasswordResetTokenEntity(
-                userId = user.id,
+                userId = userId,
                 tokenHash = sha256(rawToken),
                 expiresAt = System.currentTimeMillis() / 1000 + 900,
                 createdAt = System.currentTimeMillis() / 1000,
