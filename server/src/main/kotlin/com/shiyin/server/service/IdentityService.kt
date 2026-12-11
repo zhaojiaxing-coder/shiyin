@@ -198,11 +198,12 @@ class IdentityService(
         val encoded = passwordEncoder.encode(newPassword)
         user.passwordHash = encoded
         users.save(user)
+        val userId = user.id ?: throw ApiException(HttpStatus.BAD_REQUEST, "invalid_request", "用户 id 缺失")
         passwordHistory.save(
-            UserPasswordHistoryEntity(userId = user.id, passwordHash = encoded, changedAt = now),
+            UserPasswordHistoryEntity(userId = userId, passwordHash = encoded, changedAt = now),
         )
         // 重置后导入的设备内口令必须失效，否则旧口令仍能登录。
-        localCredentials.findByUserId(user.id)?.let(localCredentials::delete)
+        localCredentials.findByUserId(userId)?.let(localCredentials::delete)
         record.usedAt = now
         resetTokens.save(record)
     }
