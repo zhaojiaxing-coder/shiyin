@@ -12,6 +12,7 @@ import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.flow.conflate
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
@@ -51,6 +52,9 @@ class MediaStoreSongRepository @Inject constructor(
 
         awaitClose { resolver.unregisterContentObserver(observer) }
     }
+        // 批量导入时 MediaStore 会连续发出大量变更；每一条都触发一次全量查询没有意义，
+        // 只保留最新一次，合并成一次重新扫描。
+        .conflate()
         .map { loadSongs() }
         .flowOn(dispatchers.io)
 

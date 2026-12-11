@@ -5,6 +5,13 @@ import android.net.Uri
 import com.shiyin.core.common.AppDispatchers
 import com.shiyin.core.common.TimeSource
 import com.shiyin.core.data.collection.CollectionRepository
+import com.shiyin.core.database.ShiyinDatabase
+import com.shiyin.core.database.dao.FavoriteDao
+import com.shiyin.core.database.dao.PlaylistDao
+import com.shiyin.core.database.entity.FavoriteEntity
+import com.shiyin.core.database.entity.PlaylistEntity
+import com.shiyin.core.database.entity.PlaylistSongEntity
+import com.shiyin.core.database.inTransaction
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withContext
@@ -23,6 +30,9 @@ interface BackupRepository {
 @Singleton
 class DefaultBackupRepository @Inject constructor(
     @ApplicationContext private val context: Context,
+    private val database: ShiyinDatabase,
+    private val favoriteDao: FavoriteDao,
+    private val playlistDao: PlaylistDao,
     private val collectionRepository: CollectionRepository,
     private val dispatchers: AppDispatchers,
     private val timeSource: TimeSource,
@@ -64,41 +74,50 @@ class DefaultBackupRepository @Inject constructor(
 
     override suspend fun import(uri: Uri): Result<RestoreSummary> = withContext(dispatchers.io) {
         runCatching {
-            // 先完整解析，任何校验失败都在写库之前返回，避免"恢复了一半"。
+            // 文件读取与格式校验在事务外完成，数据库事务里只做写入。
             val payload = BackupCodec.decode(readLimited(uri)).getOrThrow()
 
+            // 现状快照也在事务外读；写入统一放进一个事务，中途失败会整体回滚，
+            // 不会再出现"收藏恢复了一半、歌单只建了几个"的状态。
             val currentFavorites = collectionRepository.observeFavoriteIds().first()
-            var restoredFavorites = 0
-            payload.favorites.distinct().forEach { songId ->
-                if (songId !in currentFavorites) {
-                    collectionRepository.toggleFavorite(songId)
-                    restoredFavorites++
-                }
-            }
+            val favoriteIds = payload.favorites.distinct().filterNot { it in currentFavorites }
 
             val existingNames = collectionRepository.observePlaylists().first()
                 .mapTo(mutableSetOf()) { it.name }
-            var restoredPlaylists = 0
-            var restoredSongs = 0
             var renamed = 0
-
-            payload.playlists.forEach { backup ->
+            val playlistPlans = payload.playlists.map { backup ->
                 val name = BackupNaming.uniqueName(backup.name, existingNames)
                 if (name != backup.name) renamed++
-
-                val playlistId = collectionRepository.createPlaylist(name)
                 existingNames += name
-                backup.songIds.distinct().forEach { songId ->
-                    collectionRepository.addToPlaylist(playlistId, songId)
-                    restoredSongs++
+                PlaylistPlan(name = name, songIds = backup.songIds.distinct())
+            }
+
+            val nowSec = timeSource.nowMillis() / 1000
+            database.inTransaction {
+                favoriteIds.forEach { songId ->
+                    favoriteDao.add(FavoriteEntity(songId = songId, addedAtSec = nowSec))
                 }
-                restoredPlaylists++
+                playlistPlans.forEach { plan ->
+                    val playlistId = playlistDao.insertPlaylist(
+                        PlaylistEntity(name = plan.name, createdAtSec = nowSec),
+                    )
+                    val startPosition = playlistDao.nextPosition(playlistId)
+                    plan.songIds.forEachIndexed { index, songId ->
+                        playlistDao.insertSong(
+                            PlaylistSongEntity(
+                                playlistId = playlistId,
+                                songId = songId,
+                                position = startPosition + index,
+                            ),
+                        )
+                    }
+                }
             }
 
             RestoreSummary(
-                favorites = restoredFavorites,
-                playlists = restoredPlaylists,
-                songs = restoredSongs,
+                favorites = favoriteIds.size,
+                playlists = playlistPlans.size,
+                songs = playlistPlans.sumOf { it.songIds.size },
                 renamedPlaylists = renamed,
             )
         }.fold(
@@ -106,6 +125,8 @@ class DefaultBackupRepository @Inject constructor(
             onFailure = { Result.failure(it.toBackupFailure("导入失败", "文件可能已损坏或无法读取")) },
         )
     }
+
+    private data class PlaylistPlan(val name: String, val songIds: List<Long>)
 
     /**
      * 分块读取并限制总量：备份文件正常只有几 KB，
