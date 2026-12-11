@@ -1,0 +1,35 @@
+name: 功能建议
+description: 提出新能力或改进
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 要解决的问题
+      description: 描述使用场景与痛点，而不是直接给方案
+      placeholder: 在……场景下，当前需要……
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 可选。说明它如何与「本地优先」边界共处
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的替代方案
+    validations:
+      required: false
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: 边界确认
+      options:
+        - label: 该建议不要求上传音频或听歌记录
+          required: true
+        - label: 该建议不依赖在线音源或绕过版权
+          required: true
