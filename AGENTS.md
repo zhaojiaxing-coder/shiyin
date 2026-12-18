@@ -16,7 +16,7 @@ JDK 17；Android 任务另需已配置的 Android SDK。构建插件版本见
 ```bash
 python3 tools/spec_check.py                 # 规格与测试引用校验，不改文件
 ./gradlew lintDebug testDebugUnitTest assembleDebug   # Android CI 检查与构建
-./gradlew :server:test :server:bootJar       # 服务端测试与打包
+./gradlew :server:test :server:jar           # 与 CI 一致，测试并构建普通 JAR
 python3 tools/check_schema.py               # PostgreSQL DDL 静态校验，不连库
 ```
 

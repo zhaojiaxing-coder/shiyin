@@ -7,7 +7,7 @@
 - JDK 17
 - Android SDK Platform 35
 - Gradle 8.11.1（wrapper 自带，无需单独安装）
-- Python 3.10+（仅 `tools/spec_check.py` 需要）
+- Python 3.10+（规格追踪和数据库结构静态检查）
 
 ```bash
 git clone https://github.com/zhaojiaxing-coder/shiyin.git
@@ -38,7 +38,9 @@ tools            spec_check.py：规格 ↔ 测试双向追踪
 
 ```bash
 python3 tools/spec_check.py     # 必须 0 未定义引用
-./gradlew testDebugUnitTest lintDebug
+python3 tools/check_schema.py   # 只检查文件，不连接数据库
+./gradlew lintDebug testDebugUnitTest assembleDebug
+./gradlew :server:test :server:jar
 ```
 
 ## 硬约束
@@ -68,23 +70,17 @@ scope: library | search | profile | player | media | data | database | network |
 
 - 分支名描述内容，如 `player-lyric-sync`、`library-sort-options`；一个分支只做一件事。
 - 提 PR 前请确认：
-  1. `python3 tools/spec_check.py` 通过；
-  2. `./gradlew testDebugUnitTest lintDebug` 通过；
+  1. 上述规格追踪和数据库结构检查通过；
+  2. Android 与服务端验证通过，命令以 [CI 工作流](.github/workflows/ci.yml) 为准；
   3. 新增/修改的行为有测试或已登记手工验证矩阵；
   4. PR 描述写清「改了什么、为什么、怎么验证」，并关联对应 issue。
 - PR 模板会自动提示以上检查项。
 
-## 提交后立即推送
+## 提交与推送
 
-每次 `commit` 之后立刻 `git push`，不要在本机攒批。推送前先确认远端状态：
-
-```bash
-git ls-remote --heads origin   # 远端当前 HEAD
-git push origin main
-git status -sb                 # 期望输出 "## main...origin/main"（无 ahead）
-```
-
-推送失败（网络、冲突、凭据）必须当次解决或明确记录，不允许把「本地已提交」当成「已交付」。
+按任务授权区分交付差异、仅本地提交和推送。推送前用 `git remote -v` 和 `git branch -vv`
+确认目标仓库、分支及待推提交，不假定 `origin` 指向 GitHub。推送后核对目标分支的远端提交，
+失败时说明原因和仍留在本地的提交。
 
 ## 行为准则
 
